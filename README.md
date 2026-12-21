@@ -9,6 +9,7 @@ Code for the Chapa Quente recipe videos with the 3D Cozinheira (the doll), copie
 - `culinaria/episodios/`: one folder per episode, with its scene (`cena.js`), parts (`pecasNN.js`), script and timing files. The Natal episodes (71–90) carry the latest `modelos.js`.
 - `culinaria/politicos/`: characters for the duel line.
 - `culinaria/*.md`: production prompts and rules.
+- `nessa-cidade/`: scripts for the 2D "Nessa cidade" series. `vingadores-doutor-destino/` holds the research on X reactions to Vingadores: Doutor Destino (`pesquisa.md`) and four scripts (`roteiros.md`, narration in `fala-0N.txt`).
 
 ## Setup
 
