@@ -123,7 +123,8 @@ Reação que virou piada: "não é furo, é roteiro interativo, para estimular a
 - **Duração:** de 61 a 75 s.
 - **Títulos e personagens:** o título do filme e os nomes dos personagens entram na narração, como comentário. O ator não é citado pelo nome: é "o ator que fez o Tony Stark".
 - **Na tela:** só silhuetas e trajes 2D genéricos. Nada de logo, pôster, trecho do filme ou rosto de ator.
-- **Spoiler:** os roteiros 02 e 03 têm spoiler e levam o selo. O 04 tem spoiler leve (a cena descrita só como "bichos gigantes"). O 01 e o 05 não têm spoiler de trama.
+- **Spoiler:** o aviso não é falado; vai num selo no quadro 0 e na legenda. O spoiler de cada roteiro está marcado em `roteiros.md`.
+- **Gancho:** a primeira frase já é a questão do vídeo, sem "atenção, spoiler" e sem o título completo do filme (pedido do usuário em 21/12).
 - **Números fora da fala:** os marcados [A CONFERIR] ficam de fora (US$ 975 milhões, US$ 1 bilhão, US$ 365 milhões e o salário). Os que não devem ser usados também (reembolsos na China, maionese no Peru).
 
 ## Fontes
