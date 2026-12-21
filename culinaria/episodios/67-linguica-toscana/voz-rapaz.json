@@ -1,0 +1,37 @@
+[
+ {
+  "palavra": "Agora",
+  "inicio": 0.0,
+  "fim": 0.56
+ },
+ {
+  "palavra": "sim",
+  "inicio": 0.72,
+  "fim": 0.96
+ },
+ {
+  "palavra": "eu",
+  "inicio": 1.04,
+  "fim": 1.12
+ },
+ {
+  "palavra": "faço",
+  "inicio": 1.2,
+  "fim": 1.36
+ },
+ {
+  "palavra": "uma",
+  "inicio": 1.44,
+  "fim": 1.52
+ },
+ {
+  "palavra": "linguiça",
+  "inicio": 1.6,
+  "fim": 2.0
+ },
+ {
+  "palavra": "boa.",
+  "inicio": 2.16,
+  "fim": 2.88
+ }
+]

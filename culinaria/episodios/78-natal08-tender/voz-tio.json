@@ -1,0 +1,37 @@
+[
+ {
+  "palavra": "Fiz",
+  "inicio": 0.0,
+  "fim": 0.32
+ },
+ {
+  "palavra": "o",
+  "inicio": 0.36,
+  "fim": 0.4
+ },
+ {
+  "palavra": "pernil!",
+  "inicio": 0.48,
+  "fim": 1.28
+ },
+ {
+  "palavra": "Três",
+  "inicio": 1.44,
+  "fim": 1.84
+ },
+ {
+  "palavra": "horas",
+  "inicio": 2.0,
+  "fim": 2.32
+ },
+ {
+  "palavra": "de",
+  "inicio": 2.44,
+  "fim": 2.56
+ },
+ {
+  "palavra": "forno!",
+  "inicio": 2.64,
+  "fim": 3.36
+ }
+]

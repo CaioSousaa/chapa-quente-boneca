@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>estudio letra</title>
+<style>
+  @font-face { font-family: 'Archivo'; src: url('/fontes/Archivo.ttf') format('truetype'); font-weight: 100 900; font-stretch: 62% 125%; font-style: normal; }
+  @font-face { font-family: 'Archivo'; src: url('/fontes/Archivo-Italic.ttf') format('truetype'); font-weight: 100 900; font-stretch: 62% 125%; font-style: italic; }
+  html, body { margin: 0; background: #000; }
+</style>
+</head>
+<body>
+<script type="module">
+  import { iniciar } from '/src/letra.js';
+  const q = new URLSearchParams(location.search);
+  try {
+    const ep = await iniciar({ ep: q.get('ep'), W: +q.get('w'), H: +q.get('h'), duracao: +q.get('dur') });
+    // devolve o quadro do instante t como dataURL (jpeg para vídeo, png para quadros de conferência)
+    window.__quadro = (t, tipo = 'image/jpeg', qualidade = 0.93) => ep.quadro(t).toDataURL(tipo, qualidade);
+    window.__pronto = true;
+  } catch (e) {
+    console.error(e);
+    window.__erro = String(e && e.stack ? e.stack : e);
+  }
+</script>
+</body>
+</html>

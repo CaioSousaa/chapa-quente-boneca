@@ -1,0 +1,1088 @@
+[
+ {
+  "palavra": "Que",
+  "inicio": 0.0,
+  "fim": 0.16,
+  "quem": "noel"
+ },
+ {
+  "palavra": "porra",
+  "inicio": 0.32,
+  "fim": 0.64,
+  "quem": "noel"
+ },
+ {
+  "palavra": "é",
+  "inicio": 0.72,
+  "fim": 0.8,
+  "quem": "noel"
+ },
+ {
+  "palavra": "essa?",
+  "inicio": 1.0,
+  "fim": 1.36,
+  "quem": "noel"
+ },
+ {
+  "palavra": "Torta",
+  "inicio": 1.52,
+  "fim": 1.84,
+  "quem": "noel"
+ },
+ {
+  "palavra": "fria",
+  "inicio": 2.0,
+  "fim": 2.4,
+  "quem": "noel"
+ },
+ {
+  "palavra": "ou",
+  "inicio": 2.56,
+  "fim": 2.72,
+  "quem": "noel"
+ },
+ {
+  "palavra": "desabamento?",
+  "inicio": 2.8,
+  "fim": 3.76,
+  "quem": "noel"
+ },
+ {
+  "palavra": "Culpa",
+  "inicio": 4.09,
+  "fim": 4.41,
+  "quem": "duende"
+ },
+ {
+  "palavra": "da",
+  "inicio": 4.45,
+  "fim": 4.49,
+  "quem": "duende"
+ },
+ {
+  "palavra": "maionese",
+  "inicio": 4.57,
+  "fim": 4.97,
+  "quem": "duende"
+ },
+ {
+  "palavra": "de",
+  "inicio": 5.05,
+  "fim": 5.13,
+  "quem": "duende"
+ },
+ {
+  "palavra": "pote,",
+  "inicio": 5.29,
+  "fim": 5.77,
+  "quem": "duende"
+ },
+ {
+  "palavra": "véio!",
+  "inicio": 5.89,
+  "fim": 6.33,
+  "quem": "duende"
+ },
+ {
+  "palavra": "Trend",
+  "inicio": 6.62,
+  "fim": 6.94,
+  "quem": "bea"
+ },
+ {
+  "palavra": "das",
+  "inicio": 7.02,
+  "fim": 7.26,
+  "quem": "bea"
+ },
+ {
+  "palavra": "vinte",
+  "inicio": 7.34,
+  "fim": 7.58,
+  "quem": "bea"
+ },
+ {
+  "palavra": "receitas",
+  "inicio": 7.66,
+  "fim": 8.22,
+  "quem": "bea"
+ },
+ {
+  "palavra": "até",
+  "inicio": 8.34,
+  "fim": 8.5,
+  "quem": "bea"
+ },
+ {
+  "palavra": "o",
+  "inicio": 8.54,
+  "fim": 8.58,
+  "quem": "bea"
+ },
+ {
+  "palavra": "Natal,",
+  "inicio": 8.62,
+  "fim": 9.34,
+  "quem": "bea"
+ },
+ {
+  "palavra": "e",
+  "inicio": 9.42,
+  "fim": 9.5,
+  "quem": "bea"
+ },
+ {
+  "palavra": "hoje",
+  "inicio": 9.58,
+  "fim": 9.9,
+  "quem": "bea"
+ },
+ {
+  "palavra": "é",
+  "inicio": 10.06,
+  "fim": 10.14,
+  "quem": "bea"
+ },
+ {
+  "palavra": "a",
+  "inicio": 10.18,
+  "fim": 10.22,
+  "quem": "bea"
+ },
+ {
+  "palavra": "torta",
+  "inicio": 10.38,
+  "fim": 10.7,
+  "quem": "bea"
+ },
+ {
+  "palavra": "fria.",
+  "inicio": 10.78,
+  "fim": 11.18,
+  "quem": "bea"
+ },
+ {
+  "palavra": "Peito",
+  "inicio": 11.66,
+  "fim": 11.9,
+  "quem": "bea"
+ },
+ {
+  "palavra": "de",
+  "inicio": 11.98,
+  "fim": 12.06,
+  "quem": "bea"
+ },
+ {
+  "palavra": "frango",
+  "inicio": 12.14,
+  "fim": 12.38,
+  "quem": "bea"
+ },
+ {
+  "palavra": "na",
+  "inicio": 12.46,
+  "fim": 12.54,
+  "quem": "bea"
+ },
+ {
+  "palavra": "pressão",
+  "inicio": 12.78,
+  "fim": 13.02,
+  "quem": "bea"
+ },
+ {
+  "palavra": "com",
+  "inicio": 13.1,
+  "fim": 13.26,
+  "quem": "bea"
+ },
+ {
+  "palavra": "três",
+  "inicio": 13.42,
+  "fim": 13.58,
+  "quem": "bea"
+ },
+ {
+  "palavra": "xícaras",
+  "inicio": 13.74,
+  "fim": 14.14,
+  "quem": "bea"
+ },
+ {
+  "palavra": "de",
+  "inicio": 14.22,
+  "fim": 14.3,
+  "quem": "bea"
+ },
+ {
+  "palavra": "água,",
+  "inicio": 14.38,
+  "fim": 14.94,
+  "quem": "bea"
+ },
+ {
+  "palavra": "três",
+  "inicio": 15.02,
+  "fim": 15.18,
+  "quem": "bea"
+ },
+ {
+  "palavra": "folhas",
+  "inicio": 15.26,
+  "fim": 15.5,
+  "quem": "bea"
+ },
+ {
+  "palavra": "de",
+  "inicio": 15.58,
+  "fim": 15.66,
+  "quem": "bea"
+ },
+ {
+  "palavra": "louro,",
+  "inicio": 15.74,
+  "fim": 16.3,
+  "quem": "bea"
+ },
+ {
+  "palavra": "dois",
+  "inicio": 16.38,
+  "fim": 16.54,
+  "quem": "bea"
+ },
+ {
+  "palavra": "cravos",
+  "inicio": 16.7,
+  "fim": 17.18,
+  "quem": "bea"
+ },
+ {
+  "palavra": "e",
+  "inicio": 17.26,
+  "fim": 17.34,
+  "quem": "bea"
+ },
+ {
+  "palavra": "cinco",
+  "inicio": 17.5,
+  "fim": 17.74,
+  "quem": "bea"
+ },
+ {
+  "palavra": "grãos",
+  "inicio": 17.82,
+  "fim": 18.06,
+  "quem": "bea"
+ },
+ {
+  "palavra": "de",
+  "inicio": 18.14,
+  "fim": 18.18,
+  "quem": "bea"
+ },
+ {
+  "palavra": "pimenta.",
+  "inicio": 18.22,
+  "fim": 18.78,
+  "quem": "bea"
+ },
+ {
+  "palavra": "Quinze",
+  "inicio": 19.1,
+  "fim": 19.34,
+  "quem": "bea"
+ },
+ {
+  "palavra": "minutos.",
+  "inicio": 19.5,
+  "fim": 20.06,
+  "quem": "bea"
+ },
+ {
+  "palavra": "Desfia",
+  "inicio": 20.46,
+  "fim": 21.02,
+  "quem": "bea"
+ },
+ {
+  "palavra": "e",
+  "inicio": 21.1,
+  "fim": 21.18,
+  "quem": "bea"
+ },
+ {
+  "palavra": "guarda",
+  "inicio": 21.26,
+  "fim": 21.527,
+  "quem": "bea"
+ },
+ {
+  "palavra": "o",
+  "inicio": 21.553,
+  "fim": 21.58,
+  "quem": "bea"
+ },
+ {
+  "palavra": "caldo.",
+  "inicio": 21.66,
+  "fim": 22.06,
+  "quem": "bea"
+ },
+ {
+  "palavra": "Refoga",
+  "inicio": 22.46,
+  "fim": 22.86,
+  "quem": "bea"
+ },
+ {
+  "palavra": "meia",
+  "inicio": 22.94,
+  "fim": 23.1,
+  "quem": "bea"
+ },
+ {
+  "palavra": "cebola,",
+  "inicio": 23.18,
+  "fim": 23.9,
+  "quem": "bea"
+ },
+ {
+  "palavra": "três",
+  "inicio": 23.98,
+  "fim": 24.14,
+  "quem": "bea"
+ },
+ {
+  "palavra": "dentes",
+  "inicio": 24.22,
+  "fim": 24.54,
+  "quem": "bea"
+ },
+ {
+  "palavra": "de",
+  "inicio": 24.62,
+  "fim": 24.7,
+  "quem": "bea"
+ },
+ {
+  "palavra": "alho,",
+  "inicio": 24.78,
+  "fim": 25.26,
+  "quem": "bea"
+ },
+ {
+  "palavra": "o",
+  "inicio": 25.3,
+  "fim": 25.34,
+  "quem": "bea"
+ },
+ {
+  "palavra": "frango,",
+  "inicio": 25.5,
+  "fim": 26.14,
+  "quem": "bea"
+ },
+ {
+  "palavra": "trezentos",
+  "inicio": 26.18,
+  "fim": 26.62,
+  "quem": "bea"
+ },
+ {
+  "palavra": "gramas",
+  "inicio": 26.78,
+  "fim": 27.02,
+  "quem": "bea"
+ },
+ {
+  "palavra": "de",
+  "inicio": 27.1,
+  "fim": 27.14,
+  "quem": "bea"
+ },
+ {
+  "palavra": "molho",
+  "inicio": 27.18,
+  "fim": 27.42,
+  "quem": "bea"
+ },
+ {
+  "palavra": "de",
+  "inicio": 27.5,
+  "fim": 27.54,
+  "quem": "bea"
+ },
+ {
+  "palavra": "tomate",
+  "inicio": 27.58,
+  "fim": 28.06,
+  "quem": "bea"
+ },
+ {
+  "palavra": "e",
+  "inicio": 28.22,
+  "fim": 28.3,
+  "quem": "bea"
+ },
+ {
+  "palavra": "um",
+  "inicio": 28.38,
+  "fim": 28.46,
+  "quem": "bea"
+ },
+ {
+  "palavra": "copo",
+  "inicio": 28.54,
+  "fim": 28.86,
+  "quem": "bea"
+ },
+ {
+  "palavra": "de",
+  "inicio": 28.9,
+  "fim": 28.94,
+  "quem": "bea"
+ },
+ {
+  "palavra": "requeijão.",
+  "inicio": 29.02,
+  "fim": 29.66,
+  "quem": "bea"
+ },
+ {
+  "palavra": "Sal",
+  "inicio": 30.14,
+  "fim": 30.38,
+  "quem": "bea"
+ },
+ {
+  "palavra": "só",
+  "inicio": 30.54,
+  "fim": 30.7,
+  "quem": "bea"
+ },
+ {
+  "palavra": "no",
+  "inicio": 30.78,
+  "fim": 30.86,
+  "quem": "bea"
+ },
+ {
+  "palavra": "fim,",
+  "inicio": 30.94,
+  "fim": 31.26,
+  "quem": "bea"
+ },
+ {
+  "palavra": "que",
+  "inicio": 31.3,
+  "fim": 31.34,
+  "quem": "bea"
+ },
+ {
+  "palavra": "requeijão",
+  "inicio": 31.42,
+  "fim": 31.9,
+  "quem": "bea"
+ },
+ {
+  "palavra": "salga.",
+  "inicio": 31.98,
+  "fim": 32.54,
+  "quem": "bea"
+ },
+ {
+  "palavra": "E",
+  "inicio": 32.7,
+  "fim": 32.78,
+  "quem": "bea"
+ },
+ {
+  "palavra": "esfria.",
+  "inicio": 32.9,
+  "fim": 33.58,
+  "quem": "bea"
+ },
+ {
+  "palavra": "Forma",
+  "inicio": 33.82,
+  "fim": 34.14,
+  "quem": "bea"
+ },
+ {
+  "palavra": "forrada",
+  "inicio": 34.22,
+  "fim": 34.62,
+  "quem": "bea"
+ },
+ {
+  "palavra": "de",
+  "inicio": 34.66,
+  "fim": 34.7,
+  "quem": "bea"
+ },
+ {
+  "palavra": "filme",
+  "inicio": 34.78,
+  "fim": 35.02,
+  "quem": "bea"
+ },
+ {
+  "palavra": "plástico.",
+  "inicio": 35.1,
+  "fim": 35.66,
+  "quem": "bea"
+ },
+ {
+  "palavra": "Pão",
+  "inicio": 35.98,
+  "fim": 36.14,
+  "quem": "bea"
+ },
+ {
+  "palavra": "sem",
+  "inicio": 36.22,
+  "fim": 36.38,
+  "quem": "bea"
+ },
+ {
+  "palavra": "casca",
+  "inicio": 36.46,
+  "fim": 36.86,
+  "quem": "bea"
+ },
+ {
+  "palavra": "bem",
+  "inicio": 37.02,
+  "fim": 37.18,
+  "quem": "bea"
+ },
+ {
+  "palavra": "apertado,",
+  "inicio": 37.26,
+  "fim": 37.98,
+  "quem": "bea"
+ },
+ {
+  "palavra": "pincelado",
+  "inicio": 38.06,
+  "fim": 38.7,
+  "quem": "bea"
+ },
+ {
+  "palavra": "com",
+  "inicio": 38.78,
+  "fim": 38.86,
+  "quem": "bea"
+ },
+ {
+  "palavra": "o",
+  "inicio": 38.9,
+  "fim": 38.94,
+  "quem": "bea"
+ },
+ {
+  "palavra": "caldo.",
+  "inicio": 39.02,
+  "fim": 39.62,
+  "quem": "bea"
+ },
+ {
+  "palavra": "Meia",
+  "inicio": 39.82,
+  "fim": 39.98,
+  "quem": "bea"
+ },
+ {
+  "palavra": "xícara",
+  "inicio": 40.14,
+  "fim": 40.38,
+  "quem": "bea"
+ },
+ {
+  "palavra": "de",
+  "inicio": 40.46,
+  "fim": 40.54,
+  "quem": "bea"
+ },
+ {
+  "palavra": "maionese,",
+  "inicio": 40.58,
+  "fim": 41.42,
+  "quem": "bea"
+ },
+ {
+  "palavra": "duas",
+  "inicio": 41.5,
+  "fim": 41.74,
+  "quem": "bea"
+ },
+ {
+  "palavra": "de",
+  "inicio": 41.78,
+  "fim": 41.82,
+  "quem": "bea"
+ },
+ {
+  "palavra": "recheio,",
+  "inicio": 41.9,
+  "fim": 42.62,
+  "quem": "bea"
+ },
+ {
+  "palavra": "três",
+  "inicio": 42.7,
+  "fim": 42.86,
+  "quem": "bea"
+ },
+ {
+  "palavra": "camadas",
+  "inicio": 42.94,
+  "fim": 43.58,
+  "quem": "bea"
+ },
+ {
+  "palavra": "e",
+  "inicio": 43.66,
+  "fim": 43.74,
+  "quem": "bea"
+ },
+ {
+  "palavra": "fecha",
+  "inicio": 43.82,
+  "fim": 44.06,
+  "quem": "bea"
+ },
+ {
+  "palavra": "com",
+  "inicio": 44.14,
+  "fim": 44.22,
+  "quem": "bea"
+ },
+ {
+  "palavra": "pão.",
+  "inicio": 44.3,
+  "fim": 44.62,
+  "quem": "bea"
+ },
+ {
+  "palavra": "Olha",
+  "inicio": 45.07,
+  "fim": 45.177,
+  "quem": "duende"
+ },
+ {
+  "palavra": "a",
+  "inicio": 45.203,
+  "fim": 45.23,
+  "quem": "duende"
+ },
+ {
+  "palavra": "maionese",
+  "inicio": 45.31,
+  "fim": 45.71,
+  "quem": "duende"
+ },
+ {
+  "palavra": "de",
+  "inicio": 45.75,
+  "fim": 45.79,
+  "quem": "duende"
+ },
+ {
+  "palavra": "pote",
+  "inicio": 45.95,
+  "fim": 46.19,
+  "quem": "duende"
+ },
+ {
+  "palavra": "aí,",
+  "inicio": 46.23,
+  "fim": 46.51,
+  "quem": "duende"
+ },
+ {
+  "palavra": "porra!",
+  "inicio": 46.67,
+  "fim": 47.31,
+  "quem": "duende"
+ },
+ {
+  "palavra": "Parece",
+  "inicio": 47.616,
+  "fim": 47.936,
+  "quem": "bea"
+ },
+ {
+  "palavra": "estranho,",
+  "inicio": 48.016,
+  "fim": 48.656,
+  "quem": "bea"
+ },
+ {
+  "palavra": "mas",
+  "inicio": 48.736,
+  "fim": 48.816,
+  "quem": "bea"
+ },
+ {
+  "palavra": "a",
+  "inicio": 48.896,
+  "fim": 48.936,
+  "quem": "bea"
+ },
+ {
+  "palavra": "vilã",
+  "inicio": 48.976,
+  "fim": 49.296,
+  "quem": "bea"
+ },
+ {
+  "palavra": "não",
+  "inicio": 49.376,
+  "fim": 49.616,
+  "quem": "bea"
+ },
+ {
+  "palavra": "é",
+  "inicio": 49.696,
+  "fim": 49.736,
+  "quem": "bea"
+ },
+ {
+  "palavra": "a",
+  "inicio": 49.776,
+  "fim": 49.816,
+  "quem": "bea"
+ },
+ {
+  "palavra": "maionese:",
+  "inicio": 49.856,
+  "fim": 50.736,
+  "quem": "bea"
+ },
+ {
+  "palavra": "é",
+  "inicio": 50.776,
+  "fim": 50.816,
+  "quem": "bea"
+ },
+ {
+  "palavra": "o",
+  "inicio": 50.856,
+  "fim": 50.896,
+  "quem": "bea"
+ },
+ {
+  "palavra": "frango",
+  "inicio": 51.056,
+  "fim": 51.456,
+  "quem": "bea"
+ },
+ {
+  "palavra": "fora",
+  "inicio": 51.536,
+  "fim": 51.816,
+  "quem": "bea"
+ },
+ {
+  "palavra": "da",
+  "inicio": 51.856,
+  "fim": 51.936,
+  "quem": "bea"
+ },
+ {
+  "palavra": "geladeira.",
+  "inicio": 52.016,
+  "fim": 52.576,
+  "quem": "bea"
+ },
+ {
+  "palavra": "Quatro",
+  "inicio": 52.976,
+  "fim": 53.216,
+  "quem": "bea"
+ },
+ {
+  "palavra": "horas",
+  "inicio": 53.376,
+  "fim": 53.536,
+  "quem": "bea"
+ },
+ {
+  "palavra": "de",
+  "inicio": 53.616,
+  "fim": 53.656,
+  "quem": "bea"
+ },
+ {
+  "palavra": "geladeira",
+  "inicio": 53.696,
+  "fim": 54.096,
+  "quem": "bea"
+ },
+ {
+  "palavra": "pra",
+  "inicio": 54.176,
+  "fim": 54.256,
+  "quem": "bea"
+ },
+ {
+  "palavra": "firmar.",
+  "inicio": 54.336,
+  "fim": 54.816,
+  "quem": "bea"
+ },
+ {
+  "palavra": "Desenforma,",
+  "inicio": 55.216,
+  "fim": 56.176,
+  "quem": "bea"
+ },
+ {
+  "palavra": "cobre",
+  "inicio": 56.216,
+  "fim": 56.496,
+  "quem": "bea"
+ },
+ {
+  "palavra": "com",
+  "inicio": 56.536,
+  "fim": 56.576,
+  "quem": "bea"
+ },
+ {
+  "palavra": "maionese,",
+  "inicio": 56.656,
+  "fim": 57.456,
+  "quem": "bea"
+ },
+ {
+  "palavra": "batata",
+  "inicio": 57.576,
+  "fim": 57.856,
+  "quem": "bea"
+ },
+ {
+  "palavra": "palha",
+  "inicio": 58.016,
+  "fim": 58.336,
+  "quem": "bea"
+ },
+ {
+  "palavra": "e",
+  "inicio": 58.416,
+  "fim": 58.496,
+  "quem": "bea"
+ },
+ {
+  "palavra": "azeitona.",
+  "inicio": 58.616,
+  "fim": 59.216,
+  "quem": "bea"
+ },
+ {
+  "palavra": "Na",
+  "inicio": 59.616,
+  "fim": 59.696,
+  "quem": "bea"
+ },
+ {
+  "palavra": "mesa,",
+  "inicio": 59.776,
+  "fim": 60.336,
+  "quem": "bea"
+ },
+ {
+  "palavra": "duas",
+  "inicio": 60.416,
+  "fim": 60.656,
+  "quem": "bea"
+ },
+ {
+  "palavra": "horas",
+  "inicio": 60.736,
+  "fim": 60.976,
+  "quem": "bea"
+ },
+ {
+  "palavra": "no",
+  "inicio": 61.056,
+  "fim": 61.136,
+  "quem": "bea"
+ },
+ {
+  "palavra": "máximo.",
+  "inicio": 61.216,
+  "fim": 61.776,
+  "quem": "bea"
+ },
+ {
+  "palavra": "No",
+  "inicio": 61.936,
+  "fim": 62.016,
+  "quem": "bea"
+ },
+ {
+  "palavra": "calorão,",
+  "inicio": 62.096,
+  "fim": 62.816,
+  "quem": "bea"
+ },
+ {
+  "palavra": "uma.",
+  "inicio": 62.976,
+  "fim": 63.376,
+  "quem": "bea"
+ },
+ {
+  "palavra": "Ho",
+  "inicio": 63.826,
+  "fim": 63.986,
+  "quem": "noel"
+ },
+ {
+  "palavra": "ho",
+  "inicio": 64.066,
+  "fim": 64.306,
+  "quem": "noel"
+ },
+ {
+  "palavra": "ho!",
+  "inicio": 64.386,
+  "fim": 64.866,
+  "quem": "noel"
+ },
+ {
+  "palavra": "Essa",
+  "inicio": 65.266,
+  "fim": 65.586,
+  "quem": "noel"
+ },
+ {
+  "palavra": "aí",
+  "inicio": 65.666,
+  "fim": 65.826,
+  "quem": "noel"
+ },
+ {
+  "palavra": "aguenta",
+  "inicio": 65.906,
+  "fim": 66.306,
+  "quem": "noel"
+ },
+ {
+  "palavra": "até",
+  "inicio": 66.426,
+  "fim": 66.626,
+  "quem": "noel"
+ },
+ {
+  "palavra": "a",
+  "inicio": 66.666,
+  "fim": 66.706,
+  "quem": "noel"
+ },
+ {
+  "palavra": "ceia!",
+  "inicio": 66.786,
+  "fim": 67.506,
+  "quem": "noel"
+ },
+ {
+  "palavra": "Parabéns!",
+  "inicio": 67.796,
+  "fim": 68.636,
+  "quem": "bea"
+ },
+ {
+  "palavra": "Agora",
+  "inicio": 68.756,
+  "fim": 69.076,
+  "quem": "bea"
+ },
+ {
+  "palavra": "tu",
+  "inicio": 69.156,
+  "fim": 69.236,
+  "quem": "bea"
+ },
+ {
+  "palavra": "sabe",
+  "inicio": 69.396,
+  "fim": 69.636,
+  "quem": "bea"
+ },
+ {
+  "palavra": "fazer",
+  "inicio": 69.716,
+  "fim": 69.956,
+  "quem": "bea"
+ },
+ {
+  "palavra": "torta",
+  "inicio": 70.036,
+  "fim": 70.276,
+  "quem": "bea"
+ },
+ {
+  "palavra": "fria.",
+  "inicio": 70.356,
+  "fim": 70.836,
+  "quem": "bea"
+ },
+ {
+  "palavra": "Faltam",
+  "inicio": 70.996,
+  "fim": 71.316,
+  "quem": "bea"
+ },
+ {
+  "palavra": "catorze.",
+  "inicio": 71.356,
+  "fim": 72.156,
+  "quem": "bea"
+ },
+ {
+  "palavra": "Segue",
+  "inicio": 72.356,
+  "fim": 72.676,
+  "quem": "bea"
+ },
+ {
+  "palavra": "pra",
+  "inicio": 72.756,
+  "fim": 72.916,
+  "quem": "bea"
+ },
+ {
+  "palavra": "não",
+  "inicio": 72.996,
+  "fim": 73.156,
+  "quem": "bea"
+ },
+ {
+  "palavra": "passar",
+  "inicio": 73.276,
+  "fim": 73.476,
+  "quem": "bea"
+ },
+ {
+  "palavra": "vergonha",
+  "inicio": 73.556,
+  "fim": 73.876,
+  "quem": "bea"
+ },
+ {
+  "palavra": "na",
+  "inicio": 73.956,
+  "fim": 74.036,
+  "quem": "bea"
+ },
+ {
+  "palavra": "ceia.",
+  "inicio": 74.116,
+  "fim": 74.676,
+  "quem": "bea"
+ }
+]

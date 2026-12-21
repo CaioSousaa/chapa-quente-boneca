@@ -1,0 +1,797 @@
+[
+ {
+  "palavra": "Bolinho",
+  "inicio": 0.0,
+  "fim": 0.36
+ },
+ {
+  "palavra": "de",
+  "inicio": 0.4,
+  "fim": 0.46
+ },
+ {
+  "palavra": "bacalhau",
+  "inicio": 0.48,
+  "fim": 1.0
+ },
+ {
+  "palavra": "que",
+  "inicio": 1.04,
+  "fim": 1.2
+ },
+ {
+  "palavra": "abre",
+  "inicio": 1.28,
+  "fim": 1.52
+ },
+ {
+  "palavra": "no",
+  "inicio": 1.6,
+  "fim": 1.68
+ },
+ {
+  "palavra": "óleo",
+  "inicio": 1.76,
+  "fim": 2.0
+ },
+ {
+  "palavra": "e",
+  "inicio": 2.08,
+  "fim": 2.16
+ },
+ {
+  "palavra": "vira",
+  "inicio": 2.213,
+  "fim": 2.32
+ },
+ {
+  "palavra": "farofa?",
+  "inicio": 2.4,
+  "fim": 3.12
+ },
+ {
+  "palavra": "Hoje",
+  "inicio": 3.52,
+  "fim": 3.84
+ },
+ {
+  "palavra": "não,",
+  "inicio": 3.92,
+  "fim": 4.16
+ },
+ {
+  "palavra": "bebê.",
+  "inicio": 4.28,
+  "fim": 4.64
+ },
+ {
+  "palavra": "Trend",
+  "inicio": 5.04,
+  "fim": 5.44
+ },
+ {
+  "palavra": "das",
+  "inicio": 5.56,
+  "fim": 5.68
+ },
+ {
+  "palavra": "vinte",
+  "inicio": 5.76,
+  "fim": 6.0
+ },
+ {
+  "palavra": "receitas",
+  "inicio": 6.08,
+  "fim": 6.56
+ },
+ {
+  "palavra": "até",
+  "inicio": 6.64,
+  "fim": 6.827
+ },
+ {
+  "palavra": "o",
+  "inicio": 6.853,
+  "fim": 6.88
+ },
+ {
+  "palavra": "Natal,",
+  "inicio": 6.92,
+  "fim": 7.6
+ },
+ {
+  "palavra": "e",
+  "inicio": 7.68,
+  "fim": 7.76
+ },
+ {
+  "palavra": "hoje",
+  "inicio": 7.84,
+  "fim": 8.16
+ },
+ {
+  "palavra": "é",
+  "inicio": 8.32,
+  "fim": 8.4
+ },
+ {
+  "palavra": "o",
+  "inicio": 8.44,
+  "fim": 8.48
+ },
+ {
+  "palavra": "bolinho",
+  "inicio": 8.6,
+  "fim": 8.88
+ },
+ {
+  "palavra": "de",
+  "inicio": 8.96,
+  "fim": 9.04
+ },
+ {
+  "palavra": "bacalhau.",
+  "inicio": 9.16,
+  "fim": 9.68
+ },
+ {
+  "palavra": "Duzentos",
+  "inicio": 10.32,
+  "fim": 10.72
+ },
+ {
+  "palavra": "e",
+  "inicio": 10.8,
+  "fim": 10.88
+ },
+ {
+  "palavra": "cinquenta",
+  "inicio": 10.96,
+  "fim": 11.28
+ },
+ {
+  "palavra": "gramas",
+  "inicio": 11.36,
+  "fim": 11.68
+ },
+ {
+  "palavra": "de",
+  "inicio": 11.76,
+  "fim": 11.84
+ },
+ {
+  "palavra": "bacalhau",
+  "inicio": 11.92,
+  "fim": 12.32
+ },
+ {
+  "palavra": "desfiado:",
+  "inicio": 12.44,
+  "fim": 13.44
+ },
+ {
+  "palavra": "seis",
+  "inicio": 13.52,
+  "fim": 13.76
+ },
+ {
+  "palavra": "horas",
+  "inicio": 13.84,
+  "fim": 14.08
+ },
+ {
+  "palavra": "de",
+  "inicio": 14.16,
+  "fim": 14.24
+ },
+ {
+  "palavra": "molho",
+  "inicio": 14.32,
+  "fim": 14.56
+ },
+ {
+  "palavra": "na",
+  "inicio": 14.6,
+  "fim": 14.64
+ },
+ {
+  "palavra": "geladeira.",
+  "inicio": 14.72,
+  "fim": 15.28
+ },
+ {
+  "palavra": "O",
+  "inicio": 15.76,
+  "fim": 15.8
+ },
+ {
+  "palavra": "mesmo",
+  "inicio": 15.84,
+  "fim": 16.08
+ },
+ {
+  "palavra": "tanto",
+  "inicio": 16.16,
+  "fim": 16.4
+ },
+ {
+  "palavra": "de",
+  "inicio": 16.48,
+  "fim": 16.56
+ },
+ {
+  "palavra": "batata,",
+  "inicio": 16.68,
+  "fim": 17.44
+ },
+ {
+  "palavra": "quinze",
+  "inicio": 17.52,
+  "fim": 17.76
+ },
+ {
+  "palavra": "minutos",
+  "inicio": 17.84,
+  "fim": 18.24
+ },
+ {
+  "palavra": "depois",
+  "inicio": 18.32,
+  "fim": 18.56
+ },
+ {
+  "palavra": "de",
+  "inicio": 18.6,
+  "fim": 18.64
+ },
+ {
+  "palavra": "ferver.",
+  "inicio": 18.72,
+  "fim": 19.2
+ },
+ {
+  "palavra": "Escorre",
+  "inicio": 19.44,
+  "fim": 19.92
+ },
+ {
+  "palavra": "bem.",
+  "inicio": 20.0,
+  "fim": 20.32
+ },
+ {
+  "palavra": "Bacalhau",
+  "inicio": 20.72,
+  "fim": 21.2
+ },
+ {
+  "palavra": "em",
+  "inicio": 21.28,
+  "fim": 21.36
+ },
+ {
+  "palavra": "fogo",
+  "inicio": 21.4,
+  "fim": 21.6
+ },
+ {
+  "palavra": "brando,",
+  "inicio": 21.68,
+  "fim": 22.32
+ },
+ {
+  "palavra": "cinco",
+  "inicio": 22.4,
+  "fim": 22.64
+ },
+ {
+  "palavra": "minutos.",
+  "inicio": 22.72,
+  "fim": 23.36
+ },
+ {
+  "palavra": "Desfia",
+  "inicio": 23.68,
+  "fim": 24.24
+ },
+ {
+  "palavra": "e",
+  "inicio": 24.32,
+  "fim": 24.4
+ },
+ {
+  "palavra": "espreme",
+  "inicio": 24.52,
+  "fim": 24.88
+ },
+ {
+  "palavra": "num",
+  "inicio": 24.96,
+  "fim": 25.04
+ },
+ {
+  "palavra": "pano:",
+  "inicio": 25.12,
+  "fim": 25.84
+ },
+ {
+  "palavra": "água",
+  "inicio": 25.92,
+  "fim": 26.24
+ },
+ {
+  "palavra": "faz",
+  "inicio": 26.32,
+  "fim": 26.48
+ },
+ {
+  "palavra": "o",
+  "inicio": 26.56,
+  "fim": 26.6
+ },
+ {
+  "palavra": "bolinho",
+  "inicio": 26.64,
+  "fim": 26.88
+ },
+ {
+  "palavra": "abrir.",
+  "inicio": 26.96,
+  "fim": 27.56
+ },
+ {
+  "palavra": "Refoga",
+  "inicio": 27.76,
+  "fim": 28.16
+ },
+ {
+  "palavra": "uma",
+  "inicio": 28.24,
+  "fim": 28.4
+ },
+ {
+  "palavra": "cebola",
+  "inicio": 28.48,
+  "fim": 28.96
+ },
+ {
+  "palavra": "e",
+  "inicio": 29.04,
+  "fim": 29.12
+ },
+ {
+  "palavra": "dois",
+  "inicio": 29.2,
+  "fim": 29.36
+ },
+ {
+  "palavra": "dentes",
+  "inicio": 29.44,
+  "fim": 29.76
+ },
+ {
+  "palavra": "de",
+  "inicio": 29.84,
+  "fim": 29.92
+ },
+ {
+  "palavra": "alho",
+  "inicio": 30.0,
+  "fim": 30.24
+ },
+ {
+  "palavra": "em",
+  "inicio": 30.32,
+  "fim": 30.4
+ },
+ {
+  "palavra": "três",
+  "inicio": 30.48,
+  "fim": 30.64
+ },
+ {
+  "palavra": "colheres",
+  "inicio": 30.72,
+  "fim": 31.12
+ },
+ {
+  "palavra": "de",
+  "inicio": 31.16,
+  "fim": 31.2
+ },
+ {
+  "palavra": "azeite,",
+  "inicio": 31.36,
+  "fim": 31.84
+ },
+ {
+  "palavra": "e",
+  "inicio": 32.0,
+  "fim": 32.08
+ },
+ {
+  "palavra": "o",
+  "inicio": 32.12,
+  "fim": 32.16
+ },
+ {
+  "palavra": "bacalhau",
+  "inicio": 32.28,
+  "fim": 32.64
+ },
+ {
+  "palavra": "por",
+  "inicio": 32.72,
+  "fim": 32.88
+ },
+ {
+  "palavra": "cinco",
+  "inicio": 32.96,
+  "fim": 33.2
+ },
+ {
+  "palavra": "minutos.",
+  "inicio": 33.28,
+  "fim": 34.04
+ },
+ {
+  "palavra": "Batata",
+  "inicio": 34.24,
+  "fim": 34.56
+ },
+ {
+  "palavra": "amassada,",
+  "inicio": 34.64,
+  "fim": 35.52
+ },
+ {
+  "palavra": "duas",
+  "inicio": 35.6,
+  "fim": 35.76
+ },
+ {
+  "palavra": "colheres",
+  "inicio": 35.84,
+  "fim": 36.24
+ },
+ {
+  "palavra": "de",
+  "inicio": 36.28,
+  "fim": 36.32
+ },
+ {
+  "palavra": "farinha,",
+  "inicio": 36.4,
+  "fim": 37.12
+ },
+ {
+  "palavra": "meia",
+  "inicio": 37.2,
+  "fim": 37.44
+ },
+ {
+  "palavra": "xícara",
+  "inicio": 37.52,
+  "fim": 37.84
+ },
+ {
+  "palavra": "de",
+  "inicio": 37.92,
+  "fim": 38.0
+ },
+ {
+  "palavra": "salsinha",
+  "inicio": 38.08,
+  "fim": 38.64
+ },
+ {
+  "palavra": "e",
+  "inicio": 38.8,
+  "fim": 38.84
+ },
+ {
+  "palavra": "pimenta.",
+  "inicio": 38.88,
+  "fim": 39.52
+ },
+ {
+  "palavra": "Sal,",
+  "inicio": 40.0,
+  "fim": 40.4
+ },
+ {
+  "palavra": "só",
+  "inicio": 40.64,
+  "fim": 40.76
+ },
+ {
+  "palavra": "se",
+  "inicio": 40.8,
+  "fim": 40.88
+ },
+ {
+  "palavra": "precisar.",
+  "inicio": 40.96,
+  "fim": 41.52
+ },
+ {
+  "palavra": "Bolinha,",
+  "inicio": 41.92,
+  "fim": 42.64
+ },
+ {
+  "palavra": "farinha",
+  "inicio": 42.72,
+  "fim": 43.04
+ },
+ {
+  "palavra": "de",
+  "inicio": 43.08,
+  "fim": 43.12
+ },
+ {
+  "palavra": "rosca",
+  "inicio": 43.2,
+  "fim": 43.68
+ },
+ {
+  "palavra": "e",
+  "inicio": 43.76,
+  "fim": 43.84
+ },
+ {
+  "palavra": "vinte",
+  "inicio": 44.0,
+  "fim": 44.24
+ },
+ {
+  "palavra": "minutos",
+  "inicio": 44.32,
+  "fim": 44.72
+ },
+ {
+  "palavra": "no",
+  "inicio": 44.76,
+  "fim": 44.8
+ },
+ {
+  "palavra": "freezer.",
+  "inicio": 44.88,
+  "fim": 45.36
+ },
+ {
+  "palavra": "Parece",
+  "inicio": 45.76,
+  "fim": 46.08
+ },
+ {
+  "palavra": "estranho,",
+  "inicio": 46.16,
+  "fim": 46.8
+ },
+ {
+  "palavra": "mas",
+  "inicio": 46.88,
+  "fim": 46.96
+ },
+ {
+  "palavra": "o",
+  "inicio": 47.0,
+  "fim": 47.04
+ },
+ {
+  "palavra": "termômetro",
+  "inicio": 47.12,
+  "fim": 47.76
+ },
+ {
+  "palavra": "é",
+  "inicio": 47.8,
+  "fim": 47.84
+ },
+ {
+  "palavra": "um",
+  "inicio": 47.88,
+  "fim": 47.92
+ },
+ {
+  "palavra": "palito",
+  "inicio": 48.0,
+  "fim": 48.4
+ },
+ {
+  "palavra": "de",
+  "inicio": 48.44,
+  "fim": 48.48
+ },
+ {
+  "palavra": "fósforo:",
+  "inicio": 48.64,
+  "fim": 49.52
+ },
+ {
+  "palavra": "acendeu",
+  "inicio": 49.6,
+  "fim": 49.92
+ },
+ {
+  "palavra": "sozinho",
+  "inicio": 50.0,
+  "fim": 50.4
+ },
+ {
+  "palavra": "no",
+  "inicio": 50.44,
+  "fim": 50.48
+ },
+ {
+  "palavra": "óleo?",
+  "inicio": 50.56,
+  "fim": 51.08
+ },
+ {
+  "palavra": "Tá",
+  "inicio": 51.28,
+  "fim": 51.4
+ },
+ {
+  "palavra": "no",
+  "inicio": 51.44,
+  "fim": 51.52
+ },
+ {
+  "palavra": "ponto.",
+  "inicio": 51.6,
+  "fim": 52.0
+ },
+ {
+  "palavra": "Poucos",
+  "inicio": 52.32,
+  "fim": 52.72
+ },
+ {
+  "palavra": "por",
+  "inicio": 52.8,
+  "fim": 52.88
+ },
+ {
+  "palavra": "vez,",
+  "inicio": 52.96,
+  "fim": 53.36
+ },
+ {
+  "palavra": "e",
+  "inicio": 53.44,
+  "fim": 53.52
+ },
+ {
+  "palavra": "só",
+  "inicio": 53.6,
+  "fim": 53.76
+ },
+ {
+  "palavra": "vira",
+  "inicio": 53.84,
+  "fim": 54.08
+ },
+ {
+  "palavra": "quando",
+  "inicio": 54.16,
+  "fim": 54.4
+ },
+ {
+  "palavra": "dourar.",
+  "inicio": 54.44,
+  "fim": 54.88
+ },
+ {
+  "palavra": "Óleo",
+  "inicio": 55.28,
+  "fim": 55.52
+ },
+ {
+  "palavra": "frio",
+  "inicio": 55.68,
+  "fim": 55.92
+ },
+ {
+  "palavra": "encharca",
+  "inicio": 56.08,
+  "fim": 56.56
+ },
+ {
+  "palavra": "essa",
+  "inicio": 56.68,
+  "fim": 56.8
+ },
+ {
+  "palavra": "merda.",
+  "inicio": 56.92,
+  "fim": 57.44
+ },
+ {
+  "palavra": "Parabéns!",
+  "inicio": 57.68,
+  "fim": 58.52
+ },
+ {
+  "palavra": "Agora",
+  "inicio": 58.64,
+  "fim": 59.0
+ },
+ {
+  "palavra": "tu",
+  "inicio": 59.04,
+  "fim": 59.2
+ },
+ {
+  "palavra": "sabe",
+  "inicio": 59.24,
+  "fim": 59.44
+ },
+ {
+  "palavra": "fazer",
+  "inicio": 59.48,
+  "fim": 59.68
+ },
+ {
+  "palavra": "bolinho",
+  "inicio": 59.76,
+  "fim": 60.0
+ },
+ {
+  "palavra": "de",
+  "inicio": 60.08,
+  "fim": 60.12
+ },
+ {
+  "palavra": "bacalhau.",
+  "inicio": 60.16,
+  "fim": 60.72
+ },
+ {
+  "palavra": "Faltam",
+  "inicio": 61.0,
+  "fim": 61.4
+ },
+ {
+  "palavra": "oito.",
+  "inicio": 61.44,
+  "fim": 62.12
+ },
+ {
+  "palavra": "Segue",
+  "inicio": 62.28,
+  "fim": 62.44
+ },
+ {
+  "palavra": "pra",
+  "inicio": 62.52,
+  "fim": 62.6
+ },
+ {
+  "palavra": "não",
+  "inicio": 62.76,
+  "fim": 62.92
+ },
+ {
+  "palavra": "passar",
+  "inicio": 63.0,
+  "fim": 63.16
+ },
+ {
+  "palavra": "vergonha",
+  "inicio": 63.28,
+  "fim": 63.56
+ },
+ {
+  "palavra": "na",
+  "inicio": 63.64,
+  "fim": 63.72
+ },
+ {
+  "palavra": "ceia.",
+  "inicio": 63.8,
+  "fim": 64.36
+ }
+]

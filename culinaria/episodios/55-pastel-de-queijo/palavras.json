@@ -1,0 +1,777 @@
+[
+ {
+  "palavra": "Pastel",
+  "inicio": 0.0,
+  "fim": 0.32
+ },
+ {
+  "palavra": "de",
+  "inicio": 0.4,
+  "fim": 0.48
+ },
+ {
+  "palavra": "vento?",
+  "inicio": 0.56,
+  "fim": 1.2
+ },
+ {
+  "palavra": "Aqui",
+  "inicio": 1.36,
+  "fim": 1.6
+ },
+ {
+  "palavra": "tem",
+  "inicio": 1.68,
+  "fim": 1.84
+ },
+ {
+  "palavra": "queijo.",
+  "inicio": 1.92,
+  "fim": 2.6
+ },
+ {
+  "palavra": "Abre",
+  "inicio": 2.8,
+  "fim": 3.04
+ },
+ {
+  "palavra": "a",
+  "inicio": 3.067,
+  "fim": 3.093
+ },
+ {
+  "palavra": "massa",
+  "inicio": 3.12,
+  "fim": 3.36
+ },
+ {
+  "palavra": "pronta",
+  "inicio": 3.52,
+  "fim": 3.84
+ },
+ {
+  "palavra": "na",
+  "inicio": 3.88,
+  "fim": 3.92
+ },
+ {
+  "palavra": "bancada.",
+  "inicio": 4.0,
+  "fim": 4.76
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 4.96,
+  "fim": 5.04
+ },
+ {
+  "palavra": "tu",
+  "inicio": 5.12,
+  "fim": 5.2
+ },
+ {
+  "palavra": "pôs",
+  "inicio": 5.24,
+  "fim": 5.44
+ },
+ {
+  "palavra": "um",
+  "inicio": 5.48,
+  "fim": 5.52
+ },
+ {
+  "palavra": "queijinho",
+  "inicio": 5.6,
+  "fim": 5.92
+ },
+ {
+  "palavra": "com",
+  "inicio": 6.0,
+  "fim": 6.16
+ },
+ {
+  "palavra": "dó?",
+  "inicio": 6.2,
+  "fim": 6.72
+ },
+ {
+  "palavra": "Enche",
+  "inicio": 6.96,
+  "fim": 7.28
+ },
+ {
+  "palavra": "de",
+  "inicio": 7.32,
+  "fim": 7.36
+ },
+ {
+  "palavra": "vapor,",
+  "inicio": 7.44,
+  "fim": 8.08
+ },
+ {
+  "palavra": "vira",
+  "inicio": 8.16,
+  "fim": 8.4
+ },
+ {
+  "palavra": "balão",
+  "inicio": 8.48,
+  "fim": 8.96
+ },
+ {
+  "palavra": "e",
+  "inicio": 9.04,
+  "fim": 9.12
+ },
+ {
+  "palavra": "só",
+  "inicio": 9.2,
+  "fim": 9.36
+ },
+ {
+  "palavra": "sobra",
+  "inicio": 9.44,
+  "fim": 9.84
+ },
+ {
+  "palavra": "ar.",
+  "inicio": 9.96,
+  "fim": 10.28
+ },
+ {
+  "palavra": "Aí",
+  "inicio": 10.48,
+  "fim": 10.6
+ },
+ {
+  "palavra": "tu",
+  "inicio": 10.64,
+  "fim": 10.72
+ },
+ {
+  "palavra": "encheu",
+  "inicio": 10.8,
+  "fim": 11.04
+ },
+ {
+  "palavra": "até",
+  "inicio": 11.16,
+  "fim": 11.36
+ },
+ {
+  "palavra": "a",
+  "inicio": 11.4,
+  "fim": 11.44
+ },
+ {
+  "palavra": "beirada?",
+  "inicio": 11.48,
+  "fim": 12.2
+ },
+ {
+  "palavra": "Estourou,",
+  "inicio": 12.4,
+  "fim": 13.2
+ },
+ {
+  "palavra": "vazou",
+  "inicio": 13.24,
+  "fim": 13.6
+ },
+ {
+  "palavra": "queijo",
+  "inicio": 13.68,
+  "fim": 14.0
+ },
+ {
+  "palavra": "e",
+  "inicio": 14.04,
+  "fim": 14.08
+ },
+ {
+  "palavra": "espirrou",
+  "inicio": 14.16,
+  "fim": 14.56
+ },
+ {
+  "palavra": "óleo,",
+  "inicio": 14.64,
+  "fim": 15.04
+ },
+ {
+  "palavra": "porra.",
+  "inicio": 15.16,
+  "fim": 15.64
+ },
+ {
+  "palavra": "Coloca",
+  "inicio": 15.84,
+  "fim": 16.16
+ },
+ {
+  "palavra": "queijo",
+  "inicio": 16.24,
+  "fim": 16.56
+ },
+ {
+  "palavra": "sem",
+  "inicio": 16.68,
+  "fim": 16.8
+ },
+ {
+  "palavra": "pena,",
+  "inicio": 16.88,
+  "fim": 17.36
+ },
+ {
+  "palavra": "só",
+  "inicio": 17.52,
+  "fim": 17.68
+ },
+ {
+  "palavra": "no",
+  "inicio": 17.76,
+  "fim": 17.84
+ },
+ {
+  "palavra": "meio.",
+  "inicio": 17.92,
+  "fim": 18.32
+ },
+ {
+  "palavra": "Mussarela",
+  "inicio": 18.48,
+  "fim": 18.96
+ },
+ {
+  "palavra": "em",
+  "inicio": 19.0,
+  "fim": 19.04
+ },
+ {
+  "palavra": "cubinho,",
+  "inicio": 19.08,
+  "fim": 19.76
+ },
+ {
+  "palavra": "nada",
+  "inicio": 19.92,
+  "fim": 20.16
+ },
+ {
+  "palavra": "molhado.",
+  "inicio": 20.24,
+  "fim": 20.8
+ },
+ {
+  "palavra": "Deixa",
+  "inicio": 21.12,
+  "fim": 21.36
+ },
+ {
+  "palavra": "uns",
+  "inicio": 21.44,
+  "fim": 21.52
+ },
+ {
+  "palavra": "dois",
+  "inicio": 21.6,
+  "fim": 21.84
+ },
+ {
+  "palavra": "dedos",
+  "inicio": 21.92,
+  "fim": 22.16
+ },
+ {
+  "palavra": "de",
+  "inicio": 22.24,
+  "fim": 22.28
+ },
+ {
+  "palavra": "borda",
+  "inicio": 22.32,
+  "fim": 22.64
+ },
+ {
+  "palavra": "limpa.",
+  "inicio": 22.76,
+  "fim": 23.12
+ },
+ {
+  "palavra": "Dobra",
+  "inicio": 23.52,
+  "fim": 23.92
+ },
+ {
+  "palavra": "e",
+  "inicio": 24.0,
+  "fim": 24.08
+ },
+ {
+  "palavra": "aperta",
+  "inicio": 24.16,
+  "fim": 24.64
+ },
+ {
+  "palavra": "pra",
+  "inicio": 24.72,
+  "fim": 24.8
+ },
+ {
+  "palavra": "tirar",
+  "inicio": 24.84,
+  "fim": 25.12
+ },
+ {
+  "palavra": "o",
+  "inicio": 25.16,
+  "fim": 25.2
+ },
+ {
+  "palavra": "ar.",
+  "inicio": 25.28,
+  "fim": 25.6
+ },
+ {
+  "palavra": "Fecha",
+  "inicio": 25.92,
+  "fim": 26.16
+ },
+ {
+  "palavra": "a",
+  "inicio": 26.2,
+  "fim": 26.24
+ },
+ {
+  "palavra": "borda",
+  "inicio": 26.32,
+  "fim": 26.56
+ },
+ {
+  "palavra": "com",
+  "inicio": 26.64,
+  "fim": 26.72
+ },
+ {
+  "palavra": "o",
+  "inicio": 26.76,
+  "fim": 26.8
+ },
+ {
+  "palavra": "garfo.",
+  "inicio": 26.88,
+  "fim": 27.44
+ },
+ {
+  "palavra": "Não",
+  "inicio": 27.6,
+  "fim": 27.84
+ },
+ {
+  "palavra": "fura,",
+  "inicio": 28.0,
+  "fim": 28.4
+ },
+ {
+  "palavra": "e",
+  "inicio": 28.48,
+  "fim": 28.56
+ },
+ {
+  "palavra": "vai",
+  "inicio": 28.64,
+  "fim": 28.8
+ },
+ {
+  "palavra": "sequinho.",
+  "inicio": 28.88,
+  "fim": 29.64
+ },
+ {
+  "palavra": "Óleo",
+  "inicio": 29.84,
+  "fim": 30.0
+ },
+ {
+  "palavra": "na",
+  "inicio": 30.08,
+  "fim": 30.16
+ },
+ {
+  "palavra": "frigideira,",
+  "inicio": 30.2,
+  "fim": 30.88
+ },
+ {
+  "palavra": "no",
+  "inicio": 30.96,
+  "fim": 31.2
+ },
+ {
+  "palavra": "máximo",
+  "inicio": 31.24,
+  "fim": 31.68
+ },
+ {
+  "palavra": "até",
+  "inicio": 31.76,
+  "fim": 31.867
+ },
+ {
+  "palavra": "a",
+  "inicio": 31.893,
+  "fim": 31.92
+ },
+ {
+  "palavra": "metade.",
+  "inicio": 32.0,
+  "fim": 32.56
+ },
+ {
+  "palavra": "Tampa",
+  "inicio": 32.96,
+  "fim": 33.28
+ },
+ {
+  "palavra": "do",
+  "inicio": 33.32,
+  "fim": 33.36
+ },
+ {
+  "palavra": "lado",
+  "inicio": 33.44,
+  "fim": 33.84
+ },
+ {
+  "palavra": "antes",
+  "inicio": 34.0,
+  "fim": 34.16
+ },
+ {
+  "palavra": "de",
+  "inicio": 34.24,
+  "fim": 34.28
+ },
+ {
+  "palavra": "ligar",
+  "inicio": 34.32,
+  "fim": 34.56
+ },
+ {
+  "palavra": "o",
+  "inicio": 34.64,
+  "fim": 34.72
+ },
+ {
+  "palavra": "fogo.",
+  "inicio": 34.76,
+  "fim": 35.24
+ },
+ {
+  "palavra": "Cabo",
+  "inicio": 35.44,
+  "fim": 35.68
+ },
+ {
+  "palavra": "pra",
+  "inicio": 35.76,
+  "fim": 35.92
+ },
+ {
+  "palavra": "dentro",
+  "inicio": 36.0,
+  "fim": 36.4
+ },
+ {
+  "palavra": "e",
+  "inicio": 36.48,
+  "fim": 36.56
+ },
+ {
+  "palavra": "fica",
+  "inicio": 36.72,
+  "fim": 36.96
+ },
+ {
+  "palavra": "na",
+  "inicio": 37.0,
+  "fim": 37.04
+ },
+ {
+  "palavra": "cozinha.",
+  "inicio": 37.12,
+  "fim": 37.6
+ },
+ {
+  "palavra": "Teste:",
+  "inicio": 38.0,
+  "fim": 38.8
+ },
+ {
+  "palavra": "solta",
+  "inicio": 38.88,
+  "fim": 39.12
+ },
+ {
+  "palavra": "um",
+  "inicio": 39.16,
+  "fim": 39.2
+ },
+ {
+  "palavra": "pedacinho",
+  "inicio": 39.28,
+  "fim": 39.68
+ },
+ {
+  "palavra": "da",
+  "inicio": 39.76,
+  "fim": 39.84
+ },
+ {
+  "palavra": "massa.",
+  "inicio": 40.0,
+  "fim": 40.4
+ },
+ {
+  "palavra": "Afundou",
+  "inicio": 40.56,
+  "fim": 40.96
+ },
+ {
+  "palavra": "parado?",
+  "inicio": 41.04,
+  "fim": 41.68
+ },
+ {
+  "palavra": "Tá",
+  "inicio": 41.84,
+  "fim": 42.0
+ },
+ {
+  "palavra": "frio.",
+  "inicio": 42.08,
+  "fim": 42.6
+ },
+ {
+  "palavra": "Subiu",
+  "inicio": 42.8,
+  "fim": 43.12
+ },
+ {
+  "palavra": "chiando,",
+  "inicio": 43.24,
+  "fim": 43.76
+ },
+ {
+  "palavra": "com",
+  "inicio": 43.84,
+  "fim": 43.92
+ },
+ {
+  "palavra": "bolhinha?",
+  "inicio": 44.0,
+  "fim": 44.64
+ },
+ {
+  "palavra": "Tá",
+  "inicio": 44.8,
+  "fim": 44.92
+ },
+ {
+  "palavra": "no",
+  "inicio": 44.96,
+  "fim": 45.12
+ },
+ {
+  "palavra": "ponto.",
+  "inicio": 45.16,
+  "fim": 45.72
+ },
+ {
+  "palavra": "Escureceu",
+  "inicio": 45.92,
+  "fim": 46.64
+ },
+ {
+  "palavra": "ou",
+  "inicio": 46.72,
+  "fim": 46.8
+ },
+ {
+  "palavra": "fez",
+  "inicio": 46.88,
+  "fim": 47.0
+ },
+ {
+  "palavra": "fumaça?",
+  "inicio": 47.04,
+  "fim": 47.76
+ },
+ {
+  "palavra": "Quente",
+  "inicio": 47.92,
+  "fim": 48.24
+ },
+ {
+  "palavra": "demais.",
+  "inicio": 48.32,
+  "fim": 49.08
+ },
+ {
+  "palavra": "Frita",
+  "inicio": 49.28,
+  "fim": 49.68
+ },
+ {
+  "palavra": "poucos,",
+  "inicio": 49.72,
+  "fim": 50.28
+ },
+ {
+  "palavra": "até",
+  "inicio": 50.32,
+  "fim": 50.6
+ },
+ {
+  "palavra": "dourar",
+  "inicio": 50.64,
+  "fim": 51.04
+ },
+ {
+  "palavra": "dos",
+  "inicio": 51.12,
+  "fim": 51.2
+ },
+ {
+  "palavra": "dois",
+  "inicio": 51.28,
+  "fim": 51.52
+ },
+ {
+  "palavra": "lados.",
+  "inicio": 51.6,
+  "fim": 52.16
+ },
+ {
+  "palavra": "Pegou",
+  "inicio": 52.32,
+  "fim": 52.64
+ },
+ {
+  "palavra": "fogo?",
+  "inicio": 52.68,
+  "fim": 53.36
+ },
+ {
+  "palavra": "Desliza",
+  "inicio": 53.44,
+  "fim": 53.92
+ },
+ {
+  "palavra": "a",
+  "inicio": 53.96,
+  "fim": 54.0
+ },
+ {
+  "palavra": "tampa",
+  "inicio": 54.04,
+  "fim": 54.32
+ },
+ {
+  "palavra": "devagar,",
+  "inicio": 54.4,
+  "fim": 55.32
+ },
+ {
+  "palavra": "desliga",
+  "inicio": 55.36,
+  "fim": 56.0
+ },
+ {
+  "palavra": "e",
+  "inicio": 56.08,
+  "fim": 56.24
+ },
+ {
+  "palavra": "não",
+  "inicio": 56.32,
+  "fim": 56.56
+ },
+ {
+  "palavra": "mexe",
+  "inicio": 56.64,
+  "fim": 56.8
+ },
+ {
+  "palavra": "na",
+  "inicio": 56.88,
+  "fim": 56.96
+ },
+ {
+  "palavra": "panela.",
+  "inicio": 57.04,
+  "fim": 57.84
+ },
+ {
+  "palavra": "E",
+  "inicio": 57.92,
+  "fim": 58.0
+ },
+ {
+  "palavra": "nunca",
+  "inicio": 58.08,
+  "fim": 58.4
+ },
+ {
+  "palavra": "joga",
+  "inicio": 58.48,
+  "fim": 58.8
+ },
+ {
+  "palavra": "água.",
+  "inicio": 58.92,
+  "fim": 59.6
+ },
+ {
+  "palavra": "Parabéns!",
+  "inicio": 59.68,
+  "fim": 60.48
+ },
+ {
+  "palavra": "Agora",
+  "inicio": 60.56,
+  "fim": 60.96
+ },
+ {
+  "palavra": "tu",
+  "inicio": 61.04,
+  "fim": 61.28
+ },
+ {
+  "palavra": "sabe",
+  "inicio": 61.36,
+  "fim": 61.52
+ },
+ {
+  "palavra": "fazer",
+  "inicio": 61.6,
+  "fim": 61.84
+ },
+ {
+  "palavra": "pastel",
+  "inicio": 61.92,
+  "fim": 62.24
+ },
+ {
+  "palavra": "de",
+  "inicio": 62.28,
+  "fim": 62.32
+ },
+ {
+  "palavra": "queijo.",
+  "inicio": 62.4,
+  "fim": 62.96
+ }
+]

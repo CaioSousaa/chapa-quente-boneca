@@ -1,0 +1,3 @@
+{ "nome": "EXEMPLO A", "pele": "#e0ac85", "formato": "redondo",
+  "cabelo": { "estilo": "calvo", "cor": "#d8d4cc" }, "barba": { "estilo": "cheia", "cor": "#cfcac0" },
+  "oculos": "nenhum", "sobrancelha": { "cor": "#bdb7ac", "grossura": 1.2 }, "idade": "idoso", "batom": null, "brincos": false }

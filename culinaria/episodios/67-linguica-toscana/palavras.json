@@ -1,0 +1,812 @@
+[
+ {
+  "palavra": "E",
+  "inicio": 0.0,
+  "fim": 0.08
+ },
+ {
+  "palavra": "tu",
+  "inicio": 0.16,
+  "fim": 0.24
+ },
+ {
+  "palavra": "quer",
+  "inicio": 0.36,
+  "fim": 0.48
+ },
+ {
+  "palavra": "desintegrar",
+  "inicio": 0.56,
+  "fim": 1.28
+ },
+ {
+  "palavra": "a",
+  "inicio": 1.32,
+  "fim": 1.36
+ },
+ {
+  "palavra": "linguiça,",
+  "inicio": 1.48,
+  "fim": 1.84
+ },
+ {
+  "palavra": "é,",
+  "inicio": 1.88,
+  "fim": 1.92
+ },
+ {
+  "palavra": "infeliz",
+  "inicio": 2.04,
+  "fim": 2.48
+ },
+ {
+  "palavra": "das",
+  "inicio": 2.6,
+  "fim": 2.72
+ },
+ {
+  "palavra": "costa",
+  "inicio": 2.84,
+  "fim": 3.04
+ },
+ {
+  "palavra": "oca?",
+  "inicio": 3.12,
+  "fim": 3.76
+ },
+ {
+  "palavra": "Preta",
+  "inicio": 3.909,
+  "fim": 4.229
+ },
+ {
+  "palavra": "fora,",
+  "inicio": 4.389,
+  "fim": 4.869
+ },
+ {
+  "palavra": "crua",
+  "inicio": 4.949,
+  "fim": 5.189
+ },
+ {
+  "palavra": "dentro.",
+  "inicio": 5.269,
+  "fim": 5.869
+ },
+ {
+  "palavra": "Vem",
+  "inicio": 6.069,
+  "fim": 6.149
+ },
+ {
+  "palavra": "que",
+  "inicio": 6.229,
+  "fim": 6.269
+ },
+ {
+  "palavra": "eu",
+  "inicio": 6.309,
+  "fim": 6.389
+ },
+ {
+  "palavra": "mostro:",
+  "inicio": 6.549,
+  "fim": 7.269
+ },
+ {
+  "palavra": "meia",
+  "inicio": 7.349,
+  "fim": 7.509
+ },
+ {
+  "palavra": "xícara",
+  "inicio": 7.669,
+  "fim": 7.989
+ },
+ {
+  "palavra": "de",
+  "inicio": 8.069,
+  "fim": 8.149
+ },
+ {
+  "palavra": "água",
+  "inicio": 8.229,
+  "fim": 8.469
+ },
+ {
+  "palavra": "e",
+  "inicio": 8.629,
+  "fim": 8.709
+ },
+ {
+  "palavra": "tampa.",
+  "inicio": 8.789,
+  "fim": 9.429
+ },
+ {
+  "palavra": "Quatro",
+  "inicio": 9.669,
+  "fim": 9.909
+ },
+ {
+  "palavra": "gomos",
+  "inicio": 9.989,
+  "fim": 10.309
+ },
+ {
+  "palavra": "inteiros",
+  "inicio": 10.389,
+  "fim": 10.949
+ },
+ {
+  "palavra": "na",
+  "inicio": 10.989,
+  "fim": 11.029
+ },
+ {
+  "palavra": "frigideira",
+  "inicio": 11.109,
+  "fim": 11.509
+ },
+ {
+  "palavra": "fria,",
+  "inicio": 11.749,
+  "fim": 12.229
+ },
+ {
+  "palavra": "com",
+  "inicio": 12.309,
+  "fim": 12.389
+ },
+ {
+  "palavra": "a",
+  "inicio": 12.469,
+  "fim": 12.509
+ },
+ {
+  "palavra": "água.",
+  "inicio": 12.549,
+  "fim": 12.949
+ },
+ {
+  "palavra": "Fogo",
+  "inicio": 13.269,
+  "fim": 13.509
+ },
+ {
+  "palavra": "médio,",
+  "inicio": 13.589,
+  "fim": 14.069
+ },
+ {
+  "palavra": "uns",
+  "inicio": 14.149,
+  "fim": 14.389
+ },
+ {
+  "palavra": "dez",
+  "inicio": 14.469,
+  "fim": 14.709
+ },
+ {
+  "palavra": "minutos,",
+  "inicio": 14.789,
+  "fim": 15.349
+ },
+ {
+  "palavra": "virando",
+  "inicio": 15.429,
+  "fim": 15.749
+ },
+ {
+  "palavra": "uma",
+  "inicio": 15.909,
+  "fim": 16.069
+ },
+ {
+  "palavra": "vez.",
+  "inicio": 16.149,
+  "fim": 16.629
+ },
+ {
+  "palavra": "O",
+  "inicio": 17.029,
+  "fim": 17.109
+ },
+ {
+  "palavra": "vapor",
+  "inicio": 17.149,
+  "fim": 17.509
+ },
+ {
+  "palavra": "cozinha",
+  "inicio": 17.589,
+  "fim": 17.989
+ },
+ {
+  "palavra": "o",
+  "inicio": 18.029,
+  "fim": 18.069
+ },
+ {
+  "palavra": "meio",
+  "inicio": 18.149,
+  "fim": 18.469
+ },
+ {
+  "palavra": "sem",
+  "inicio": 18.629,
+  "fim": 18.789
+ },
+ {
+  "palavra": "queimar",
+  "inicio": 18.869,
+  "fim": 19.109
+ },
+ {
+  "palavra": "a",
+  "inicio": 19.149,
+  "fim": 19.189
+ },
+ {
+  "palavra": "tripa.",
+  "inicio": 19.269,
+  "fim": 19.669
+ },
+ {
+  "palavra": "No",
+  "inicio": 20.069,
+  "fim": 20.149
+ },
+ {
+  "palavra": "fogo",
+  "inicio": 20.189,
+  "fim": 20.469
+ },
+ {
+  "palavra": "alto,",
+  "inicio": 20.549,
+  "fim": 20.949
+ },
+ {
+  "palavra": "ela",
+  "inicio": 21.029,
+  "fim": 21.109
+ },
+ {
+  "palavra": "estoura",
+  "inicio": 21.229,
+  "fim": 21.509
+ },
+ {
+  "palavra": "igual",
+  "inicio": 21.589,
+  "fim": 21.829
+ },
+ {
+  "palavra": "pipoca",
+  "inicio": 21.949,
+  "fim": 22.229
+ },
+ {
+  "palavra": "de",
+  "inicio": 22.309,
+  "fim": 22.389
+ },
+ {
+  "palavra": "porco.",
+  "inicio": 22.469,
+  "fim": 22.869
+ },
+ {
+  "palavra": "E",
+  "inicio": 23.189,
+  "fim": 23.229
+ },
+ {
+  "palavra": "sabe",
+  "inicio": 23.269,
+  "fim": 23.429
+ },
+ {
+  "palavra": "por",
+  "inicio": 23.509,
+  "fim": 23.589
+ },
+ {
+  "palavra": "que",
+  "inicio": 23.669,
+  "fim": 23.749
+ },
+ {
+  "palavra": "racha",
+  "inicio": 23.829,
+  "fim": 24.149
+ },
+ {
+  "palavra": "sempre",
+  "inicio": 24.229,
+  "fim": 24.549
+ },
+ {
+  "palavra": "no",
+  "inicio": 24.629,
+  "fim": 24.709
+ },
+ {
+  "palavra": "comprimento?",
+  "inicio": 24.789,
+  "fim": 25.429
+ },
+ {
+  "palavra": "A",
+  "inicio": 25.829,
+  "fim": 25.909
+ },
+ {
+  "palavra": "tripa",
+  "inicio": 26.069,
+  "fim": 26.469
+ },
+ {
+  "palavra": "é",
+  "inicio": 26.509,
+  "fim": 26.549
+ },
+ {
+  "palavra": "um",
+  "inicio": 26.589,
+  "fim": 26.629
+ },
+ {
+  "palavra": "balão",
+  "inicio": 26.709,
+  "fim": 27.029
+ },
+ {
+  "palavra": "sob",
+  "inicio": 27.109,
+  "fim": 27.269
+ },
+ {
+  "palavra": "pressão,",
+  "inicio": 27.349,
+  "fim": 27.909
+ },
+ {
+  "palavra": "e",
+  "inicio": 28.149,
+  "fim": 28.229
+ },
+ {
+  "palavra": "a",
+  "inicio": 28.269,
+  "fim": 28.309
+ },
+ {
+  "palavra": "força",
+  "inicio": 28.389,
+  "fim": 28.629
+ },
+ {
+  "palavra": "em",
+  "inicio": 28.709,
+  "fim": 28.789
+ },
+ {
+  "palavra": "volta",
+  "inicio": 28.869,
+  "fim": 29.269
+ },
+ {
+  "palavra": "é",
+  "inicio": 29.349,
+  "fim": 29.389
+ },
+ {
+  "palavra": "o",
+  "inicio": 29.429,
+  "fim": 29.509
+ },
+ {
+  "palavra": "dobro.",
+  "inicio": 29.589,
+  "fim": 30.229
+ },
+ {
+  "palavra": "Destampa",
+  "inicio": 30.469,
+  "fim": 31.109
+ },
+ {
+  "palavra": "e",
+  "inicio": 31.189,
+  "fim": 31.269
+ },
+ {
+  "palavra": "deixa",
+  "inicio": 31.349,
+  "fim": 31.589
+ },
+ {
+  "palavra": "a",
+  "inicio": 31.629,
+  "fim": 31.669
+ },
+ {
+  "palavra": "água",
+  "inicio": 31.749,
+  "fim": 31.909
+ },
+ {
+  "palavra": "secar.",
+  "inicio": 32.029,
+  "fim": 32.389
+ },
+ {
+  "palavra": "Corta",
+  "inicio": 32.709,
+  "fim": 32.949
+ },
+ {
+  "palavra": "em",
+  "inicio": 32.989,
+  "fim": 33.029
+ },
+ {
+  "palavra": "rodelas",
+  "inicio": 33.109,
+  "fim": 33.589
+ },
+ {
+  "palavra": "na",
+  "inicio": 33.629,
+  "fim": 33.669
+ },
+ {
+  "palavra": "diagonal.",
+  "inicio": 33.749,
+  "fim": 34.309
+ },
+ {
+  "palavra": "Fogo",
+  "inicio": 34.629,
+  "fim": 34.869
+ },
+ {
+  "palavra": "médio-alto,",
+  "inicio": 34.949,
+  "fim": 35.829
+ },
+ {
+  "palavra": "sem",
+  "inicio": 35.909,
+  "fim": 36.069
+ },
+ {
+  "palavra": "amontoar,",
+  "inicio": 36.149,
+  "fim": 36.949
+ },
+ {
+  "palavra": "dois",
+  "inicio": 37.029,
+  "fim": 37.189
+ },
+ {
+  "palavra": "a",
+  "inicio": 37.269,
+  "fim": 37.349
+ },
+ {
+  "palavra": "três",
+  "inicio": 37.429,
+  "fim": 37.589
+ },
+ {
+  "palavra": "minutos",
+  "inicio": 37.669,
+  "fim": 38.069
+ },
+ {
+  "palavra": "de",
+  "inicio": 38.149,
+  "fim": 38.229
+ },
+ {
+  "palavra": "cada",
+  "inicio": 38.309,
+  "fim": 38.549
+ },
+ {
+  "palavra": "lado.",
+  "inicio": 38.589,
+  "fim": 38.949
+ },
+ {
+  "palavra": "Doura",
+  "inicio": 39.269,
+  "fim": 39.509
+ },
+ {
+  "palavra": "na",
+  "inicio": 39.589,
+  "fim": 39.669
+ },
+ {
+  "palavra": "própria",
+  "inicio": 39.749,
+  "fim": 40.069
+ },
+ {
+  "palavra": "gordura,",
+  "inicio": 40.109,
+  "fim": 40.709
+ },
+ {
+  "palavra": "e",
+  "inicio": 40.749,
+  "fim": 40.789
+ },
+ {
+  "palavra": "sem",
+  "inicio": 40.869,
+  "fim": 41.109
+ },
+ {
+  "palavra": "sal,",
+  "inicio": 41.189,
+  "fim": 41.509
+ },
+ {
+  "palavra": "que",
+  "inicio": 41.589,
+  "fim": 41.629
+ },
+ {
+  "palavra": "ela",
+  "inicio": 41.669,
+  "fim": 41.749
+ },
+ {
+  "palavra": "já",
+  "inicio": 41.909,
+  "fim": 42.069
+ },
+ {
+  "palavra": "vem",
+  "inicio": 42.149,
+  "fim": 42.309
+ },
+ {
+  "palavra": "salgada.",
+  "inicio": 42.429,
+  "fim": 43.029
+ },
+ {
+  "palavra": "Ponto:",
+  "inicio": 43.189,
+  "fim": 43.909
+ },
+ {
+  "palavra": "corta",
+  "inicio": 44.016,
+  "fim": 44.229
+ },
+ {
+  "palavra": "a",
+  "inicio": 44.256,
+  "fim": 44.282
+ },
+ {
+  "palavra": "mais",
+  "inicio": 44.309,
+  "fim": 44.549
+ },
+ {
+  "palavra": "grossa",
+  "inicio": 44.629,
+  "fim": 45.002
+ },
+ {
+  "palavra": "ao",
+  "inicio": 45.056,
+  "fim": 45.109
+ },
+ {
+  "palavra": "meio.",
+  "inicio": 45.189,
+  "fim": 45.709
+ },
+ {
+  "palavra": "Firme,",
+  "inicio": 45.909,
+  "fim": 46.549
+ },
+ {
+  "palavra": "nada",
+  "inicio": 46.629,
+  "fim": 46.869
+ },
+ {
+  "palavra": "rosado",
+  "inicio": 46.949,
+  "fim": 47.509
+ },
+ {
+  "palavra": "e",
+  "inicio": 47.589,
+  "fim": 47.669
+ },
+ {
+  "palavra": "caldo",
+  "inicio": 47.749,
+  "fim": 47.989
+ },
+ {
+  "palavra": "claro.",
+  "inicio": 48.069,
+  "fim": 48.469
+ },
+ {
+  "palavra": "Rosadinha?",
+  "inicio": 48.789,
+  "fim": 49.629
+ },
+ {
+  "palavra": "Volta",
+  "inicio": 49.829,
+  "fim": 50.149
+ },
+ {
+  "palavra": "pra",
+  "inicio": 50.189,
+  "fim": 50.229
+ },
+ {
+  "palavra": "panela:",
+  "inicio": 50.309,
+  "fim": 51.029
+ },
+ {
+  "palavra": "é",
+  "inicio": 51.109,
+  "fim": 51.189
+ },
+ {
+  "palavra": "porco",
+  "inicio": 51.269,
+  "fim": 51.509
+ },
+ {
+  "palavra": "cru,",
+  "inicio": 51.669,
+  "fim": 52.149
+ },
+ {
+  "palavra": "e",
+  "inicio": 52.189,
+  "fim": 52.229
+ },
+ {
+  "palavra": "rosado",
+  "inicio": 52.309,
+  "fim": 52.869
+ },
+ {
+  "palavra": "só",
+  "inicio": 53.029,
+  "fim": 53.109
+ },
+ {
+  "palavra": "bochecha",
+  "inicio": 53.189,
+  "fim": 53.669
+ },
+ {
+  "palavra": "de",
+  "inicio": 53.709,
+  "fim": 53.749
+ },
+ {
+  "palavra": "neném.",
+  "inicio": 53.869,
+  "fim": 54.149
+ },
+ {
+  "palavra": "Parabéns!",
+  "inicio": 54.549,
+  "fim": 55.389
+ },
+ {
+  "palavra": "Agora",
+  "inicio": 55.509,
+  "fim": 55.869
+ },
+ {
+  "palavra": "você",
+  "inicio": 55.909,
+  "fim": 56.229
+ },
+ {
+  "palavra": "sabe",
+  "inicio": 56.309,
+  "fim": 56.549
+ },
+ {
+  "palavra": "fazer",
+  "inicio": 56.589,
+  "fim": 56.869
+ },
+ {
+  "palavra": "linguiça",
+  "inicio": 56.989,
+  "fim": 57.349
+ },
+ {
+  "palavra": "toscana",
+  "inicio": 57.429,
+  "fim": 57.829
+ },
+ {
+  "palavra": "na",
+  "inicio": 57.869,
+  "fim": 57.909
+ },
+ {
+  "palavra": "frigideira.",
+  "inicio": 58.069,
+  "fim": 58.949
+ },
+ {
+  "palavra": "A",
+  "inicio": 58.989,
+  "fim": 59.029
+ },
+ {
+  "palavra": "versão",
+  "inicio": 59.109,
+  "fim": 59.349
+ },
+ {
+  "palavra": "acebolada",
+  "inicio": 59.469,
+  "fim": 59.989
+ },
+ {
+  "palavra": "tá",
+  "inicio": 60.069,
+  "fim": 60.229
+ },
+ {
+  "palavra": "na",
+  "inicio": 60.269,
+  "fim": 60.309
+ },
+ {
+  "palavra": "nossa",
+  "inicio": 60.349,
+  "fim": 60.549
+ },
+ {
+  "palavra": "apostila.",
+  "inicio": 60.589,
+  "fim": 61.429
+ },
+ {
+  "palavra": "Link",
+  "inicio": 61.549,
+  "fim": 61.669
+ },
+ {
+  "palavra": "na",
+  "inicio": 61.749,
+  "fim": 61.829
+ },
+ {
+  "palavra": "bio.",
+  "inicio": 61.949,
+  "fim": 62.309
+ }
+]
