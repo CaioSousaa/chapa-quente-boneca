@@ -1,3 +1,0 @@
-{ "nome": "EXEMPLO B", "pele": "#c98e6a", "formato": "fino",
-  "cabelo": { "estilo": "lado", "cor": "#2a1c14" }, "barba": { "estilo": "nenhuma" },
-  "oculos": "aro-fino", "sobrancelha": { "grossura": 1.0 }, "idade": "jovem", "batom": null, "brincos": false }

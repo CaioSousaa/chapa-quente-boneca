@@ -1,21 +1,32 @@
-# Chapa Quente: a Cozinheira 3D
+# Animação 2D: comentários de filmes
 
-Code for the Chapa Quente recipe videos with the 3D Cozinheira (the doll), copied from `tiktok-videos/`. Media (audio, renders, mp4) is left out.
+Roteiros para vídeos curtos em animação 2D que comentam filmes. Cada vídeo:
+1. apresenta os pontos da crítica;
+2. mostra o que o público está dizendo (X, notas de público, bilheteria);
+3. levanta uma questão;
+4. chama quem assiste para comentar.
 
-## Layout
+## Estrutura
 
-- `estudio/`: the render engine. `src/motor.js` is the Three.js engine and `render.mjs` renders a scene with Playwright (Chromium) to mp4.
-- `culinaria/base/`: shared modules. The `Cozinheira` class lives in `modelos.js`. `LEIAME.md` explains how to start an episode from these files.
-- `culinaria/episodios/`: one folder per episode, with its scene (`cena.js`), parts (`pecasNN.js`), script and timing files. The Natal episodes (71–90) carry the latest `modelos.js`.
-- `culinaria/politicos/`: characters for the duel line.
-- `culinaria/*.md`: production prompts and rules.
-- `nessa-cidade/`: scripts for the 2D "Nessa cidade" series. `vingadores-doutor-destino/` holds the research on X reactions to Vingadores: Doutor Destino (`pesquisa.md`) and four scripts (`roteiros.md`, narration in `fala-0N.txt`).
+- `filmes/<filme>/pesquisa.md`: o que a crítica e o público estão falando, com notas, furos, polêmicas e elogios, e as fontes.
+- `filmes/<filme>/roteiros.md`: os roteiros, com a cena 2D de cada fala, a legenda e a capa.
+- `filmes/<filme>/fala-0N.txt`: só a narração de cada roteiro, para gerar a voz.
 
-## Setup
+## Regras dos roteiros
 
-```bash
-cd estudio
-npm install
-```
+- **Duração:** de 61 a 75 s (de 810 a 860 caracteres de narração).
+- **Gancho:** em forma de pergunta, falado e escrito no quadro 0.
+- **Final:** pergunta para os comentários.
+- **Pesquisa:** vem antes do roteiro. Números só entram se estiverem confirmados em site ou imprensa; o que só aparece no X fica marcado [A CONFERIR] e não vai para a fala.
+- **Na tela:** personagens e objetos 2D genéricos. Nada de logo, pôster, trecho do filme ou rosto de ator. Os tweets são parafraseados e nunca aparecem os @ de pessoas comuns.
+- **Spoiler:** os roteiros com spoiler levam o selo "⚠️ SPOILER" no quadro 0 e na legenda.
+- **Palavrão:** só na narração e censurado na tela. Nunca na legenda, na capa ou nas hashtags.
 
-Chromium comes from `~/.cache/ms-playwright` (playwright-core 1.56.1).
+## Filmes
+
+- `vingadores-doutor-destino/`: Vingadores: Doutor Destino (Avengers: Doomsday), pesquisa de 21/12/2026 e 5 roteiros:
+  1. Bom ou bomba?
+  2. Quem é o Capitão América agora?
+  3. Os 5 furos mais comentados
+  4. A cena exclusiva da sala premium
+  5. O Homem de Ferro de vilão
