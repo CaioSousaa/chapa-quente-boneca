@@ -6,6 +6,10 @@ Roteiros para vídeos curtos em animação 2D que comentam filmes. Cada vídeo:
 3. levanta uma questão;
 4. chama quem assiste para comentar.
 
+## Canal
+
+**Me Devolve o Ingresso** (@medevolveoingresso). A foto de perfil fica em `canal/avatar.png`, com o desenho editável em `canal/avatar.svg`.
+
 ## Estrutura
 
 - `filmes/<filme>/pesquisa.md`: o que a crítica e o público estão falando, com notas, furos, polêmicas e elogios, e as fontes.
