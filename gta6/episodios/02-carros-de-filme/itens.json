@@ -1,0 +1,159 @@
+{
+ "titulo": [
+  "CARROS DE FILME",
+  "ESCONDIDOS NO GTA 6"
+ ],
+ "fonte": "fontes/SpeirsTheAmazingHD_tVC_t7fW4xw.mp4",
+ "corte_topo": 0,
+ "marcador": true,
+ "itens": [
+  {
+   "gatilho": "Ghostbusters",
+   "mapa": {
+    "t": 437.6,
+    "x": 0.5,
+    "fonte": "fontes/BRO YOU WACK_L000A4DWCUI.mp4"
+   },
+   "clipes": [
+    {
+     "t": 516.0,
+     "x": 0.6
+    },
+    {
+     "t": 534.0,
+     "x": 0.52
+    },
+    {
+     "t": 570.0,
+     "x": 0.5
+    }
+   ],
+   "foto": {
+    "t": 534.0,
+    "x": 0.52
+   }
+  },
+  {
+   "gatilho": "Jurassic",
+   "clipes": [
+    {
+     "t": 24.0,
+     "x": 0.5
+    },
+    {
+     "t": 54.0,
+     "x": 0.5
+    },
+    {
+     "t": 72.0,
+     "x": 0.47
+    }
+   ],
+   "foto": {
+    "t": 24.0,
+    "x": 0.5
+   },
+   "mapa": {
+    "t": 8.0,
+    "x": 0.5,
+    "fonte": "fontes/TheGamingRevolution_zYjU1j_REgo.mp4"
+   }
+  },
+  {
+   "gatilho": "Scarface",
+   "clipes": [
+    {
+     "t": 1212.0,
+     "x": 0.55
+    },
+    {
+     "t": 1224.0,
+     "x": 0.58
+    },
+    {
+     "t": 1240.0,
+     "x": 0.54
+    }
+   ],
+   "foto": {
+    "t": 1224.0,
+    "x": 0.58
+   },
+   "mapa": {
+    "t": 14.0,
+    "x": 0.5,
+    "fonte": "fontes/xGarbett_Fyo5BAMXGR4.mp4"
+   }
+  },
+  {
+   "gatilho": "Toretto",
+   "mapa": {
+    "t": 28.6,
+    "x": 0.5,
+    "fonte": "fontes/Maka91Productions_F8QqCqhDw8w.mp4"
+   },
+   "clipes": [
+    {
+     "t": 47.0,
+     "x": 0.53,
+     "fonte": "fontes/Maka91Productions_F8QqCqhDw8w.mp4"
+    },
+    {
+     "t": 50.0,
+     "x": 0.45,
+     "fonte": "fontes/Maka91Productions_F8QqCqhDw8w.mp4"
+    },
+    {
+     "t": 52.5,
+     "x": 0.52,
+     "fonte": "fontes/Maka91Productions_F8QqCqhDw8w.mp4"
+    }
+   ],
+   "foto": {
+    "t": 49.0,
+    "x": 0.45,
+    "fonte": "fontes/Maka91Productions_F8QqCqhDw8w.mp4"
+   }
+  },
+  {
+   "gatilho": "Mas",
+   "mapa": {
+    "t": 110.8,
+    "x": 0.5,
+    "fonte": "fontes/ImHybrid_9Vn-Z6UiTa0.mp4"
+   },
+   "clipes": [
+    {
+     "t": 251.0,
+     "x": 0.55,
+     "fonte": "fontes/DPJ_m8touRIwKkQ.mp4"
+    },
+    {
+     "t": 302.0,
+     "x": 0.5,
+     "fonte": "fontes/DPJ_m8touRIwKkQ.mp4"
+    },
+    {
+     "t": 316.0,
+     "x": 0.49,
+     "fonte": "fontes/DPJ_m8touRIwKkQ.mp4"
+    }
+   ],
+   "foto": {
+    "t": 253.0,
+    "x": 0.55,
+    "fonte": "fontes/DPJ_m8touRIwKkQ.mp4"
+   }
+  }
+ ],
+ "fecho": {
+  "gatilho": "Salva",
+  "clipes": [
+   {
+    "t": 321.0,
+    "x": 0.5,
+    "fonte": "fontes/DPJ_m8touRIwKkQ.mp4"
+   }
+  ]
+ }
+}

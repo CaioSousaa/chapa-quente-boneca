@@ -1,0 +1,199 @@
+{
+ "titulo": [
+  "ARMAS LENDÁRIAS",
+  "NA ÁGUA E NO TELHADO"
+ ],
+ "fonte": "fontes/Zancudo_L8Dws9-e1NY.mp4",
+ "corte_topo": 0,
+ "marcador": true,
+ "itens": [
+  {
+   "gatilho": "Low",
+   "mapa": {
+    "t": 7.5,
+    "x": 0.56,
+    "fonte": "fontes/100% Guides_atk3i089w8I.mp4"
+   },
+   "clipes": [
+    {
+     "t": 18.0,
+     "x": 0.53,
+     "fonte": "fontes/100% Guides_atk3i089w8I.mp4"
+    },
+    {
+     "t": 25.5,
+     "x": 0.53,
+     "fonte": "fontes/100% Guides_atk3i089w8I.mp4"
+    },
+    {
+     "t": 27.0,
+     "x": 0.53,
+     "fonte": "fontes/100% Guides_atk3i089w8I.mp4"
+    },
+    {
+     "t": 30.0,
+     "x": 0.53,
+     "fonte": "fontes/100% Guides_atk3i089w8I.mp4"
+    }
+   ],
+   "foto": {
+    "t": 27.0,
+    "x": 0.53,
+    "fonte": "fontes/100% Guides_atk3i089w8I.mp4"
+   }
+  },
+  {
+   "gatilho": "Patriarch",
+   "mapa": {
+    "t": 5.9,
+    "x": 0.47,
+    "fonte": "fontes/100% Guides_glzP89eXLyg.mp4"
+   },
+   "clipes": [
+    {
+     "t": 9.5,
+     "x": 0.45,
+     "fonte": "fontes/100% Guides_glzP89eXLyg.mp4"
+    },
+    {
+     "t": 17.0,
+     "x": 0.5,
+     "fonte": "fontes/100% Guides_glzP89eXLyg.mp4"
+    },
+    {
+     "t": 25.0,
+     "x": 0.45,
+     "fonte": "fontes/100% Guides_glzP89eXLyg.mp4"
+    }
+   ],
+   "foto": {
+    "t": 25.5,
+    "x": 0.45,
+    "fonte": "fontes/100% Guides_glzP89eXLyg.mp4"
+   }
+  },
+  {
+   "gatilho": "Drug",
+   "clipes": [
+    {
+     "t": 220.0,
+     "x": 0.5
+    },
+    {
+     "t": 229.0,
+     "x": 0.52
+    },
+    {
+     "t": 238.0,
+     "x": 0.55
+    }
+   ],
+   "foto": {
+    "t": 229.0,
+    "x": 0.5
+   },
+   "mapa": {
+    "t": 0.3,
+    "x": 0.5,
+    "fonte": "fontes/100% Guides_10sYwUR0ads.mp4"
+   }
+  },
+  {
+   "gatilho": "Shark",
+   "clipes": [
+    {
+     "t": 395.0,
+     "x": 0.6
+    },
+    {
+     "t": 398.0,
+     "x": 0.55
+    },
+    {
+     "t": 401.0,
+     "x": 0.5
+    }
+   ],
+   "foto": {
+    "t": 398.0,
+    "x": 0.55
+   },
+   "mapa": {
+    "t": 0.3,
+    "x": 0.56,
+    "fonte": "fontes/100% Guides_niTe0L_xrJg.mp4"
+   }
+  },
+  {
+   "gatilho": "Double",
+   "clipes": [
+    {
+     "t": 153.0,
+     "x": 0.62
+    },
+    {
+     "t": 162.0,
+     "x": 0.5
+    },
+    {
+     "t": 168.0,
+     "x": 0.45
+    }
+   ],
+   "foto": {
+    "t": 170.0,
+    "x": 0.45
+   },
+   "mapa": {
+    "t": 0.3,
+    "x": 0.5,
+    "fonte": "fontes/100% Guides_rcmxlCh_wf8.mp4"
+   }
+  },
+  {
+   "gatilho": "Mas",
+   "mapa": {
+    "t": 193.7,
+    "x": 0.5,
+    "fonte": "fontes/Incredilags_BSdqqAMnT8E.mp4"
+   },
+   "clipes": [
+    {
+     "t": 93.0,
+     "x": 0.4,
+     "fonte": "fontes/Incredilags_BSdqqAMnT8E.mp4"
+    },
+    {
+     "t": 99.0,
+     "x": 0.55,
+     "fonte": "fontes/Incredilags_BSdqqAMnT8E.mp4"
+    },
+    {
+     "t": 216.0,
+     "x": 0.42,
+     "fonte": "fontes/Incredilags_BSdqqAMnT8E.mp4"
+    },
+    {
+     "t": 252.0,
+     "x": 0.45,
+     "fonte": "fontes/Incredilags_BSdqqAMnT8E.mp4"
+    }
+   ],
+   "foto": {
+    "t": 252.0,
+    "x": 0.45,
+    "fonte": "fontes/Incredilags_BSdqqAMnT8E.mp4"
+   }
+  }
+ ],
+ "fecho": {
+  "gatilho": "Salva",
+  "clipes": [
+   {
+    "t": 255.0,
+    "x": 0.5,
+    "fonte": "fontes/Incredilags_BSdqqAMnT8E.mp4"
+   }
+  ]
+ }
+}

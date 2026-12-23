@@ -1,0 +1,142 @@
+{
+ "titulo": [
+  "O OVO NO TOPO",
+  "DA TORRE NO GTA 6"
+ ],
+ "fonte": "fontes/100% Guides_KjDuM1wfGnI.mp4",
+ "corte_topo": 0,
+ "marcador": false,
+ "itens": [
+  {
+   "gatilho": "Primeiro",
+   "mapa": {
+    "t": 2.3,
+    "x": 0.5,
+    "fonte": "fontes/Postmode_ZHRcZCXxFDQ.mp4"
+   },
+   "clipes": [
+    {
+     "t": 40.0,
+     "x": 0.5,
+     "fonte": "fontes/ECH Gaming_1JzRCrvaeX8.mp4"
+    },
+    {
+     "t": 16.5,
+     "x": 0.58
+    }
+   ],
+   "foto": {
+    "t": 16.5,
+    "x": 0.58
+   }
+  },
+  {
+   "gatilho": "Sobe",
+   "clipes": [
+    {
+     "t": 70.0,
+     "x": 0.5,
+     "fonte": "fontes/ECH Gaming_1JzRCrvaeX8.mp4"
+    },
+    {
+     "t": 120.0,
+     "x": 0.55,
+     "fonte": "fontes/ECH Gaming_1JzRCrvaeX8.mp4"
+    },
+    {
+     "t": 56.0,
+     "x": 0.58
+    }
+   ],
+   "foto": {
+    "t": 120.0,
+    "x": 0.55,
+    "fonte": "fontes/ECH Gaming_1JzRCrvaeX8.mp4"
+   }
+  },
+  {
+   "gatilho": "Ninho",
+   "clipes": [
+    {
+     "t": 72.0,
+     "x": 0.5
+    },
+    {
+     "t": 76.0,
+     "x": 0.58
+    },
+    {
+     "t": 79.0,
+     "x": 0.6
+    }
+   ],
+   "foto": {
+    "t": 77.0,
+    "x": 0.6
+   }
+  },
+  {
+   "gatilho": "Joga",
+   "clipes": [
+    {
+     "t": 85.0,
+     "x": 0.42
+    },
+    {
+     "t": 87.5,
+     "x": 0.56
+    },
+    {
+     "t": 91.0,
+     "x": 0.45
+    },
+    {
+     "t": 96.0,
+     "x": 0.45
+    }
+   ],
+   "foto": {
+    "t": 88.0,
+    "x": 0.5
+   }
+  },
+  {
+   "gatilho": "Bônus",
+   "clipes": [
+    {
+     "t": 113.0,
+     "x": 0.5
+    },
+    {
+     "t": 470.0,
+     "x": 0.5,
+     "fonte": "fontes/ECH Gaming_1JzRCrvaeX8.mp4"
+    },
+    {
+     "t": 485.0,
+     "x": 0.53,
+     "fonte": "fontes/ECH Gaming_1JzRCrvaeX8.mp4"
+    },
+    {
+     "t": 565.0,
+     "x": 0.5,
+     "fonte": "fontes/ECH Gaming_1JzRCrvaeX8.mp4"
+    }
+   ],
+   "foto": {
+    "t": 486.0,
+    "x": 0.5,
+    "fonte": "fontes/ECH Gaming_1JzRCrvaeX8.mp4"
+   }
+  }
+ ],
+ "fecho": {
+  "gatilho": "Salva",
+  "clipes": [
+   {
+    "t": 87.5,
+    "x": 0.56
+   }
+  ]
+ }
+}

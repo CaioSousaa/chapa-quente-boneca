@@ -1,0 +1,142 @@
+{
+ "titulo": [
+  "BANCO PEQUENO OU",
+  "BANCO GRANDE?"
+ ],
+ "fonte": "fontes/ConCon_R9GAZSgVrQk.mp4",
+ "corte_topo": 0,
+ "marcador": true,
+ "itens": [
+  {
+   "gatilho": "Pequeno",
+   "clipes": [
+    {
+     "t": 2.0,
+     "x": 0.45,
+     "fonte": "fontes/Fullgrain_tezwIT2PrbI.mp4"
+    },
+    {
+     "t": 100.0,
+     "x": 0.55,
+     "fonte": "fontes/Fullgrain_tezwIT2PrbI.mp4"
+    },
+    {
+     "t": 72.0,
+     "x": 0.5,
+     "fonte": "fontes/Fullgrain_tezwIT2PrbI.mp4"
+    }
+   ],
+   "foto": {
+    "t": 100.0,
+    "x": 0.55,
+    "fonte": "fontes/Fullgrain_tezwIT2PrbI.mp4"
+   },
+   "mapa": {
+    "t": 1983.3,
+    "x": 0.45,
+    "fonte": "fontes/Grand Theft Guides_pG3CDeOjJjE.mp4",
+    "corte_topo": 180,
+    "corte_base": 160
+   }
+  },
+  {
+   "gatilho": "Bayside",
+   "clipes": [
+    {
+     "t": 9.7,
+     "x": 0.5,
+     "fonte": "fontes/ConCon_q7stsRWyKJ8.mp4"
+    },
+    {
+     "t": 33.0,
+     "x": 0.55,
+     "fonte": "fontes/ConCon_q7stsRWyKJ8.mp4"
+    },
+    {
+     "t": 104.0,
+     "x": 0.45,
+     "fonte": "fontes/ConCon_q7stsRWyKJ8.mp4"
+    }
+   ],
+   "foto": {
+    "t": 9.7,
+    "x": 0.5,
+    "fonte": "fontes/ConCon_q7stsRWyKJ8.mp4"
+   },
+   "mapa": {
+    "t": 5.9,
+    "x": 0.55,
+    "fonte": "fontes/ConCon_q7stsRWyKJ8.mp4"
+   }
+  },
+  {
+   "gatilho": "Grande",
+   "clipes": [
+    {
+     "t": 45.0,
+     "x": 0.62,
+     "fonte": "fontes/IGN_6YR8yrrKatM.mp4"
+    },
+    {
+     "t": 19.6,
+     "x": 0.5,
+     "fonte": "fontes/IGN_6YR8yrrKatM.mp4"
+    },
+    {
+     "t": 54.0,
+     "x": 0.42,
+     "fonte": "fontes/IGN_6YR8yrrKatM.mp4"
+    }
+   ],
+   "foto": {
+    "t": 45.0,
+    "x": 0.62,
+    "fonte": "fontes/IGN_6YR8yrrKatM.mp4"
+   },
+   "mapa": {
+    "t": 115.6,
+    "x": 0.52,
+    "fonte": "fontes/IGN_6YR8yrrKatM.mp4"
+   }
+  },
+  {
+   "gatilho": "Mas",
+   "clipes": [
+    {
+     "t": 92.0,
+     "x": 0.42
+    },
+    {
+     "t": 98.0,
+     "x": 0.4
+    },
+    {
+     "t": 108.0,
+     "x": 0.45
+    }
+   ],
+   "foto": {
+    "t": 92.0,
+    "x": 0.42
+   },
+   "mapa": {
+    "t": 12.0,
+    "x": 0.53
+   }
+  }
+ ],
+ "fecho": {
+  "gatilho": "Salva",
+  "clipes": [
+   {
+    "t": 101.0,
+    "x": 0.42
+   },
+   {
+    "t": 12.3,
+    "x": 0.33,
+    "fonte": "fontes/IGN_6YR8yrrKatM.mp4"
+   }
+  ]
+ }
+}

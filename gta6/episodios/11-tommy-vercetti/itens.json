@@ -1,0 +1,229 @@
+{
+ "titulo": [
+  "SEGREDOS DO TOMMY",
+  "NO GTA 6"
+ ],
+ "fonte": "fontes/GTA Series Videos_PIfk0s6Qe8Y.mp4",
+ "corte_topo": 0,
+ "marcador": false,
+ "abertura": [
+  {
+   "t": 944.0,
+   "x": 0.58
+  },
+  {
+   "t": 44.0,
+   "x": 0.55
+  }
+ ],
+ "itens": [
+  {
+   "gatilho": "ponta",
+   "mapa": {
+    "t": 135.1,
+    "x": 0.47,
+    "fonte": "fontes/Phantom UK_qBoroEiAn3w.mp4",
+    "corte_topo": 80
+   },
+   "clipes": [
+    {
+     "t": 140.0,
+     "x": 0.52,
+     "fonte": "fontes/Phantom UK_qBoroEiAn3w.mp4"
+    },
+    {
+     "t": 60.0,
+     "x": 0.42,
+     "fonte": "fontes/Puzzle Knows_wz-epXhcKOs.mp4",
+     "corte_base": 170
+    },
+    {
+     "t": 175.0,
+     "x": 0.5,
+     "fonte": "fontes/Phantom UK_qBoroEiAn3w.mp4"
+    }
+   ],
+   "foto": {
+    "t": 140.0,
+    "x": 0.55,
+    "fonte": "fontes/Phantom UK_qBoroEiAn3w.mp4"
+   }
+  },
+  {
+   "gatilho": "Contêiner",
+   "clipes": [
+    {
+     "t": 27.0,
+     "x": 0.44,
+     "fonte": "fontes/Puzzle Knows_wz-epXhcKOs.mp4",
+     "corte_base": 170
+    },
+    {
+     "t": 82.0,
+     "x": 0.45,
+     "fonte": "fontes/Puzzle Knows_wz-epXhcKOs.mp4",
+     "corte_base": 170
+    },
+    {
+     "t": 140.0,
+     "x": 0.44,
+     "fonte": "fontes/Puzzle Knows_wz-epXhcKOs.mp4",
+     "corte_base": 170
+    },
+    {
+     "t": 185.0,
+     "x": 0.32,
+     "fonte": "fontes/Puzzle Knows_wz-epXhcKOs.mp4",
+     "corte_base": 170
+    }
+   ],
+   "foto": {
+    "t": 140.0,
+    "x": 0.44,
+    "fonte": "fontes/Puzzle Knows_wz-epXhcKOs.mp4"
+   }
+  },
+  {
+   "gatilho": "Torre",
+   "mapa": {
+    "t": 82.6,
+    "x": 0.53,
+    "corte_topo": 80
+   },
+   "clipes": [
+    {
+     "t": 112.0,
+     "x": 0.5
+    },
+    {
+     "t": 144.0,
+     "x": 0.37
+    },
+    {
+     "t": 159.0,
+     "x": 0.5
+    }
+   ],
+   "foto": {
+    "t": 159.0,
+    "x": 0.5
+   }
+  },
+  {
+   "gatilho": "subestações",
+   "mapa": {
+    "t": 226.4,
+    "x": 0.53,
+    "corte_topo": 80
+   },
+   "clipes": [
+    {
+     "t": 303.5,
+     "x": 0.5
+    },
+    {
+     "t": 403.5,
+     "x": 0.47
+    },
+    {
+     "t": 442.0,
+     "x": 0.5
+    },
+    {
+     "t": 643.0,
+     "x": 0.4
+    }
+   ],
+   "foto": {
+    "t": 643.0,
+    "x": 0.42
+   }
+  },
+  {
+   "gatilho": "Reator",
+   "mapa": {
+    "t": 848.2,
+    "x": 0.53,
+    "corte_topo": 80
+   },
+   "clipes": [
+    {
+     "t": 920.0,
+     "x": 0.45
+    },
+    {
+     "t": 935.5,
+     "x": 0.5
+    },
+    {
+     "t": 942.0,
+     "x": 0.6
+    }
+   ],
+   "foto": {
+    "t": 942.0,
+    "x": 0.6
+   }
+  },
+  {
+   "gatilho": "Malibu",
+   "clipes": [
+    {
+     "t": 990.0,
+     "x": 0.45
+    },
+    {
+     "t": 1085.0,
+     "x": 0.55
+    },
+    {
+     "t": 972.0,
+     "x": 0.42
+    }
+   ],
+   "foto": {
+    "t": 990.0,
+    "x": 0.45
+   }
+  },
+  {
+   "gatilho": "Prêmio",
+   "clipes": [
+    {
+     "t": 36.0,
+     "x": 0.52
+    },
+    {
+     "t": 150.0,
+     "x": 0.5,
+     "fonte": "fontes/Shirrako_ZZdJmu00bME.mp4"
+    },
+    {
+     "t": 264.0,
+     "x": 0.38,
+     "fonte": "fontes/Shirrako_ZZdJmu00bME.mp4"
+    }
+   ],
+   "foto": {
+    "t": 36.0,
+    "x": 0.52
+   }
+  }
+ ],
+ "fecho": {
+  "gatilho": "Salva",
+  "clipes": [
+   {
+    "t": 276.0,
+    "x": 0.42,
+    "fonte": "fontes/Shirrako_ZZdJmu00bME.mp4"
+   },
+   {
+    "t": 186.0,
+    "x": 0.5,
+    "fonte": "fontes/Shirrako_ZZdJmu00bME.mp4"
+   }
+  ]
+ },
+ "corte_base": 150
+}

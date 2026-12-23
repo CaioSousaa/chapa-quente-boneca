@@ -1,6 +1,13 @@
-node_modules/
 .env
+node_modules/
 *.mp4
 *.mp3
 *.wav
-render/
+*.antes-gancho
+*.antes-reescrita
+alinhamento.json
+palavras.json
+trabalho/
+trabalho-gancho/
+gta6/fontes/
+*cookies*.txt

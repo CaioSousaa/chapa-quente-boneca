@@ -1,0 +1,192 @@
+{
+ "titulo": [
+  "O OVNI QUE TE ABDUZ",
+  "NO GTA 6"
+ ],
+ "fonte": "fontes/IGN_TVXRxHVVOiA.mp4",
+ "corte_topo": 0,
+ "marcador": false,
+ "itens": [
+  {
+   "gatilho": "Primeiro",
+   "clipes": [
+    {
+     "t": 4.0,
+     "x": 0.5,
+     "fonte": "fontes/HarryNinetyFour_uabc4E946Jg.mp4",
+     "corte_topo": 170
+    },
+    {
+     "t": 6.0,
+     "x": 0.5
+    },
+    {
+     "t": 27.5,
+     "x": 0.55,
+     "fonte": "fontes/HarryNinetyFour_uabc4E946Jg.mp4"
+    }
+   ],
+   "foto": {
+    "t": 4.0,
+    "x": 0.5,
+    "fonte": "fontes/HarryNinetyFour_uabc4E946Jg.mp4"
+   }
+  },
+  {
+   "gatilho": "Carro",
+   "clipes": [
+    {
+     "t": 24.6,
+     "x": 0.62,
+     "fonte": "fontes/HarryNinetyFour_uabc4E946Jg.mp4"
+    },
+    {
+     "t": 22.5,
+     "x": 0.55
+    }
+   ],
+   "foto": {
+    "t": 24.6,
+    "x": 0.62,
+    "fonte": "fontes/HarryNinetyFour_uabc4E946Jg.mp4"
+   }
+  },
+  {
+   "gatilho": "Mulher",
+   "clipes": [
+    {
+     "t": 86.0,
+     "x": 0.52,
+     "fonte": "fontes/HarryNinetyFour_uabc4E946Jg.mp4"
+    },
+    {
+     "t": 92.0,
+     "x": 0.55,
+     "fonte": "fontes/HarryNinetyFour_uabc4E946Jg.mp4"
+    },
+    {
+     "t": 98.0,
+     "x": 0.52,
+     "fonte": "fontes/HarryNinetyFour_uabc4E946Jg.mp4"
+    }
+   ],
+   "foto": {
+    "t": 94.0,
+    "x": 0.53,
+    "fonte": "fontes/HarryNinetyFour_uabc4E946Jg.mp4"
+   }
+  },
+  {
+   "gatilho": "Pronto",
+   "clipes": [
+    {
+     "t": 185.5,
+     "x": 0.47,
+     "fonte": "fontes/HarryNinetyFour_uabc4E946Jg.mp4"
+    },
+    {
+     "t": 203.5,
+     "x": 0.45,
+     "fonte": "fontes/HarryNinetyFour_uabc4E946Jg.mp4"
+    },
+    {
+     "t": 206.5,
+     "x": 0.38,
+     "fonte": "fontes/HarryNinetyFour_uabc4E946Jg.mp4"
+    }
+   ],
+   "foto": {
+    "t": 185.5,
+    "x": 0.47,
+    "fonte": "fontes/HarryNinetyFour_uabc4E946Jg.mp4"
+   }
+  },
+  {
+   "gatilho": "Sonho",
+   "clipes": [
+    {
+     "t": 250.0,
+     "x": 0.45
+    },
+    {
+     "t": 341.0,
+     "x": 0.55
+    },
+    {
+     "t": 380.0,
+     "x": 0.6
+    }
+   ],
+   "foto": {
+    "t": 250.0,
+    "x": 0.45
+   }
+  },
+  {
+   "gatilho": "Leite",
+   "clipes": [
+    {
+     "t": 472.0,
+     "x": 0.55
+    },
+    {
+     "t": 492.0,
+     "x": 0.52
+    },
+    {
+     "t": 512.0,
+     "x": 0.66
+    }
+   ],
+   "foto": {
+    "t": 472.0,
+    "x": 0.55
+   }
+  },
+  {
+   "gatilho": "Base",
+   "clipes": [
+    {
+     "t": 553.0,
+     "x": 0.5
+    },
+    {
+     "t": 566.0,
+     "x": 0.45
+    },
+    {
+     "t": 754.0,
+     "x": 0.58
+    },
+    {
+     "t": 845.0,
+     "x": 0.46
+    }
+   ],
+   "foto": {
+    "t": 754.0,
+    "x": 0.58
+   }
+  }
+ ],
+ "fecho": {
+  "gatilho": "Salva",
+  "clipes": [
+   {
+    "t": 866.0,
+    "x": 0.52
+   }
+  ]
+ },
+ "abertura": [
+  {
+   "t": 86.0,
+   "x": 0.52,
+   "fonte": "fontes/HarryNinetyFour_uabc4E946Jg.mp4"
+  },
+  {
+   "t": 866.0,
+   "x": 0.52
+  }
+ ]
+}

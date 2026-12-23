@@ -1,0 +1,221 @@
+{
+ "titulo": [
+  "7 CABELOS SECRETOS",
+  "DA LUCIA"
+ ],
+ "fonte": "fontes/HarryNinetyFour_pesPYIHWITw.mp4",
+ "corte_topo": 115,
+ "marcador": true,
+ "itens": [
+  {
+   "gatilho": "Coquinhos",
+   "mapa": {
+    "t": 547.6,
+    "x": 0.5
+   },
+   "nome": "Rose High Twin Buns · La Perle",
+   "clipes": [
+    {
+     "t": 553.0,
+     "x": 0.45
+    },
+    {
+     "t": 568.0,
+     "x": 0.55
+    },
+    {
+     "t": 579.0,
+     "x": 0.6,
+     "corte_topo": 0
+    }
+   ],
+   "foto": {
+    "t": 580.0,
+    "x": 0.6,
+    "corte_topo": 0
+   }
+  },
+  {
+   "gatilho": "Ondas",
+   "mapa": {
+    "t": 738.5,
+    "x": 0.5
+   },
+   "nome": "Lilac-Brown 90s Beachy Waves · Port Gellhorn",
+   "clipes": [
+    {
+     "t": 749.0,
+     "x": 0.42
+    },
+    {
+     "t": 755.0,
+     "x": 0.48
+    },
+    {
+     "t": 765.3,
+     "x": 0.5
+    }
+   ],
+   "foto": {
+    "t": 765.3,
+    "x": 0.5
+   }
+  },
+  {
+   "gatilho": "Presilha",
+   "mapa": {
+    "t": 683.5,
+    "x": 0.5
+   },
+   "nome": "High Bun & MyMy Clip · Capri",
+   "clipes": [
+    {
+     "t": 688.0,
+     "x": 0.48
+    },
+    {
+     "t": 707.5,
+     "x": 0.5
+    },
+    {
+     "t": 720.0,
+     "x": 0.56
+    }
+   ],
+   "foto": {
+    "t": 721.0,
+    "x": 0.56
+   }
+  },
+  {
+   "gatilho": "Coque",
+   "mapa": {
+    "t": 176.5,
+    "x": 0.5
+   },
+   "nome": "Spiky Bun & Framing · Ocean Beach",
+   "clipes": [
+    {
+     "t": 259.0,
+     "x": 0.45
+    },
+    {
+     "t": 262.5,
+     "x": 0.5
+    },
+    {
+     "t": 278.8,
+     "x": 0.47
+    }
+   ],
+   "foto": {
+    "t": 279.5,
+    "x": 0.46
+   }
+  },
+  {
+   "gatilho": "Flores",
+   "mapa": {
+    "t": 441.5,
+    "x": 0.5
+   },
+   "nome": "Floral Bun & Wavy Framing · Decor District",
+   "clipes": [
+    {
+     "t": 446.0,
+     "x": 0.45
+    },
+    {
+     "t": 461.0,
+     "x": 0.5
+    },
+    {
+     "t": 473.0,
+     "x": 0.6
+    }
+   ],
+   "foto": {
+    "t": 474.0,
+    "x": 0.6
+   }
+  },
+  {
+   "gatilho": "Corte",
+   "mapa": {
+    "t": 376.6,
+    "x": 0.5
+   },
+   "nome": "Pixie Cut · Washington Beach",
+   "clipes": [
+    {
+     "t": 391.0,
+     "x": 0.5,
+     "corte_topo": 0
+    },
+    {
+     "t": 409.5,
+     "x": 0.5,
+     "corte_topo": 0
+    },
+    {
+     "t": 422.0,
+     "x": 0.5,
+     "corte_topo": 0
+    }
+   ],
+   "foto": {
+    "t": 422.5,
+    "x": 0.5,
+    "corte_topo": 0
+   }
+  },
+  {
+   "gatilho": "Mas",
+   "mapa": {
+    "t": 132.5,
+    "x": 0.5
+   },
+   "nome": "Black Ear Web Buzz Cut · Hamlet",
+   "clipes": [
+    {
+     "t": 160.8,
+     "x": 0.53,
+     "corte_topo": 0
+    },
+    {
+     "t": 140.0,
+     "x": 0.45
+    },
+    {
+     "t": 151.5,
+     "x": 0.5
+    },
+    {
+     "t": 667.0,
+     "x": 0.52,
+     "corte_topo": 130
+    }
+   ],
+   "foto": {
+    "t": 161.5,
+    "x": 0.53,
+    "corte_topo": 0
+   }
+  }
+ ],
+ "fecho": {
+  "gatilho": "Salva",
+  "clipes": [
+   {
+    "t": 161.0,
+    "x": 0.53,
+    "corte_topo": 0
+   },
+   {
+    "t": 159.6,
+    "x": 0.58,
+    "corte_topo": 0
+   }
+  ]
+ }
+}

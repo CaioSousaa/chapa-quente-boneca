@@ -1,0 +1,201 @@
+{
+ "titulo": [
+  "O IATE DO RELÓGIO",
+  "DE 2 MILHÕES"
+ ],
+ "fonte": "fontes/GosuNoob_rQLqBFOkm6Y.mp4",
+ "corte_topo": 0,
+ "marcador": false,
+ "abertura": [
+  {
+   "t": 66.0,
+   "x": 0.45,
+   "fonte": "fontes/LunarGaming_h6VYGI7CobM.mp4"
+  },
+  {
+   "t": 106.0,
+   "x": 0.48,
+   "corte_base": 300
+  }
+ ],
+ "itens": [
+  {
+   "gatilho": "Belpoint",
+   "mapa": {
+    "t": 5.0,
+    "x": 0.5,
+    "fonte": "fontes/LunarGaming_h6VYGI7CobM.mp4",
+    "corte_topo": 80
+   },
+   "clipes": [
+    {
+     "t": 12.5,
+     "x": 0.45,
+     "fonte": "fontes/LunarGaming_h6VYGI7CobM.mp4"
+    },
+    {
+     "t": 3.0,
+     "x": 0.5,
+     "corte_topo": 160
+    }
+   ],
+   "foto": {
+    "t": 48.0,
+    "x": 0.5
+   }
+  },
+  {
+   "gatilho": "Lagoa",
+   "mapa": {
+    "t": 46.0,
+    "x": 0.5,
+    "corte_topo": 80
+   },
+   "clipes": [
+    {
+     "t": 60.0,
+     "x": 0.36,
+     "fonte": "fontes/LunarGaming_h6VYGI7CobM.mp4"
+    },
+    {
+     "t": 8.0,
+     "x": 0.45
+    },
+    {
+     "t": 84.0,
+     "x": 0.46,
+     "fonte": "fontes/LunarGaming_h6VYGI7CobM.mp4"
+    }
+   ],
+   "foto": {
+    "t": 8.0,
+    "x": 0.45
+   }
+  },
+  {
+   "gatilho": "Popa",
+   "clipes": [
+    {
+     "t": 12.0,
+     "x": 0.43
+    },
+    {
+     "t": 78.0,
+     "x": 0.44,
+     "fonte": "fontes/LunarGaming_h6VYGI7CobM.mp4"
+    },
+    {
+     "t": 102.0,
+     "x": 0.45,
+     "fonte": "fontes/LunarGaming_h6VYGI7CobM.mp4"
+    },
+    {
+     "t": 19.0,
+     "x": 0.4
+    }
+   ],
+   "foto": {
+    "t": 12.0,
+    "x": 0.46
+   }
+  },
+  {
+   "gatilho": "Quadro",
+   "clipes": [
+    {
+     "t": 32.5,
+     "x": 0.48
+    },
+    {
+     "t": 37.5,
+     "x": 0.52
+    }
+   ],
+   "foto": {
+    "t": 39.0,
+    "x": 0.52
+   }
+  },
+  {
+   "gatilho": "Cofre",
+   "clipes": [
+    {
+     "t": 118.0,
+     "x": 0.42,
+     "fonte": "fontes/LunarGaming_h6VYGI7CobM.mp4"
+    },
+    {
+     "t": 76.0,
+     "x": 0.5
+    },
+    {
+     "t": 134.5,
+     "x": 0.5,
+     "fonte": "fontes/LunarGaming_h6VYGI7CobM.mp4"
+    }
+   ],
+   "foto": {
+    "t": 134.5,
+    "x": 0.5,
+    "fonte": "fontes/LunarGaming_h6VYGI7CobM.mp4"
+   }
+  },
+  {
+   "gatilho": "Flamingo",
+   "clipes": [
+    {
+     "t": 90.0,
+     "x": 0.48,
+     "fonte": "fontes/LunarGaming_h6VYGI7CobM.mp4"
+    },
+    {
+     "t": 124.5,
+     "x": 0.45
+    }
+   ],
+   "foto": {
+    "t": 125.5,
+    "x": 0.45
+   }
+  },
+  {
+   "gatilho": "Mas",
+   "clipes": [
+    {
+     "t": 104.0,
+     "x": 0.48,
+     "corte_base": 300
+    },
+    {
+     "t": 108.0,
+     "x": 0.48,
+     "corte_base": 300
+    },
+    {
+     "t": 111.0,
+     "x": 0.5,
+     "corte_base": 300
+    }
+   ],
+   "foto": {
+    "t": 108.0,
+    "x": 0.48
+   }
+  }
+ ],
+ "fecho": {
+  "gatilho": "Salva",
+  "clipes": [
+   {
+    "t": 60.0,
+    "x": 0.36,
+    "fonte": "fontes/LunarGaming_h6VYGI7CobM.mp4"
+   },
+   {
+    "t": 109.0,
+    "x": 0.48,
+    "corte_base": 300
+   }
+  ]
+ }
+}

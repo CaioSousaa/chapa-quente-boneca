@@ -1,0 +1,14 @@
+{
+  "gta6": {
+    "voz": "Chris - Charming, Down-to-Earth (premade, fala pt com eleven_v4)",
+    "voice_id": "iP95p4xoKVk53GoZ742B",
+    "model_id": "eleven_v4",
+    "language_code": "pt",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75
+    },
+    "chave_env": "ELEVENLABS_API_KEY",
+    "_nota": "22/12/2026: piloto do GTA 6. O usuário pediu voz suave e humana. Plano grátis não usa vozes da biblioteca (ex.: Will brasileira) pela API; só as premade. Amostras em gta6/amostras-voz/."
+  }
+}

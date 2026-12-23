@@ -1,0 +1,158 @@
+{
+ "titulo": [
+  "CARROS ESCONDIDOS",
+  "EM CONTÊINER E GARAGEM"
+ ],
+ "fonte": "fontes/LunarGaming_0XJyw-1TFLw.mp4",
+ "corte_topo": 0,
+ "marcador": false,
+ "itens": [
+  {
+   "gatilho": "Regra",
+   "mapa": {
+    "t": 137.5,
+    "x": 0.5,
+    "fonte": "fontes/ConCon_7N4DYyKM9vI.mp4"
+   },
+   "clipes": [
+    {
+     "t": 73.0,
+     "x": 0.6,
+     "fonte": "fontes/ConCon_7N4DYyKM9vI.mp4"
+    },
+    {
+     "t": 92.0,
+     "x": 0.75,
+     "fonte": "fontes/ConCon_7N4DYyKM9vI.mp4"
+    },
+    {
+     "t": 147.0,
+     "x": 0.5,
+     "fonte": "fontes/ConCon_7N4DYyKM9vI.mp4"
+    },
+    {
+     "t": 155.0,
+     "x": 0.5,
+     "fonte": "fontes/ConCon_7N4DYyKM9vI.mp4"
+    }
+   ],
+   "foto": {
+    "t": 92.0,
+    "x": 0.75,
+    "fonte": "fontes/ConCon_7N4DYyKM9vI.mp4"
+   }
+  },
+  {
+   "gatilho": "Cortador",
+   "clipes": [
+    {
+     "t": 709.0,
+     "x": 0.5
+    },
+    {
+     "t": 752.0,
+     "x": 0.45
+    }
+   ],
+   "foto": {
+    "t": 710.0,
+    "x": 0.5
+   }
+  },
+  {
+   "gatilho": "Lagoon",
+   "mapa": {
+    "t": 692.8,
+    "x": 0.5
+   },
+   "clipes": [
+    {
+     "t": 700.0,
+     "x": 0.45
+    },
+    {
+     "t": 714.5,
+     "x": 0.5
+    },
+    {
+     "t": 718.0,
+     "x": 0.5
+    }
+   ],
+   "foto": {
+    "t": 718.0,
+    "x": 0.5
+   }
+  },
+  {
+   "gatilho": "Cuban",
+   "mapa": {
+    "t": 336.0,
+    "x": 0.5
+   },
+   "clipes": [
+    {
+     "t": 362.0,
+     "x": 0.5
+    },
+    {
+     "t": 383.0,
+     "x": 0.5
+    },
+    {
+     "t": 415.0,
+     "x": 0.4
+    }
+   ],
+   "foto": {
+    "t": 415.0,
+    "x": 0.4
+   }
+  },
+  {
+   "gatilho": "Mas",
+   "mapa": {
+    "t": 303.5,
+    "x": 0.45,
+    "fonte": "fontes/ImHybrid_9Vn-Z6UiTa0.mp4"
+   },
+   "clipes": [
+    {
+     "t": 310.0,
+     "x": 0.45,
+     "fonte": "fontes/ImHybrid_9Vn-Z6UiTa0.mp4"
+    },
+    {
+     "t": 312.5,
+     "x": 0.5,
+     "fonte": "fontes/ImHybrid_9Vn-Z6UiTa0.mp4"
+    },
+    {
+     "t": 320.0,
+     "x": 0.45,
+     "fonte": "fontes/ImHybrid_9Vn-Z6UiTa0.mp4"
+    },
+    {
+     "t": 324.0,
+     "x": 0.45,
+     "fonte": "fontes/ImHybrid_9Vn-Z6UiTa0.mp4"
+    }
+   ],
+   "foto": {
+    "t": 313.0,
+    "x": 0.5,
+    "fonte": "fontes/ImHybrid_9Vn-Z6UiTa0.mp4"
+   }
+  }
+ ],
+ "fecho": {
+  "gatilho": "Salva",
+  "clipes": [
+   {
+    "t": 327.0,
+    "x": 0.45,
+    "fonte": "fontes/ImHybrid_9Vn-Z6UiTa0.mp4"
+   }
+  ]
+ }
+}

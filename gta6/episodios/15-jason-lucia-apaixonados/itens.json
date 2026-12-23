@@ -1,0 +1,171 @@
+{
+ "titulo": [
+  "JASON E LUCIA",
+  "MAIS APAIXONADOS"
+ ],
+ "fonte": "fontes/Jay Dunna_4XRrkuUHfCs.mp4",
+ "corte_topo": 0,
+ "marcador": true,
+ "itens": [
+  {
+   "gatilho": "Apaixonados",
+   "clipes": [
+    {
+     "t": 165.0,
+     "x": 0.45
+    },
+    {
+     "t": 168.5,
+     "x": 0.45
+    }
+   ],
+   "foto": {
+    "t": 167.5,
+    "x": 0.42
+   }
+  },
+  {
+   "gatilho": "Porta",
+   "clipes": [
+    {
+     "t": 50.5,
+     "x": 0.4
+    },
+    {
+     "t": 53.0,
+     "x": 0.48
+    },
+    {
+     "t": 57.5,
+     "x": 0.45
+    }
+   ],
+   "foto": {
+    "t": 50.5,
+    "x": 0.4
+   }
+  },
+  {
+   "gatilho": "Lanche",
+   "clipes": [
+    {
+     "t": 173.5,
+     "x": 0.45
+    },
+    {
+     "t": 176.0,
+     "x": 0.47
+    },
+    {
+     "t": 178.5,
+     "x": 0.45
+    }
+   ],
+   "foto": {
+    "t": 178.5,
+    "x": 0.45
+   }
+  },
+  {
+   "gatilho": "Casa",
+   "clipes": [
+    {
+     "t": 74.0,
+     "x": 0.42
+    },
+    {
+     "t": 79.0,
+     "x": 0.45
+    },
+    {
+     "t": 85.0,
+     "x": 0.38
+    },
+    {
+     "t": 152.5,
+     "x": 0.5
+    }
+   ],
+   "foto": {
+    "t": 152.5,
+    "x": 0.5
+   }
+  },
+  {
+   "gatilho": "Beijo",
+   "clipes": [
+    {
+     "t": 38.5,
+     "x": 0.4
+    },
+    {
+     "t": 21.5,
+     "x": 0.42
+    },
+    {
+     "t": 215.0,
+     "x": 0.42
+    }
+   ],
+   "foto": {
+    "t": 40.5,
+    "x": 0.37
+   }
+  },
+  {
+   "gatilho": "Mas",
+   "mapa": {
+    "t": 8.8,
+    "x": 0.5,
+    "fonte": "fontes/SevenGames_k-NfSNc_NIA.mp4"
+   },
+   "clipes": [
+    {
+     "t": 60.0,
+     "x": 0.84,
+     "fonte": "fontes/SevenGames_k-NfSNc_NIA.mp4"
+    },
+    {
+     "t": 8.0,
+     "x": 0.45,
+     "fonte": "fontes/x/derLiszt_2132209749278007627.mp4"
+    },
+    {
+     "t": 12.5,
+     "x": 0.58,
+     "fonte": "fontes/x/derLiszt_2132209749278007627.mp4"
+    },
+    {
+     "t": 16.0,
+     "x": 0.6,
+     "fonte": "fontes/x/derLiszt_2132209749278007627.mp4"
+    },
+    {
+     "t": 22.0,
+     "x": 0.16,
+     "fonte": "fontes/x/derLiszt_2132209749278007627.mp4"
+    },
+    {
+     "t": 82.5,
+     "x": 0.4,
+     "fonte": "fontes/SevenGames_k-NfSNc_NIA.mp4"
+    }
+   ],
+   "foto": {
+    "t": 83.5,
+    "x": 0.4,
+    "fonte": "fontes/SevenGames_k-NfSNc_NIA.mp4"
+   }
+  }
+ ],
+ "fecho": {
+  "gatilho": "Salva",
+  "clipes": [
+   {
+    "t": 26.0,
+    "x": 0.47,
+    "fonte": "fontes/x/derLiszt_2132209749278007627.mp4"
+   }
+  ]
+ }
+}

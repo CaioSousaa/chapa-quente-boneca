@@ -1,0 +1,147 @@
+{
+ "titulo": [
+  "ARMAS LENDÁRIAS QUE",
+  "SOMEM PRA SEMPRE"
+ ],
+ "fonte": "fontes/MrDalekJD_mNzQU79PXNc.mp4",
+ "corte_topo": 0,
+ "marcador": true,
+ "itens": [
+  {
+   "gatilho": "Donnie",
+   "clipes": [
+    {
+     "t": 52.0,
+     "x": 0.45
+    },
+    {
+     "t": 58.0,
+     "x": 0.55
+    },
+    {
+     "t": 63.5,
+     "x": 0.5
+    },
+    {
+     "t": 89.0,
+     "x": 0.5
+    }
+   ],
+   "foto": {
+    "t": 64.0,
+    "x": 0.5
+   }
+  },
+  {
+   "gatilho": "Gil",
+   "clipes": [
+    {
+     "t": 588.0,
+     "x": 0.55
+    },
+    {
+     "t": 600.0,
+     "x": 0.5
+    }
+   ],
+   "foto": {
+    "t": 601.0,
+    "x": 0.45
+   }
+  },
+  {
+   "gatilho": "Raposa",
+   "mapa": {
+    "t": 238.3,
+    "x": 0.56,
+    "fonte": "fontes/Perfect Score_EvwfSvId85s.mp4"
+   },
+   "clipes": [
+    {
+     "t": 478.0,
+     "x": 0.5
+    },
+    {
+     "t": 481.0,
+     "x": 0.6
+    },
+    {
+     "t": 496.0,
+     "x": 0.65
+    },
+    {
+     "t": 506.0,
+     "x": 0.35
+    }
+   ],
+   "foto": {
+    "t": 496.0,
+    "x": 0.65
+   }
+  },
+  {
+   "gatilho": "Capri",
+   "mapa": {
+    "t": 559.0,
+    "x": 0.51,
+    "fonte": "fontes/BRO YOU WACK_L000A4DWCUI.mp4"
+   },
+   "clipes": [
+    {
+     "t": 266.0,
+     "x": 0.5
+    },
+    {
+     "t": 274.0,
+     "x": 0.5
+    },
+    {
+     "t": 290.0,
+     "x": 0.5
+    },
+    {
+     "t": 312.0,
+     "x": 0.5
+    }
+   ],
+   "foto": {
+    "t": 322.0,
+    "x": 0.5
+   }
+  },
+  {
+   "gatilho": "Mas",
+   "clipes": [
+    {
+     "t": 771.0,
+     "x": 0.5
+    },
+    {
+     "t": 785.0,
+     "x": 0.56
+    },
+    {
+     "t": 789.0,
+     "x": 0.5
+    },
+    {
+     "t": 803.0,
+     "x": 0.62
+    }
+   ],
+   "foto": {
+    "t": 789.5,
+    "x": 0.5
+   }
+  }
+ ],
+ "fecho": {
+  "gatilho": "Salva",
+  "clipes": [
+   {
+    "t": 790.0,
+    "x": 0.5
+   }
+  ]
+ }
+}

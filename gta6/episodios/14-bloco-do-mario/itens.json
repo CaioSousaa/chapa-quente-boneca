@@ -1,0 +1,155 @@
+{
+ "titulo": [
+  "BLOCO DO MARIO",
+  "ESCONDIDO NO GTA 6"
+ ],
+ "fonte": "fontes/x/DiscussingFilm_2124724307351769089.mp4",
+ "corte_topo": 0,
+ "marcador": false,
+ "itens": [
+  {
+   "gatilho": "Primeiro",
+   "mapa": [
+    {
+     "t": 13.0,
+     "x": 0.5
+    },
+    {
+     "t": 17.5,
+     "x": 0.5
+    }
+   ],
+   "clipes": [
+    {
+     "t": 0.5,
+     "x": 0.45
+    },
+    {
+     "t": 4.0,
+     "x": 0.4
+    }
+   ],
+   "foto": {
+    "t": 13.0,
+    "x": 0.5
+   }
+  },
+  {
+   "gatilho": "Muro",
+   "clipes": [
+    {
+     "t": 21.0,
+     "x": 0.45
+    },
+    {
+     "t": 26.0,
+     "x": 0.4
+    }
+   ],
+   "foto": {
+    "t": 29.0,
+    "x": 0.4
+   }
+  },
+  {
+   "gatilho": "Trago",
+   "clipes": [
+    {
+     "t": 29.0,
+     "x": 0.4
+    },
+    {
+     "t": 33.3,
+     "x": 0.45
+    },
+    {
+     "t": 45.0,
+     "x": 0.4
+    }
+   ],
+   "foto": {
+    "t": 46.0,
+    "x": 0.4
+   }
+  },
+  {
+   "gatilho": "Sobe",
+   "clipes": [
+    {
+     "t": 35.5,
+     "x": 0.4
+    },
+    {
+     "t": 38.0,
+     "x": 0.4
+    },
+    {
+     "t": 40.5,
+     "x": 0.4
+    }
+   ],
+   "foto": {
+    "t": 38.0,
+    "x": 0.4
+   }
+  },
+  {
+   "gatilho": "Pula",
+   "clipes": [
+    {
+     "t": 48.5,
+     "x": 0.35
+    },
+    {
+     "t": 50.3,
+     "x": 0.35
+    }
+   ],
+   "foto": {
+    "t": 50.3,
+    "x": 0.35
+   }
+  },
+  {
+   "gatilho": "Mas",
+   "clipes": [
+    {
+     "t": 56.5,
+     "x": 0.4
+    },
+    {
+     "t": 61.0,
+     "x": 0.45
+    },
+    {
+     "t": 69.0,
+     "x": 0.42
+    },
+    {
+     "t": 73.0,
+     "x": 0.5,
+     "fonte": "fontes/IGN_GByO53W1-fI.mp4"
+    }
+   ],
+   "foto": {
+    "t": 72.0,
+    "x": 0.42
+   }
+  }
+ ],
+ "fecho": {
+  "gatilho": "Salva",
+  "clipes": [
+   {
+    "t": 78.0,
+    "x": 0.5,
+    "fonte": "fontes/IGN_GByO53W1-fI.mp4"
+   },
+   {
+    "t": 82.0,
+    "x": 0.5,
+    "fonte": "fontes/IGN_GByO53W1-fI.mp4"
+   }
+  ]
+ }
+}

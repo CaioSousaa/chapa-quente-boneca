@@ -1,46 +1,122 @@
-# Animação 2D: comentários de filmes
+# GTA 6: vídeos de dicas para TikTok
 
-Roteiros para vídeos curtos em animação 2D que comentam filmes. Cada vídeo:
-1. apresenta os pontos da crítica;
-2. mostra o que o público está dizendo (X, notas de público, bilheteria);
-3. levanta uma questão;
-4. chama quem assiste para comentar.
+Este repositório guarda o processo e as ferramentas dos vídeos de dicas de GTA 6 da conta **@medevolveoingresso**. São vídeos verticais de cerca de 1 min a 1 min 20 s, narrados em português, montados com trechos de guias do YouTube. Cada vídeo mostra onde fica cada coisa no mapa do jogo e como chegar lá.
 
-## Canal
-
-**Me Devolve o Ingresso** (@medevolveoingresso). A foto de perfil fica em `canal/avatar.png`, com o desenho editável em `canal/avatar.svg`.
+Os vídeos, os áudios e as gravações de origem não ficam aqui. São pesados e saem de novo dos scripts. Ficam aqui os roteiros, as listas de cortes, as legendas de postagem e as regras.
 
 ## Estrutura
 
-- `filmes/<filme>/pesquisa.md`: o que a crítica e o público estão falando, com notas, furos, polêmicas e elogios, e as fontes.
-- `filmes/<filme>/roteiros.md`: os roteiros, com a cena 2D de cada fala, a legenda e a capa.
-- `filmes/<filme>/fala-0N.txt`: só a narração de cada roteiro, para gerar a voz.
+| Caminho | O que é |
+|---|---|
+| `gta6/briefing/ESPEC-EPISODIO.md` | Especificação completa de um episódio, com todas as regras. **Leia antes de criar um vídeo.** |
+| `gta6/PLANO.md`, `gta6/PAUTA.md` | Plano da série e lista de pautas. |
+| `gta6/briefing/PESQUISA-BUILDS-CARROS.md` | Pesquisa de builds de carros (Batmóvel, carro de fuga) para pautas novas. |
+| `gta6/episodios/<NN-nome>/` | Um episódio: `roteiro.txt`, `voz.txt`, `itens.json` e `fontes.md`, e às vezes `gancho*.txt`. |
+| `gta6/legendas/` | Legendas de postagem do TikTok, em passo a passo. |
+| `gta6/montar.py` | Monta o vídeo final a partir da narração e do `itens.json`. |
+| `gta6/trocar_gancho.py` | Troca só a primeira frase de um vídeo já narrado, para gastar pouco crédito de voz. |
+| `gta6/ferramentas/guia_recortes.py` | Folha de conferência: uma miniatura de cada trecho, com o recorte vertical desenhado. |
+| `ferramentas/tts.py` | Gera a narração na ElevenLabs, com o tempo de cada palavra. |
+| `ferramentas/postar-tiktok/` | Agenda o vídeo no TikTok Studio pelo navegador. |
+| `vozes/config.json` | Voz e modelo da ElevenLabs. |
 
-## Regras dos roteiros
+## Requisitos
 
-- **Duração:** de 61 a 75 s (de 800 a 870 caracteres de narração).
-- **Gancho:** a primeira frase já é a questão do vídeo, curta e direta ("Quem porra é o velhinho do banco?"). Sem "atenção, spoiler" e sem o título completo do filme na abertura. O gancho também vai escrito no quadro 0 e na capa.
-- **Final:** pergunta para os comentários.
-- **Pesquisa:** vem antes do roteiro. Números só entram se estiverem confirmados em site ou imprensa; o que só aparece no X fica marcado [A CONFERIR] e não vai para a fala.
-- **Na tela:** personagens e objetos 2D genéricos. Nada de logo, pôster, trecho do filme ou rosto de ator. Os tweets são parafraseados e nunca aparecem os @ de pessoas comuns.
-- **Spoiler:** o aviso não é falado. Vai num selo pequeno "⚠️ spoiler" no canto do quadro 0 e na legenda.
-- **Palavrão:** só na narração e censurado na tela. Nunca na legenda, na capa ou nas hashtags.
+- Python 3 com Pillow, além de `ffmpeg` e `ffprobe` no PATH.
+- `yt-dlp` com `--js-runtimes node`, para baixar os guias do YouTube. Se o YouTube pedir login, use os cookies do navegador, num arquivo com permissão 600 que você apaga logo depois.
+- Node 18 ou mais novo, com `npm install playwright-core`, para o agendador.
+- Um arquivo `.env` na raiz com `ELEVENLABS_API_KEY=...`. Ele nunca vai para o Git. O plano Starter ou um superior permite uso comercial.
+- O Brave aberto com `ferramentas/postar-tiktok/abrir-navegador.sh` (perfil próprio na porta 9222) e logado na conta do TikTok.
 
-## Filmes
+## Como criar um vídeo novo
 
-- `vingadores-doutor-destino/`: Vingadores: Doutor Destino (Avengers: Doomsday), pesquisa de 21/12/2026 e 15 roteiros:
-  1. Bom ou bomba?
-  2. Quem é o velhinho do banco?
-  3. Mais furo que peneira
-  4. Você viu na sala errada
-  5. O Homem de Ferro virou o vilão
-  6. Eu quero meu dinheiro de volta
-  7. Últimos Jedi ou Ascensão Skywalker?
-  8. Cadê a voz do Deadpool?
-  9. Ressuscitaram a Wanda pra isso?
-  10. Ela carregou o filme nas costas
-  11. Como é que o Xavier tá vivo?
-  12. Pra onde foi a cápsula do Tony?
-  13. Filme ou álbum de figurinha?
-  14. Uma IA escreveu esse roteiro?
-  15. Em uma palavra
+### 1. Pauta e pesquisa
+
+Escolha um assunto concreto e visual: um carro raro e como pegar, um easter egg, armas que dá para perder. Ache dois ou três guias no YouTube que mostrem o lugar e o **mapa do jogo com o pino**. Baixe os guias para `gta6/fontes/<canal>_<id>.mp4` e anote os canais em `fontes.md`, porque eles vão nos créditos.
+
+### 2. Roteiro (`roteiro.txt`)
+
+- **Duração:** em média 1 min 20 s, uns 220 a 230 palavras. Nunca menos de 61 s, que é o mínimo para ser monetizado.
+- **Gancho:** uma afirmação concreta e visual que deixa curiosidade, sem fofoca. Exemplos:
+  - "O GTA 6 escondeu 4 carcaças de um dos carros mais raros do mundo."
+  - "Tem um disco voador no GTA 6 que te abduz de madrugada."
+- **Ganchos proibidos:** "Quase ninguém sabe", "O X jurou", e afirmar quantos existem no jogo inteiro ("os 7 carros espalhados pelo mapa"). Para coisas que existem em grande número, pergunte se a pessoa sabe onde ficam: "Cê sabe onde ficam esses carros no GTA 6?".
+- **Narração natural:** conte como quem explica para um amigo, sem lista com rótulo e dois-pontos ("Popa: ...", "Cofre: ...").
+- **Final:** um pedido para salvar ("Salva pra fazer depois") e uma pergunta para os comentários.
+- **Rede social:** sempre "Twitter" ou "o antigo Twitter", nunca "X".
+
+### 3. Pronúncia (`voz.txt`)
+
+É o mesmo texto do roteiro, com o **mesmo número de palavras**, mas com os nomes em inglês escritos como um brasileiro fala. Exemplos:
+
+| No roteiro | No `voz.txt` |
+|---|---|
+| GTA 6 | gê-tê-á seis |
+| Jason | Djêison |
+| Tommy Vercetti | Tômi Versséti |
+| Vice City | Váice Síti |
+| Starfish Island | Istárfish Áiland |
+| Twitter | Tuíter |
+
+Confira tudo antes de gerar: refazer a narração gasta crédito.
+
+### 4. Cortes (`itens.json`)
+
+Cada item tem:
+- **`gatilho`:** a palavra da narração em que o item começa.
+- **`clipes`:** lista de trechos com `t` (segundo no vídeo de origem), `x` (centro do recorte, de 0 a 1), `fonte` e, se precisar, `corte_topo` e `corte_base`.
+- **`mapa`:** **obrigatório** em todo item que tem um lugar. Use primeiro um quadro afastado, com o nome da região, e depois o quadro perto, com o pino. Pode ser uma lista com dois clipes.
+
+O topo do arquivo tem `fonte` (o vídeo padrão), `abertura` (os trechos do começo) e `fecho` (gatilho "Salva"). Veja os episódios em `gta6/episodios/` como modelo.
+
+Antes de montar, gere a folha de conferência:
+
+```bash
+python3 -I gta6/ferramentas/guia_recortes.py gta6/episodios/<ep> guia.jpg
+```
+
+Confira em cada trecho:
+- a pessoa ou o objeto no centro;
+- nada de legenda em inglês queimada no vídeo, tela de menu, celular com texto, logo ou emoji de outro canal dentro do recorte.
+
+Para tirar o que sobrar, ajuste `x`, use `corte_topo` e `corte_base`, ou troque o trecho.
+
+### 5. Narração
+
+```bash
+python3 ferramentas/tts.py gta6 gta6/episodios/<ep>
+```
+
+Isso gera `audio.mp3` e `palavras.json`, com o tempo de cada palavra. Para trocar só o gancho de um vídeo já narrado, escreva `gancho.txt` e `gancho-voz.txt` e rode o comando abaixo, onde N é quantas frases do começo o gancho novo substitui:
+
+```bash
+python3 gta6/trocar_gancho.py gta6/episodios/<ep> N
+```
+
+### 6. Montagem
+
+```bash
+python3 gta6/montar.py gta6/episodios/<ep>
+```
+
+- **Estilo limpo** (`LIMPO = True`): gameplay em tela cheia, cortes secos e legenda pequena embaixo, com contorno preto. Só uma faixa preta fina no topo esconde o título do guia de origem.
+- **Duração:** se a narração ficar curta, o script desacelera até 0,92. Se mesmo assim não chegar a 61 s, ele para.
+- **Conferência:** confira o `final.mp4` numa folha de quadros. Precisa ter pelo menos 61 s, menos de 50 MB e o mapa em cada lugar, e não pode ter tela preta.
+
+### 7. Legenda e agendamento
+
+A legenda de postagem segue o formato de `gta6/legendas/`:
+- o gancho;
+- os passos numerados (1️⃣ 2️⃣ ...);
+- um aviso ⚠️ se houver requisito (capítulo, edição, ferramenta);
+- "Salva pra não se perder 📌";
+- os créditos ("Imagens: <canais>");
+- as hashtags.
+
+Não use "comenta MAPA".
+
+```bash
+node ferramentas/postar-tiktok/postar.mjs <legenda.md> AAAA-MM-DDTHH:MM --confirmar
+```
+
+O script só **agenda** e nunca usa "Publicar agora". Os horários da série são 8h, 12h e 16h. Se o TikTok disser que acabou o limite diário de verificações, o script segue sem ela.

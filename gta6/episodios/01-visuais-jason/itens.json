@@ -1,0 +1,180 @@
+{
+  "titulo": [
+    "13 VISUAIS SECRETOS",
+    "DO JASON"
+  ],
+  "fonte": "fontes/HarryNinetyFour_pvjbP5wPoDs.mp4",
+  "velocidade": 1.0,
+  "abertura": [
+    10,
+    13,
+    9
+  ],
+  "itens": [
+    {
+      "gatilho": "Trança",
+      "cap": 1,
+      "categoria": "CABELO",
+      "nome": "TRANÇA VERMELHA",
+      "local": "KEY LENTO · PRÉDIO REDONDO"
+    },
+    {
+      "gatilho": "Cavanhaque",
+      "cap": 2,
+      "categoria": "BARBA",
+      "nome": "CAVANHAQUE QUADRADO",
+      "local": "KEY LENTO · TRAILER"
+    },
+    {
+      "gatilho": "Costeletão",
+      "cap": 3,
+      "categoria": "BARBA",
+      "nome": "COSTELETÃO",
+      "local": "WATSON BAY · MOTEL"
+    },
+    {
+      "gatilho": "Bigode",
+      "cap": 4,
+      "categoria": "BIGODE",
+      "nome": "BIGODE DE CAUBÓI",
+      "local": "WATSON BAY · PALAFITA"
+    },
+    {
+      "gatilho": "Raspado",
+      "cap": 5,
+      "categoria": "CABELO",
+      "nome": "VERDE E VERMELHO",
+      "local": "SOUTHSIDE · AMMU-NATION"
+    },
+    {
+      "gatilho": "Loiro",
+      "cap": 6,
+      "categoria": "CABELO",
+      "nome": "LOIRO ESPETADO",
+      "local": "CATALAN KEY · MANSÃO"
+    },
+    {
+      "gatilho": "Bigodão",
+      "cap": 7,
+      "categoria": "BIGODE",
+      "nome": "BIGODÃO HIPSTER",
+      "local": "TEQUESTA · ETERNITY"
+    },
+    {
+      "gatilho": "Raspado",
+      "cap": 8,
+      "categoria": "CABELO",
+      "nome": "RASPADO ROSA",
+      "local": "BALSERO · TRAILER AZUL"
+    },
+    {
+      "gatilho": "E",
+      "cap": 9,
+      "categoria": "BARBA",
+      "nome": "BARBA DE LENHADOR",
+      "local": "BALSERO · TRAILER BRANCO"
+    },
+    {
+      "gatilho": "Van",
+      "cap": 11,
+      "categoria": "BARBA",
+      "nome": "VAN DYKE",
+      "local": "DECOR DISTRICT · FONTES"
+    },
+    {
+      "gatilho": "Franja",
+      "cap": 12,
+      "categoria": "CABELO",
+      "nome": "FRANJA REPARTIDA",
+      "local": "OCEAN BEACH · THE EMERALD"
+    },
+    {
+      "gatilho": "Mullet",
+      "cap": 13,
+      "categoria": "CABELO",
+      "nome": "MULLET PLATINADO",
+      "local": "PORT GELLHORN · CASA DE PRAIA"
+    },
+    {
+      "gatilho": "Mas",
+      "cap": 10,
+      "categoria": "CABELO",
+      "nome": "ONÇA ARCO-ÍRIS",
+      "local": "BAYSIDE · MESA DE XADREZ"
+    }
+  ],
+  "fecho": {
+    "gatilho": "Salva",
+    "cap": 10
+  },
+  "rosto": {
+    "1": [
+      0.565,
+      0.55,
+      0.565
+    ],
+    "2": [
+      0.595,
+      0.595,
+      0.595
+    ],
+    "3": [
+      0.595,
+      0.595,
+      0.595
+    ],
+    "4": [
+      0.595,
+      0.595,
+      0.595
+    ],
+    "5": [
+      0.565,
+      0.56,
+      0.58
+    ],
+    "6": [
+      0.585,
+      0.545,
+      0.545
+    ],
+    "7": [
+      0.595,
+      0.595,
+      0.595
+    ],
+    "8": [
+      0.58,
+      0.545,
+      0.57
+    ],
+    "9": [
+      0.595,
+      0.595,
+      0.595
+    ],
+    "10": [
+      0.52,
+      0.53,
+      0.55
+    ],
+    "11": [
+      0.595,
+      0.595,
+      0.595
+    ],
+    "12": [
+      0.565,
+      0.55,
+      0.565
+    ],
+    "13": [
+      0.5,
+      0.555,
+      0.5
+    ]
+  },
+  "foto": {
+    "9": 1
+  }
+}

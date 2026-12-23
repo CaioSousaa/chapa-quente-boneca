@@ -1,0 +1,152 @@
+{
+ "titulo": [
+  "PÉ GRANDE NO GTA 6",
+  "ONDE ELE APARECE"
+ ],
+ "fonte": "fontes/PowerPyx_Ft2JuG4ruGY.mp4",
+ "corte_topo": 80,
+ "marcador": false,
+ "itens": [
+  {
+   "gatilho": "Primeiro",
+   "clipes": [
+    {
+     "t": 7.0,
+     "x": 0.5
+    },
+    {
+     "t": 13.0,
+     "x": 0.5
+    },
+    {
+     "t": 17.0,
+     "x": 0.55
+    }
+   ],
+   "foto": {
+    "t": 17.0,
+    "x": 0.55
+   }
+  },
+  {
+   "gatilho": "Persegue",
+   "clipes": [
+    {
+     "t": 26.0,
+     "x": 0.5
+    },
+    {
+     "t": 30.0,
+     "x": 0.55
+    },
+    {
+     "t": 61.0,
+     "x": 0.62
+    }
+   ],
+   "foto": {
+    "t": 30.0,
+    "x": 0.55
+   }
+  },
+  {
+   "gatilho": "Respira",
+   "clipes": [
+    {
+     "t": 66.0,
+     "x": 0.42
+    },
+    {
+     "t": 77.0,
+     "x": 0.4
+    },
+    {
+     "t": 79.0,
+     "x": 0.38
+    }
+   ],
+   "foto": {
+    "t": 77.0,
+    "x": 0.4
+   }
+  },
+  {
+   "gatilho": "Depois",
+   "clipes": [
+    {
+     "t": 24.5,
+     "x": 0.5,
+     "fonte": "fontes/PowerPyx_9HccTBD_HOo.mp4",
+     "corte_topo": 135,
+     "corte_base": 170
+    },
+    {
+     "t": 112.0,
+     "x": 0.5,
+     "fonte": "fontes/PowerPyx_9HccTBD_HOo.mp4",
+     "corte_topo": 135,
+     "corte_base": 170
+    },
+    {
+     "t": 500.0,
+     "x": 0.45,
+     "fonte": "fontes/PowerPyx_9HccTBD_HOo.mp4",
+     "corte_topo": 135,
+     "corte_base": 170
+    }
+   ],
+   "foto": {
+    "t": 24.5,
+    "x": 0.5,
+    "fonte": "fontes/PowerPyx_9HccTBD_HOo.mp4",
+    "corte_topo": 135,
+    "corte_base": 170
+   }
+  },
+  {
+   "gatilho": "Final",
+   "clipes": [
+    {
+     "t": 797.0,
+     "x": 0.5,
+     "fonte": "fontes/PowerPyx_9HccTBD_HOo.mp4",
+     "corte_topo": 135,
+     "corte_base": 170
+    },
+    {
+     "t": 860.0,
+     "x": 0.5,
+     "fonte": "fontes/PowerPyx_9HccTBD_HOo.mp4",
+     "corte_topo": 135,
+     "corte_base": 170
+    },
+    {
+     "t": 1036.0,
+     "x": 0.45,
+     "fonte": "fontes/PowerPyx_9HccTBD_HOo.mp4",
+     "corte_topo": 135,
+     "corte_base": 170
+    }
+   ],
+   "foto": {
+    "t": 1036.0,
+    "x": 0.45,
+    "fonte": "fontes/PowerPyx_9HccTBD_HOo.mp4",
+    "corte_topo": 135,
+    "corte_base": 170
+   }
+  }
+ ],
+ "fecho": {
+  "gatilho": "Salva",
+  "clipes": [
+   {
+    "t": 1309.0,
+    "x": 0.64,
+    "fonte": "fontes/PowerPyx_9HccTBD_HOo.mp4",
+    "corte_topo": 135,
+    "corte_base": 170
+   }
+  ]
+ }
+}

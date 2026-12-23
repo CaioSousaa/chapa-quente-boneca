@@ -1,0 +1,126 @@
+{
+ "titulo": [
+  "ROUBOS QUE PAGAM",
+  "MAIS NO GTA 6"
+ ],
+ "fonte": "fontes/Fullgrain_8rFgauaAB80.mp4",
+ "corte_topo": 0,
+ "marcador": true,
+ "itens": [
+  {
+   "gatilho": "Lanchonete",
+   "clipes": [
+    {
+     "t": 6.0,
+     "x": 0.5,
+     "fonte": "fontes/Dragonsubmann_Gnf0XPDdCCM.mp4"
+    },
+    {
+     "t": 34.0,
+     "x": 0.68,
+     "fonte": "fontes/Dragonsubmann_Gnf0XPDdCCM.mp4"
+    },
+    {
+     "t": 8.0,
+     "x": 0.45,
+     "fonte": "fontes/WOSMENT Games_qrQqPWTmr50.mp4"
+    }
+   ],
+   "foto": {
+    "t": 10.0,
+    "x": 0.52,
+    "fonte": "fontes/Dragonsubmann_Gnf0XPDdCCM.mp4"
+   }
+  },
+  {
+   "gatilho": "Joalheria",
+   "clipes": [
+    {
+     "t": 1.0,
+     "x": 0.57,
+     "fonte": "fontes/GPSOLVED_-IhF5GEIaeg.mp4"
+    },
+    {
+     "t": 6.0,
+     "x": 0.69,
+     "fonte": "fontes/GPSOLVED_-IhF5GEIaeg.mp4"
+    },
+    {
+     "t": 64.0,
+     "x": 0.45,
+     "fonte": "fontes/GPSOLVED_-IhF5GEIaeg.mp4"
+    }
+   ],
+   "foto": {
+    "t": 1.0,
+    "x": 0.57,
+    "fonte": "fontes/GPSOLVED_-IhF5GEIaeg.mp4"
+   }
+  },
+  {
+   "gatilho": "Balsero",
+   "clipes": [
+    {
+     "t": 72.0,
+     "x": 0.42,
+     "fonte": "fontes/GPSOLVED_Z5cSXMhbXYo.mp4"
+    },
+    {
+     "t": 5.5,
+     "x": 0.69,
+     "fonte": "fontes/GPSOLVED_Z5cSXMhbXYo.mp4"
+    },
+    {
+     "t": 96.0,
+     "x": 0.45,
+     "fonte": "fontes/GPSOLVED_Z5cSXMhbXYo.mp4"
+    }
+   ],
+   "foto": {
+    "t": 72.0,
+    "x": 0.42,
+    "fonte": "fontes/GPSOLVED_Z5cSXMhbXYo.mp4"
+   }
+  },
+  {
+   "gatilho": "Mas",
+   "clipes": [
+    {
+     "t": 18.0,
+     "x": 0.45,
+     "fonte": "fontes/Fullgrain_8rFgauaAB80.mp4"
+    },
+    {
+     "t": 40.0,
+     "x": 0.45,
+     "fonte": "fontes/Fullgrain_8rFgauaAB80.mp4"
+    },
+    {
+     "t": 52.0,
+     "x": 0.5,
+     "fonte": "fontes/Fullgrain_8rFgauaAB80.mp4"
+    },
+    {
+     "t": 104.0,
+     "x": 0.45,
+     "fonte": "fontes/Fullgrain_8rFgauaAB80.mp4"
+    }
+   ],
+   "foto": {
+    "t": 44.0,
+    "x": 0.5,
+    "fonte": "fontes/Fullgrain_8rFgauaAB80.mp4"
+   }
+  }
+ ],
+ "fecho": {
+  "gatilho": "Salva",
+  "clipes": [
+   {
+    "t": 112.0,
+    "x": 0.45,
+    "fonte": "fontes/Fullgrain_8rFgauaAB80.mp4"
+   }
+  ]
+ }
+}
