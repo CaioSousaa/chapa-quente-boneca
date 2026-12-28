@@ -16,6 +16,8 @@ Os vídeos, os áudios e as gravações de origem não ficam aqui. São pesados 
 | `gta6/montar.py` | Monta o vídeo final a partir da narração e do `itens.json`. |
 | `gta6/trocar_gancho.py` | Troca só a primeira frase de um vídeo já narrado, para gastar pouco crédito de voz. |
 | `gta6/ferramentas/guia_recortes.py` | Folha de conferência: uma miniatura de cada trecho, com o recorte vertical desenhado. |
+| `FORMULA-VIDEO-ANIMADO.md` | **Como fazer vídeo animado** (boneco 2D em mundo 3D), para qualquer tema. |
+| `gta6/estudio3d/` | Elenco e cenário da série animada, e o script que liga a voz à animação. |
 | `ferramentas/tts.py` | Gera a narração na ElevenLabs, com o tempo de cada palavra. |
 | `ferramentas/postar-tiktok/` | Agenda o vídeo no TikTok Studio pelo navegador. |
 | `vozes/config.json` | Voz e modelo da ElevenLabs. |
