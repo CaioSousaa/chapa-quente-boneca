@@ -1,18 +1,18 @@
 # Spec for preparing one GTA 6 TikTok episode (for research agents)
 
-Project root: /home/caio/Documentos/dev/tiktok-videos (call it ROOT). The GTA 6 line lives in ROOT/gta6.
-Read first: ROOT/gta6/PLANO.md (rules), ROOT/gta6/PAUTA.md (topic ideas and sources), and the finished
-example episode ROOT/gta6/episodios/01-visuais-jason/ (roteiro.txt, voz.txt, itens.json).
+ROOT is the root of this repository. The GTA 6 line lives in ROOT/gta6.
+Read first: ROOT/README.md (steps), ROOT/gta6/CONHECIMENTO.md (what was approved, rejected, topic ideas and
+pronunciations), ROOT/gta6/EPISODIOS-FEITOS.md (topics already done) and the two model episodes:
+ROOT/gta6/episodios/20-fantasmas/ (list) and ROOT/gta6/episodios/18-garagem-secreta/ (step by step).
 
 The game is out (released Nov 2026); guides and gameplay videos exist on YouTube.
 
 ## What you deliver, in ROOT/gta6/episodios/<NN-slug>/
 
 1. `roteiro.txt`: narration in Brazilian Portuguese, casual TikTok tone ("tá", "pra", "cê"), one paragraph.
-   - 160 to 172 words and AT MOST 840 characters in voz.txt (hard limit: ElevenLabs credits). Prefer short
-     words. The voice reads ~170 words/min and the builder slows it down to 0.92 at most, so fewer than 158
-     words is too short (video must be at least 61 s).
-   - Structure: a hook in the first sentence (curiosity, "quase ninguém sabe"), then the items or steps,
+   - 220 to 230 words (about 1 min 20 s). The video must be at least 61 s; the builder slows the voice down
+     to 0.92 at most and stops if it is still short.
+   - Structure: a hook in the first sentence (see HOOK RULE), then the items or steps,
      the strongest item last, a "salva" call to action and a closing question that invites comments.
    - Each item starts with a distinctive word (the trigger) that appears at that point and is easy to match.
    - Facts checked in at least two recent sources (guides or the footage itself). Never invent locations.
@@ -29,7 +29,7 @@ Do NOT call ElevenLabs or any TTS, and do not render the video. Do not post anyt
 ## Footage
 
 - Find a YouTube guide/gameplay video that shows each item (ideally with chapters). Search and download with
-  the venv: ROOT/ferramentas/.venv/bin/yt-dlp. Search: `yt-dlp --flat-playlist --print "%(id)s|%(title)s|%(channel)s|%(duration)s" "ytsearch15:gta 6 ..."`.
+  yt-dlp. Search: `yt-dlp --flat-playlist --print "%(id)s|%(title)s|%(channel)s|%(duration)s" "ytsearch15:gta 6 ..."`.
   Download into ROOT/gta6/fontes/ as `<Channel>_<id>.mp4` with `--write-info-json -f "bv*[height<=1080][ext=mp4]+ba[ext=m4a]/b[height<=1080]" --merge-output-format mp4 -o "ROOT/gta6/fontes/%(channel)s_%(id)s.%(ext)s"`. Prefer 1080p.
   If a file for that id already exists in fontes/, reuse it.
 - Prefer footage of the game itself, with no facecam and no big on-screen text. Note in itens.json any

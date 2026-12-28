@@ -13,5 +13,8 @@ gta6/fontes/
 *cookies*.txt
 _obra/
 prova.jpg
-gta6/episodios/*/cenas/*.png
-gta6/episodios/*/render/quadros/
+.DS_Store
+.agents/
+.claude/
+skills-lock.json
+gta6/estudio/
