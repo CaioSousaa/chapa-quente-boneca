@@ -13,3 +13,5 @@ gta6/fontes/
 *cookies*.txt
 _obra/
 prova.jpg
+gta6/episodios/*/cenas/*.png
+gta6/episodios/*/render/quadros/
