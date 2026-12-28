@@ -1,0 +1,122 @@
+{
+ "titulo": [
+  "O Jason descobriu",
+  "que a Lucia tinha um filho"
+ ],
+ "fonte": "fontes/Rubhen925_sHStqzLSuE4.mp4",
+ "marcador": false,
+ "abertura": [
+  {
+   "t": 28,
+   "x": 0.5,
+   "fonte": "fontes/Rubhen925_sHStqzLSuE4.mp4"
+  }
+ ],
+ "itens": [
+  {
+   "gatilho": "segundo",
+   "clipes": [
+    {
+     "t": 88,
+     "x": 0.45,
+     "fonte": "fontes/Rubhen925_sHStqzLSuE4.mp4"
+    }
+   ]
+  },
+  {
+   "gatilho": "Tomas",
+   "clipes": [
+    {
+     "t": 30,
+     "x": 0.5,
+     "fonte": "fontes/Rubhen925_sHStqzLSuE4.mp4"
+    },
+    {
+     "t": 88,
+     "x": 0.45,
+     "fonte": "fontes/Rubhen925_sHStqzLSuE4.mp4"
+    }
+   ]
+  },
+  {
+   "gatilho": "respondeu",
+   "clipes": [
+    {
+     "t": 58,
+     "x": 0.5,
+     "fonte": "fontes/Dan Allen Gaming_s74R7LD41eA.mp4"
+    },
+    {
+     "t": 28,
+     "x": 0.55,
+     "fonte": "fontes/BabyZone_ID-C0E_DidA.mp4"
+    }
+   ]
+  },
+  {
+   "gatilho": "mãe",
+   "clipes": [
+    {
+     "t": 90,
+     "x": 0.45,
+     "fonte": "fontes/Rubhen925_sHStqzLSuE4.mp4"
+    },
+    {
+     "t": 118,
+     "x": 0.5,
+     "fonte": "fontes/Dan Allen Gaming_s74R7LD41eA.mp4"
+    }
+   ]
+  },
+  {
+   "gatilho": "levantou",
+   "clipes": [
+    {
+     "t": 10,
+     "x": 0.5,
+     "fonte": "fontes/Dan Allen Gaming_s74R7LD41eA.mp4"
+    },
+    {
+     "t": 238,
+     "x": 0.42,
+     "fonte": "fontes/Dan Allen Gaming_GtfLzFAhFhQ.mp4"
+    }
+   ]
+  },
+  {
+   "gatilho": "ficar",
+   "clipes": [
+    {
+     "t": 30,
+     "x": 0.45,
+     "fonte": "fontes/Dan Allen Gaming_GtfLzFAhFhQ.mp4"
+    },
+    {
+     "t": 30,
+     "x": 0.5,
+     "fonte": "fontes/Rubhen925_sHStqzLSuE4.mp4"
+    }
+   ]
+  },
+  {
+   "gatilho": "Dizem",
+   "clipes": [
+    {
+     "t": 118,
+     "x": 0.5,
+     "fonte": "fontes/Dan Allen Gaming_GtfLzFAhFhQ.mp4"
+    }
+   ]
+  }
+ ],
+ "fecho": {
+  "gatilho": "Salva",
+  "clipes": [
+   {
+    "t": 32,
+    "x": 0.5,
+    "fonte": "fontes/Rubhen925_sHStqzLSuE4.mp4"
+   }
+  ]
+ }
+}
