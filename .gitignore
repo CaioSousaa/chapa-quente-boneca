@@ -13,3 +13,8 @@ gta6/fontes/
 *cookies*.txt
 _obra/
 prova.jpg
+.DS_Store
+.agents/
+.claude/
+skills-lock.json
+gta6/estudio/

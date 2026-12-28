@@ -27,9 +27,13 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 RAIZ = Path(__file__).resolve().parent
-F_BLACK = "/usr/share/fonts/truetype/inter-zorin-os/Inter-Black.ttf"
-F_BLACK_IT = "/usr/share/fonts/truetype/inter-zorin-os/Inter-BlackItalic.ttf"
-F_XBOLD = "/usr/share/fonts/truetype/inter-zorin-os/Inter-ExtraBold.ttf"
+import platform as _platform
+_FONTS_LINUX = "/usr/share/fonts/truetype/inter-zorin-os"
+_FONTS_MAC = str(Path.home() / "Library/Fonts")
+_FDIR = _FONTS_MAC if _platform.system() == "Darwin" else _FONTS_LINUX
+F_BLACK = f"{_FDIR}/Inter-Black.ttf"
+F_BLACK_IT = f"{_FDIR}/Inter-BlackItalic.ttf"
+F_XBOLD = f"{_FDIR}/Inter-ExtraBold.ttf"
 W, H = 1080, 1920
 DURACAO_MINIMA = 61.0
 # Clean look (user, 22/12/2026, after two reference reels): raw gameplay, no neon corners, purple bands,

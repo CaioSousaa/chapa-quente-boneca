@@ -1,34 +1,41 @@
-# GTA 6: vídeos de dicas para TikTok
+# GTA 6: como criar os vídeos para TikTok
 
-Este repositório guarda o processo e as ferramentas dos vídeos de dicas de GTA 6 da conta **@medevolveoingresso**. São vídeos verticais de cerca de 1 min a 1 min 20 s, narrados em português, montados com trechos de guias do YouTube. Cada vídeo mostra onde fica cada coisa no mapa do jogo e como chegar lá.
+Este repositório guarda só o necessário para criar os vídeos da conta **@medevolveoingresso**: o passo a passo, as ferramentas e o que já foi aprendido. Os vídeos são verticais e narrados em português.
 
-Os vídeos, os áudios e as gravações de origem não ficam aqui. São pesados e saem de novo dos scripts. Ficam aqui os roteiros, as listas de cortes, as legendas de postagem e as regras.
+| Tipo de vídeo | Como fazer |
+|---|---|
+| **Dicas com gameplay** (carros, armas, segredos, com o mapa) | siga este README |
+| **Animado** (boneco 2D em mundo 3D, qualquer tema) | siga [`FORMULA-VIDEO-ANIMADO.md`](FORMULA-VIDEO-ANIMADO.md) |
+
+Vídeos, áudios, imagens e gravações de origem não ficam aqui: são pesados e saem de novo dos scripts.
 
 ## Estrutura
 
 | Caminho | O que é |
 |---|---|
-| `gta6/briefing/ESPEC-EPISODIO.md` | Especificação completa de um episódio, com todas as regras. **Leia antes de criar um vídeo.** |
-| `gta6/PLANO.md`, `gta6/PAUTA.md` | Plano da série e lista de pautas. |
-| `gta6/briefing/PESQUISA-BUILDS-CARROS.md` | Pesquisa de builds de carros (Batmóvel, carro de fuga) para pautas novas. |
-| `gta6/episodios/<NN-nome>/` | Um episódio: `roteiro.txt`, `voz.txt`, `itens.json` e `fontes.md`, e às vezes `gancho*.txt`. |
-| `gta6/legendas/` | Legendas de postagem do TikTok, em passo a passo. |
-| `gta6/montar.py` | Monta o vídeo final a partir da narração e do `itens.json`. |
+| `gta6/CONHECIMENTO.md` | O que funciona, o que foi rejeitado, ideias de pauta e glossário de pronúncia. **Leia antes de criar um vídeo.** |
+| `gta6/briefing/ESPEC-EPISODIO.md` | Especificação de um episódio com gameplay, com o formato do `itens.json`. |
+| `gta6/briefing/PESQUISA-BUILDS-CARROS.md` | Pesquisa pronta de builds de carros para pautas novas. |
+| `gta6/EPISODIOS-FEITOS.md` | Roteiro, legenda e fontes dos episódios anteriores. |
+| `gta6/episodios/` | Modelos: `18` (passo a passo) e `20` (lista) com gameplay; `22` (drama) e `23` (comédia) animados. |
+| `gta6/legendas/` | Legendas de postagem dos modelos. |
+| `gta6/montar.py` | Monta o vídeo com gameplay a partir da narração e do `itens.json`. |
 | `gta6/trocar_gancho.py` | Troca só a primeira frase de um vídeo já narrado, para gastar pouco crédito de voz. |
 | `gta6/ferramentas/guia_recortes.py` | Folha de conferência: uma miniatura de cada trecho, com o recorte vertical desenhado. |
-| `ferramentas/tts.py` | Gera a narração na ElevenLabs, com o tempo de cada palavra. |
+| `gta6/estudio3d/` | Elenco e cenário da série animada, e o script que liga a voz à animação. |
+| `ferramentas/tts.py`, `vozes/config.json` | Narração na ElevenLabs, com o tempo de cada palavra. |
 | `ferramentas/postar-tiktok/` | Agenda o vídeo no TikTok Studio pelo navegador. |
-| `vozes/config.json` | Voz e modelo da ElevenLabs. |
 
 ## Requisitos
 
 - Python 3 com Pillow, além de `ffmpeg` e `ffprobe` no PATH.
+- A fonte Inter (Black, BlackItalic e ExtraBold) instalada: no Mac, em `~/Library/Fonts`.
 - `yt-dlp` com `--js-runtimes node`, para baixar os guias do YouTube. Se o YouTube pedir login, use os cookies do navegador, num arquivo com permissão 600 que você apaga logo depois.
 - Node 18 ou mais novo, com `npm install playwright-core`, para o agendador.
 - Um arquivo `.env` na raiz com `ELEVENLABS_API_KEY=...`. Ele nunca vai para o Git. O plano Starter ou um superior permite uso comercial.
 - O Brave aberto com `ferramentas/postar-tiktok/abrir-navegador.sh` (perfil próprio na porta 9222) e logado na conta do TikTok.
 
-## Como criar um vídeo novo
+## Como criar um vídeo com gameplay
 
 ### 1. Pauta e pesquisa
 
@@ -58,7 +65,7 @@ Escolha um assunto concreto e visual: um carro raro e como pegar, um easter egg,
 | Starfish Island | Istárfish Áiland |
 | Twitter | Tuíter |
 
-Confira tudo antes de gerar: refazer a narração gasta crédito.
+O glossário completo está em `gta6/CONHECIMENTO.md`. Confira tudo antes de gerar: refazer a narração gasta crédito.
 
 ### 4. Cortes (`itens.json`)
 
@@ -67,7 +74,7 @@ Cada item tem:
 - **`clipes`:** lista de trechos com `t` (segundo no vídeo de origem), `x` (centro do recorte, de 0 a 1), `fonte` e, se precisar, `corte_topo` e `corte_base`.
 - **`mapa`:** **obrigatório** em todo item que tem um lugar. Use primeiro um quadro afastado, com o nome da região, e depois o quadro perto, com o pino. Pode ser uma lista com dois clipes.
 
-O topo do arquivo tem `fonte` (o vídeo padrão), `abertura` (os trechos do começo) e `fecho` (gatilho "Salva"). Veja os episódios em `gta6/episodios/` como modelo.
+O topo do arquivo tem `fonte` (o vídeo padrão), `abertura` (os trechos do começo) e `fecho` (gatilho "Salva"). Use como modelo `gta6/episodios/20-fantasmas/` (lista) e `gta6/episodios/18-garagem-secreta/` (passo a passo).
 
 Antes de montar, gere a folha de conferência:
 
