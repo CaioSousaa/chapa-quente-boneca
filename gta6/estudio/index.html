@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>estudio-2d</title>
+<style>
+  @font-face { font-family: 'Montserrat'; src: url('/fontes/Montserrat.ttf') format('truetype'); font-weight: 100 900; }
+  @font-face { font-family: 'Inter'; font-weight: 700 900; src: local('Inter'), local('Arial'); }
+  html, body { margin: 0; background: #000; }
+</style>
+</head>
+<body>
+<script type="module">
+  import { iniciar } from '/src/motor2d.js';
+  const q = new URLSearchParams(location.search);
+  try {
+    const ep = await iniciar({ ep: q.get('ep'), W: +q.get('w'), H: +q.get('h'), duracao: +q.get('dur') });
+    window.__quadro = (t, tipo = 'image/jpeg', qualidade = 0.93) => ep.quadro(t).toDataURL(tipo, qualidade);
+    window.__pronto = true;
+  } catch (e) {
+    console.error(e);
+    window.__erro = String(e && e.stack ? e.stack : e);
+  }
+</script>
+</body>
+</html>

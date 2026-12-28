@@ -1,0 +1,4 @@
+- Rubhen925 — Jason's reaction to Lucia saying he is father of Tomas (YouTube: sHStqzLSuE4)
+- Dan Allen Gaming — Lucia Breaks Up With Jason Scene (YouTube: s74R7LD41eA)
+- Dan Allen Gaming — Ferris Wheel Max Level Romance Scene (YouTube: GtfLzFAhFhQ)
+- BabyZone — Jason Meets Lucia For First Time (YouTube: ID-C0E_DidA)
