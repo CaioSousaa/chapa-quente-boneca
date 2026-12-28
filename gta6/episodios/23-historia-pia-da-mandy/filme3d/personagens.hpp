@@ -171,12 +171,12 @@ inline void cena_M2(Quadro& Q, int q) {
   pinta_lucia(Q, q, l); pinta(Q, q, j, m); titulo(Q, q, 1635, 1657, "NÃO!", V2{540, 420}, 230, "#FF5A4A");
 }
 // M3: joga uma caixa de charuto no quintal
-inline V3 voa_caixa(double q) { double t = limita((q - 1719) / 36., 0., 1.); return V3(.62 - 1.05 * t, .9 - 1.9 * t, 1.55 + 2.3 * t - 3.70 * t * t); }
+inline V3 voa_caixa(double q) { double t = limita((q - 1719) / 36., 0., 1.); return V3(.62 - .62 * t, .9 - 1.75 * t, 1.55 + 2.3 * t - 3.70 * t * t); }
 inline void cena_M3(Quadro& Q, int q) {
   static const Ator m("mandy_gala", V3(.72, 1.25, 0), {{1674, G().E(-.34, .26).D(.34, .26).r(-14)}, {1688, G().E(-.50, -.05).D(.50, -.05).ag(.06).cab(5)}, {1701, G().E(-.60, -.45).D(.60, -.45).inc(4).cab(-5)}, {1710, G().E(-.40, .2).D(.72, -.66).inc(9).ramp(4)}, {1719, G().D(.20, .05).inc(-11).ramp(3)}, {1736, G().E(-.34, .24).D(.34, .24).inc(0).cab(-6)}, {1760, G().cab(6).s(.04)}}, {{1674, "bravo"}, {1696, "furia"}, {1712, "grita"}, {1738, "bravo"}}, 1674, 1782, Op().U(.60).sem(6).olhar({{1674, V3(-.7, .2, 1.5)}, {1742, nullptr}}).frente([](Canvas& c, const EmCena& s) { if (s.q >= 1705 && s.q < 1719) { c.save(); c.translate(s.D.x, s.D.y - .14); caixa_charuto(c, .85); c.restore(); } }));
   static const Ator j("jason", {{1674, {-.72, .40}}, {1782, {-.72, .40}}}, {{1674, G().E(-.42, .7).D(.42, .7).r(24)}, {1700, G().E(-.50, .0).D(.50, .0).inc(-4)}, {1722, G().ag(.62).E(-.22, -.42).D(.22, -.42).ramp(4)}, {1758, G().ag(.10).E(-.42, .6).D(.42, .6)}, {1766, G().ag(0).D(.62, .1).cab(7)}}, {{1674, "medo"}, {1700, "susto"}, {1722, "medo"}, {1758, "uau"}, {1766, Cara("feliz").g(.3, .8)}}, 1674, 1782, Op().U(.62).sem(1).olhar({{1674, V3(.7, 1.2, 1.5)}, {1720, Alvo([](double q) { return voa_caixa(q); })}}));
   pinta(Q, q, m, j); if (q >= 1719) { V3 P = voa_caixa(q); Visto v = Q.proj(q, P); double k = v.f / v.z * .62, r = q < 1755 ? -(q - 1719) * 10 : 0, amassa = q < 1755 ? 1 : 1 - .3 * std::exp(-(q - 1755) * .3) * std::cos((q - 1755) * .9); Q.pinta([&](Canvas& c) { c.translate(v.p.x, v.p.y); c.rotate(r); c.scale(k * (2 - amassa), k * amassa); caixa_charuto(c); }); }
-  poeira(Q, q, V3(-.43, -1.0, .05), .6, 1755, 7, Po().vida(20).alfa(.7).cor({"#C8A898", "#E8D4C4", "#FFFFFF"})); titulo(Q, q, 1755, 1777, "PLOFT!", V2{540, 420}, 170, "#FFFFFF");
+  poeira(Q, q, V3(.0, -.85, .05), .6, 1755, 7, Po().vida(20).alfa(.7).cor({"#C8A898", "#E8D4C4", "#FFFFFF"})); titulo(Q, q, 1755, 1777, "PLOFT!", V2{540, 420}, 170, "#FFFFFF");
 }
 // M4: parabens, guerreiro, homem de familia
 inline void cena_M4(Quadro& Q, int q) {
