@@ -1,6 +1,7 @@
 # Notícia animada · Harry Potter e o boicote
 
 Postar: 2026-12-29 18:00
+Agendado: 28/12/2026, no TikTok Studio (@medevolveoingresso)
 
 ## Legenda TikTok
 
