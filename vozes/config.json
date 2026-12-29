@@ -70,5 +70,31 @@
     },
     "chave_env": "ELEVENLABS_API_KEY",
     "_nota": "29/12/2026: historias de luta (luta-2d). Uma voz por narrador."
+  },
+  "fernanda": {
+    "voz": "Roberta - Smooth and Confident (biblioteca)",
+    "voice_id": "RGymW84CSmfVugnA5tvA",
+    "model_id": "eleven_v4",
+    "language_code": "pt",
+    "chave_env": "ELEVENLABS_API_KEY",
+    "voice_settings": {
+      "stability": 0.4,
+      "similarity_boost": 0.8
+    },
+    "aceleracao": 1.08,
+    "_nota": "29/12/2026: personagem principal do canal. Voz escolhida pelo usuario entre 5 amostras."
+  },
+  "ele": {
+    "voz": "Paulo - Expressive and Confident (biblioteca)",
+    "voice_id": "Qrdut83w0Cr152Yb4Xn3",
+    "model_id": "eleven_v4",
+    "language_code": "pt",
+    "chave_env": "ELEVENLABS_API_KEY",
+    "voice_settings": {
+      "stability": 0.45,
+      "similarity_boost": 0.8
+    },
+    "aceleracao": 1.05,
+    "_nota": "29/12/2026: homem na imaginacao da Fernanda."
   }
 }
