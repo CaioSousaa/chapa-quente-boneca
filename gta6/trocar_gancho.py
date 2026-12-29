@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Replace only the first sentence (the hook) of an already narrated episode, to save ElevenLabs credits.
 
-Usage: python3 gta6/trocar_gancho.py gta6/episodios/<ep> [sentences_to_replace=1]
+Usage: python3 gta6/trocar_gancho.py gta6/episodios/<ep> [sentences_to_replace=1] [voice_preset=gta6]
 Needs gancho.txt (as shown in captions) and gancho-voz.txt (phonetic, same word count) in the episode.
 Narrates only the hook with ferramentas/tts.py, then splices it before the second sentence of the old
 audio and shifts palavras.json. Keeps backups as *.antes-gancho.
@@ -13,6 +13,7 @@ import sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
+NICHO = sys.argv[3] if len(sys.argv) > 3 else "gta6"  # voice preset in vozes/config.json
 ep = (RAIZ / sys.argv[1]).resolve() if not Path(sys.argv[1]).is_absolute() else Path(sys.argv[1])
 g_txt = (ep / "gancho.txt").read_text().strip()
 g_voz = (ep / "gancho-voz.txt").read_text().strip()
@@ -22,7 +23,7 @@ tmp = ep / "trabalho-gancho"
 tmp.mkdir(exist_ok=True)
 (tmp / "roteiro.txt").write_text(g_txt + "\n")
 (tmp / "voz.txt").write_text(g_voz + "\n")
-subprocess.run([sys.executable, str(RAIZ / "ferramentas/tts.py"), "gta6", str(tmp.relative_to(RAIZ))], cwd=RAIZ, check=True)
+subprocess.run([sys.executable, str(RAIZ / "ferramentas/tts.py"), NICHO, str(tmp.relative_to(RAIZ))], cwd=RAIZ, check=True)
 
 base = ep / "palavras.json.antes-gancho"  # on a second swap, cut the original narration, not the spliced one
 pal = json.loads((base if base.exists() else ep / "palavras.json").read_text())
