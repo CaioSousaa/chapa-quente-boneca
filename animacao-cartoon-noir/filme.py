@@ -232,8 +232,9 @@ def pinta(P, V, C, f, destino):
     P.mira(**camera(c, prox, t))
     c.desenha(q, t)
     q.warp, q.tela = None, True
-    q.add(box(-20, 1330, 1100, 1940), ramp("010406", 0, 1360, 0, 1940, .78))
-    q.add(box(-20, -20, 1100, 460), ramp("01060A", 0, 460, 0, 0, .7))
+    if not getattr(V, "claro", False):  # quarto da Fernanda: sem escurecer as bordas
+        q.add(box(-20, 1330, 1100, 1940), ramp("010406", 0, 1360, 0, 1940, .78))
+        q.add(box(-20, -20, 1100, 460), ramp("01060A", 0, 460, 0, 0, .7))
     q.tela = False
     if c.fonte:
         chip(q, c.fonte)
@@ -247,7 +248,7 @@ def pinta(P, V, C, f, destino):
         b = V.W[n]["inicio"] - .05 if n < len(V.W) else V.dur
         if a <= t < min(b, V.W[g[-1]]["fim"] + .9):
             n = max(1, sum(V.W[j]["inicio"] - .05 <= t for j in g))
-            legenda(q, [V.W[j]["palavra"] for j in g], n, tela=True, idade=t - V.W[g[n - 1]]["inicio"] + .05, vez=vez)
+            legenda(q, [V.W[j]["palavra"] for j in g], n, y=V.leg_y(V.W[g[0]]) if hasattr(V, "leg_y") else 290, tela=True, idade=t - V.W[g[n - 1]]["inicio"] + .05, vez=vez)
     q.tela = False
     P.desenha(q, destino)
 

@@ -45,6 +45,11 @@ def e_pop():
     return np.sin(2 * np.pi * (420 * t + 900 * t * t)) * np.exp(-t * 32)
 
 
+def e_vibra():
+    t = tt(.75)
+    return (np.sign(np.sin(2 * np.pi * 148 * t)) * .5 + np.sin(2 * np.pi * 74 * t)) * (np.sin(2 * np.pi * 5.4 * t) > -.2) * np.minimum(1, (.75 - t) / .05) * .5
+
+
 def e_moeda():
     t = tt(.5)
     return (np.sin(2 * np.pi * 2350 * t) + .6 * np.sin(2 * np.pi * 3710 * t)) * np.exp(-t * 11) * .5
@@ -82,7 +87,8 @@ def trilha(dur, clima):
     """Baixo, colchao e um pulso baixinho. Acordes proprios, sem melodia que lembre outra musica."""
     n = int(dur * SR)
     out = np.zeros((n, 2))
-    acordes, passo = {"misterio": ([(50, 57, 62, 65), (46, 53, 58, 65), (43, 50, 58, 62), (45, 52, 57, 64)], 4.0), "tensao": ([(40, 47, 52, 55), (40, 48, 52, 57), (38, 45, 50, 57), (40, 47, 52, 54)], 3.6)}[clima]
+    acordes, passo = {"misterio": ([(50, 57, 62, 65), (46, 53, 58, 65), (43, 50, 58, 62), (45, 52, 57, 64)], 4.0), "tensao": ([(40, 47, 52, 55), (40, 48, 52, 57), (38, 45, 50, 57), (40, 47, 52, 54)], 3.6),
+                     "leve": ([(48, 55, 64, 71), (45, 52, 60, 67), (50, 57, 65, 72), (43, 53, 59, 65)], 2.4)}[clima]
     hz = lambda m: 440 * 2 ** ((m - 69) / 12)
     for k in range(int(dur / passo) + 1):
         a = acordes[k % 4]
@@ -100,7 +106,7 @@ def trilha(dur, clima):
             i = int((k * passo + b * passo / 8) * SR)
             tp = tt(.32)
             nota = a[(1, 3, 2, 3, 1, 2, 3, 2)[b]] + 12
-            s = np.sin(2 * np.pi * hz(nota) * tp) * np.exp(-tp * 13) * .07 if clima == "misterio" else np.sin(2 * np.pi * hz(a[0]) * tp) * np.exp(-tp * 11) * (.2 if b % 4 == 0 else .09)
+            s = np.sin(2 * np.pi * hz(nota) * tp) * np.exp(-tp * 13) * .07 * (1.5 if clima == "leve" else 1) if clima in ("misterio", "leve") else np.sin(2 * np.pi * hz(a[0]) * tp) * np.exp(-tp * 11) * (.2 if b % 4 == 0 else .09)
             m_ = min(len(s), n - i)
             if m_ > 0:
                 out[i:i + m_, b % 2] += s[:m_]
