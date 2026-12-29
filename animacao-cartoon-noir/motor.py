@@ -15,6 +15,7 @@ import bpy  # noqa: E402
 import mapbox_earcut as earcut  # noqa: E402
 import numpy as np  # noqa: E402
 import torch  # noqa: E402
+from mathutils import Matrix, Vector  # noqa: E402
 from shapely import affinity  # noqa: E402
 from shapely.geometry import Point, Polygon, box  # noqa: E402
 from shapely.ops import unary_union  # noqa: E402
@@ -66,6 +67,8 @@ def sym(right):
 
 def ink(pts, w=8, taper=(0.1, 0.1), n=10, peak=0.5):
     """Traco de pincel: engrossa no meio e afina nas pontas."""
+    if len(pts) < 2:  # linha que ainda esta nascendo: sem dois pontos nao ha traco
+        return Polygon()
     c = spline(pts, False, n)
     d = np.gradient(c, axis=0)
     d /= np.linalg.norm(d, axis=1, keepdims=True) + 1e-9
@@ -194,13 +197,14 @@ class Quadro:
         self.ops = []
         self.warp = None
         self.z = 0.0
+        self.tela = False  # True: preso na lente (legenda, objeto que cruza a troca de cena)
 
     def add(self, g, mat, lift=0.0):
         if g is None or g.is_empty:
             return
         for p in getattr(g, "geoms", [g]):
             if p.geom_type == "Polygon" and p.area > 1.5:
-                self.ops.append((p, mat, self.warp, lift, self.z))
+                self.ops.append((p, mat, self.warp, lift, "tela" if self.tela else self.z))
 
     def malhas(self):
         prep = []
@@ -246,17 +250,17 @@ class Palco:
         self.cam = bpy.data.objects.new("c", cam)
         s.collection.objects.link(self.cam)
         s.camera = self.cam
-        self.objs = []
+        self.objs, self.fixos = [], {}
 
-    def desenha(self, q, destino, cam=(0, 0, 0)):
-        for o in self.objs:
-            me = o.data
-            bpy.data.objects.remove(o)
-            bpy.data.meshes.remove(me)
-        self.objs = []
-        for i, (v, tri, mat, _, _, z0, r) in enumerate(q.malhas()):
-            z = z0 + i * 0.004
-            k = (DIST - z) / DIST / 100
+    def _poe(self, prep, lista):
+        """Vira objeto do Blender. O que e "tela" fica preso na camera."""
+        for i, (v, tri, mat, _, _, z0, r) in enumerate(prep):
+            if z0 == "tela":
+                d = 12 - i * 0.002
+                k = d / DIST / 100
+            else:
+                z = z0 + i * 0.004
+                k = (DIST - z) / DIST / 100
             me = bpy.data.meshes.new("f")
             co = np.zeros((len(r), 3))
             co[:, 0], co[:, 1] = (r[:, 0] - W / 2) * k, (H / 2 - r[:, 1]) * k
@@ -268,11 +272,44 @@ class Palco:
                 uv.data.foreach_set("uv", v[li].astype(np.float32).ravel())
             me.materials.append(material(mat))
             o = bpy.data.objects.new("f", me)
-            o.location.z = z
+            if z0 == "tela":
+                o.matrix_world = self.cam.matrix_world @ Matrix.Translation((0, 0, -d))
+            else:
+                o.location.z = z
             self.s.collection.objects.link(o)
-            self.objs.append(o)
-        # camera: x,y em px, zoom como aproximacao real (gera paralaxe com o fundo)
-        self.cam.location = (cam[0] / 100, -cam[1] / 100, DIST - cam[2])
+            lista.append(o)
+
+    def mira(self, x=W / 2, y=H / 2, perto=0.0, ox=0.0, oy=0.0, rol=0.0):
+        """Camera de verdade: olha para (x,y) em px, chega "perto" (unidades), gira em volta por (ox,oy) px, inclina rol graus."""
+        alvo = Vector(((x - W / 2) / 100, (H / 2 - y) / 100, 0))
+        pos = alvo + Vector((ox / 100, -oy / 100, 0))
+        pos.z = math.sqrt(max(16.0, (DIST - perto) ** 2 - (ox * ox + oy * oy) / 1e4))
+        tras = (pos - alvo).normalized()
+        dire = Vector((0, 1, 0)).cross(tras).normalized()  # "para cima" e sempre o Y do mundo
+        cima = tras.cross(dire)
+        giro = Matrix((dire, cima, tras)).transposed().to_4x4()
+        self.cam.matrix_world = Matrix.Translation(pos) @ giro @ Matrix.Rotation(math.radians(rol), 4, "Z")
+
+    def fixo(self, chave, faz):
+        """Cenario que nao muda: desenha uma vez e so liga e desliga."""
+        if chave not in self.fixos:
+            q = Quadro()
+            faz(q)
+            self.fixos[chave] = []
+            self._poe(q.malhas(), self.fixos[chave])
+        for c, l in self.fixos.items():
+            for o in l:
+                o.hide_render = c != chave
+
+    def desenha(self, q, destino, cam=None):
+        for o in self.objs:
+            me = o.data
+            bpy.data.objects.remove(o)
+            bpy.data.meshes.remove(me)
+        self.objs = []
+        if cam is not None:  # animacao simples: x,y em px e aproximacao
+            self.cam.location = (cam[0] / 100, -cam[1] / 100, DIST - cam[2])
+        self._poe(q.malhas(), self.objs)
         self.s.render.filepath = destino
         bpy.ops.render.render(write_still=True)
 
@@ -280,14 +317,17 @@ class Palco:
 _fonte = {}
 
 
-def texto(txt, x, y, tam):
+GIBI = os.path.expanduser("~/Library/Application Support/noir2d/fontes/Bangers-Regular.ttf")  # licenca OFL, do Google Fonts
+
+
+def texto(txt, x, y, tam, arq="/System/Library/Fonts/Supplemental/DIN Alternate Bold.ttf"):
     """Texto -> lista de poligonos, em px. Devolve (formas, largura)."""
-    if "f" not in _fonte:
-        _fonte["f"] = bpy.data.fonts.load("/System/Library/Fonts/Supplemental/DIN Alternate Bold.ttf")
-    key = (txt, tam)
+    if arq not in _fonte:
+        _fonte[arq] = bpy.data.fonts.load(arq)
+    key = (txt, tam, arq)
     if key not in _fonte:
         cu = bpy.data.curves.new("t", "FONT")
-        cu.body, cu.font, cu.size, cu.fill_mode = txt, _fonte["f"], tam, "FRONT"
+        cu.body, cu.font, cu.size, cu.fill_mode = txt, _fonte[arq], tam, "FRONT"
         ob = bpy.data.objects.new("t", cu)
         bpy.context.scene.collection.objects.link(ob)
         dg = bpy.context.evaluated_depsgraph_get()
@@ -309,19 +349,32 @@ def presa_na_tela(cam, z):
     return f
 
 
-def legenda(q, palavras, ditas, y=280, cam=(0, 0, 0)):
-    """Caixa creme com palavra que acende, como no video de referencia."""
-    tam, esp = 58, 15
-    q.warp = presa_na_tela(cam, q.z + len(q.ops) * 0.004)
-    larg = [texto(p, 0, 0, tam)[1] for p in palavras]
-    tot = sum(larg) + esp * (len(larg) - 1)
-    x = (W - tot) / 2
-    cx = box(x - 34, y - 46, x + tot + 34, y + 46).buffer(-12).buffer(12)
-    q.add(move(cx, 9, 10), flat(INK, 0.75))
-    q.add(cx, flat("F8F7EE"))
-    for i, p in enumerate(palavras):
-        q.add(texto(p, x, y + 19, tam)[0], flat("14181C" if i < ditas else "B4B4AC"))
-        x += larg[i] + esp
+def legenda(q, palavras, ditas, y=290, cam=(0, 0, 0), tela=False, idade=1.0, vez=0):
+    """Letra de gibi solta, sem caixa. A palavra da vez salta em dourado; as ditas ficam brancas; as proximas, apagadas.
+    idade: segundos desde que a palavra da vez comecou. vez: numero do bloco, so para variar a inclinacao."""
+    tam, esp = 124, 30
+    q.warp = None if tela else presa_na_tela(cam, q.z + len(q.ops) * 0.004)
+    P = [texto(p.upper(), 0, 0, tam, GIBI) for p in palavras]
+    tot = sum(l for _, l in P) + esp * (len(P) - 1)
+    k = min(1, 900 / tot)
+    x, letras = -tot / 2, []
+    for i, (g, l) in enumerate(P):
+        g = move(g, x, 43)
+        if i == ditas - 1:
+            pop = 1.07 + .3 * math.exp(-idade * 13)
+            g = affinity.rotate(affinity.scale(g, pop, pop, origin=(x + l / 2, 10)), -3 * math.exp(-idade * 9), origin=(x + l / 2, 10))
+        letras.append(g)
+        x += l + esp
+    pos = lambda g: affinity.translate(affinity.rotate(affinity.scale(g, k, k, origin=(0, 0)), (-2.2, 1.6, -1.2, 2.2)[vez % 4], origin=(0, 0)), W / 2, y)
+    letras = [pos(g) for g in letras]
+    borda = unary_union(letras).buffer(11)
+    q.add(unary_union([move(borda, 1.5 * n, 2.2 * n) for n in range(1, 6)]), flat("0E3A4C"))
+    q.add(borda, flat(INK))
+    baixo = pos(box(-900, 6, 900, 200))
+    for i, g in enumerate(letras):
+        claro, escuro = ("FFD23F", "F59A23") if i == ditas - 1 else (("FFFFFF", "D5E6EC") if i < ditas else ("71828A", "5E6E76"))
+        q.add(g, flat(claro))
+        q.add(g.intersection(baixo), flat(escuro))
 
 
 __all__ = [n for n in dir() if not n.startswith("__")]

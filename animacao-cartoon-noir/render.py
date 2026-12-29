@@ -120,7 +120,7 @@ if __name__ == "__main__":
             for i in range(1 if nome == "mesa" else 3):
                 q = Quadro()
                 mesa(q) if nome == "mesa" else cena(q, nome, QUADROS[nome][i])
-                P.desenha(q, os.path.join(sai, "%s_%d.png" % (nome, i + 1)))
+                P.desenha(q, os.path.join(sai, "%s_%d.png" % (nome, i + 1)), (0, 0, 0))
     else:
         nome, ini, fim = a[2], int(a[3]), int(a[4])
         P, poses = Palco(8), roteiro(nome)

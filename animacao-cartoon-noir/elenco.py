@@ -161,6 +161,11 @@ def olhos(q, F, p, nome):
         q.add(ink(at([(-sx * (w + 4), 5)] + sob[1:3] + [(sx * (w + 13), d + 5)]), 14, (0.25, 0.2)), flat(INK))
         q.add(ink(at(inf), 6, (0.3, 0.1)), flat(INK))
         q.add(ink(at([(-sx * w * .8, -h * 1.35), (0, -h * 1.95), (sx * w * 1.1, -h * 0.95)]), 6), flat(INK))
+        if F.get('cilio'):
+            for a in (0, 1, 2):
+                q.add(ink(at([(sx * (w + 2 - a * 11), d - a * 7), (sx * (w + 22 - a * 9), d - 17 - a * 8)]), 7, (1, .05)), flat(INK))
+        if not F.get('idade', 1):
+            continue
         q.add(ink(at([(-sx * w * .75, h * 1.35), (0, h * 1.95), (sx * w * 1.0, h * 1.35)]), 7), flat(INK))
         if nome != "bolsonaro":
             q.add(ink(at([(-sx * w * .4, h * 2.2), (sx * w * .3, h * 2.6), (sx * w * .95, h * 2.05)]), 5), flat(INK, 0.8))
@@ -196,8 +201,8 @@ def boca(q, F, p, nome):
     if nome == "trump":  # labios projetados
         q.add(cav.buffer(17).intersection(box(-w * .86, 0, w * .86, 999)), flat("A85740"))
         q.add(cav.buffer(17).intersection(box(w * .3, 0, w * .86, 999)), flat("4A3F48", 0.8))
-    elif o > 0.05 or nome == "bolsonaro":
-        q.add(cav.buffer(9).intersection(box(-w * .8, y0, w * .8, 999)), flat("9A5440", 0.8))
+    elif o > 0.05 or nome == "bolsonaro" or F.get("labio"):
+        q.add(cav.buffer(9).intersection(box(-w * .8, y0 - (12 if F.get("labio") else 0), w * .8, 999)), flat(F.get("labio", "9A5440"), 0.95 if F.get("labio") else 0.8))
     q.add(cav.buffer(5), flat(INK))
     if o > 0.06 or s > 0.45:
         q.add(cav, flat("12090B"))
@@ -220,6 +225,8 @@ def boca(q, F, p, nome):
 
 def bochechas(q, F, p, nome, R):
     y0, w0 = F["boca"]
+    if not F.get('idade', 1):
+        return
     d = 10 * p["smile"] + 16 * p["wide"]
     fim = (w0 + 40 + d, y0 + 18) if nome != "lula" else (w0 + 36 + d, y0 - 44)
     for sx in (-1, 1):
@@ -246,17 +253,17 @@ def bochechas(q, F, p, nome, R):
 def sobrancelhas(q, F, p, nome):
     b = -16 * p["brow"]
     cor, luz, esp, incl = {"trump": ("B98A45", "E8C070", 21, 17), "lula": ("6E7476", "C9CFCE", 30, -4),
-                           "bolsonaro": ("241A15", "5A4436", 27, 9)}[nome]
+                           "bolsonaro": ("241A15", "5A4436", 27, 9)}.get(nome) or F["sobr"]
     x = F["olho"]["x"]
     for sx in (-1, 1):
         c = [(sx * (x - 74), -50 + b + incl), (sx * (x - 10), -68 + b), (sx * (x + 50), -64 + b), (sx * (x + 88), -38 + b)]
         g = ink(c, esp, (0.75, 0.1), peak=0.35)
-        m = {"trump": 5, "lula": 8, "bolsonaro": 0}[nome]
+        m = {"trump": 5, "lula": 8}.get(nome, 0)
         tufos = [ink([(sx * (x - 62 + i * 110 / m), -56 + b + incl * (1 - i / m) + i), (sx * (x - 40 + i * 112 / m), -78 + b + i * 3.4)], 13, (1, .05))
                  for i in range(m)]
         g = unary_union([g] + tufos)
         q.add(g.buffer(5), flat(INK))
-        q.add(g, flat(cor if sx < 0 else (cor if nome == "bolsonaro" else "4B5A5C")))
+        q.add(g, flat(cor if sx < 0 else (cor if nome not in ("trump", "lula") else "4B5A5C")))
         q.add(move(g, -sx * 0 - 2, -6).intersection(g).intersection(box(-400, -400, 0, 400)), flat(luz, 0.55))
 
 
@@ -331,18 +338,19 @@ def barba(q, F, p, R, cav):
     b = b[np.argsort(np.arctan2(b[:, 0], b[:, 1]))]
     for i in range(0, len(b) - 3, 3):
         d = b[i] / np.linalg.norm(b[i])
-        tuf.append(Polygon([b[i], b[i + 3], (b[i] + b[i + 3]) / 2 + d * (27 + 6 * math.sin(i * 2.1))]))
+        tuf.append(Polygon([b[i], b[i + 3], (b[i] + b[i + 3]) / 2 + d * (F.get("tufo", 27) + 6 * math.sin(i * 2.1))]))
     g = unary_union([g] + tuf).buffer(0)
     q.add(g.buffer(8), flat(INK), -0.02)
-    q.add(g, flat("B4BABA"))
-    q.add(g.intersection(shape([(150, -60), (460, -60), (460, 620), (-10, 620), (110, 440), (196, 320), (222, 190)])), flat("33494F"))
+    cb = F.get("barba", ("B4BABA", "33494F", "F1F4F0", "55656A"))
+    q.add(g, flat(cb[0]))
+    q.add(g.intersection(shape([(150, -60), (460, -60), (460, 620), (-10, 620), (110, 440), (196, 320), (222, 190)])), flat(cb[1]))
     # fios
     for i in range(46):
         a = -1.32 + 2.64 * i / 45
         r0 = 285 + 42 * math.sin(i * 2.7)
         x, y = r0 * math.sin(a) * 0.93, 45 + r0 * math.cos(a)
         f = ink([(x, y), (x * 1.07 + 4 * math.sin(i), y + 26), (x * 1.09, y + 52)], 6, (0.1, 0.05)).intersection(g)
-        q.add(f, flat(("F1F4F0", "55656A", INK)[i % 3], 0.95))
+        q.add(f, flat((cb[2], cb[3], INK)[i % 3], 0.95))
     q.add(g, ramp("4CC4EE", 0, 270, 0, 450, 0.85 * p["tela"]))
     q.add(rim(mas.union(g), -14, 4).intersection(g).intersection(box(120, 0, 500, 400)), flat("38B8DE"))
     return g
@@ -356,7 +364,7 @@ def bigode(q, F, p):
         g = shape([(sx * 3, y0 - 66, 1), (sx * 52, y0 - 74), (sx * (w + 14), y0 - 46 - 8 * s), (sx * (w + 46), y0 + 22 - 14 * s, 1),
                    (sx * (w - 6), y0 - 2 - 8 * s), (sx * 48, y0 - 10), (sx * 5, y0 - 16, 1)])
         q.add(g.buffer(6), flat(INK), 0.03)
-        q.add(g, flat("D3D8D6" if sx < 0 else "5C7278"), 0.03)
+        q.add(g, flat(F.get("bigode", ("D3D8D6", "5C7278"))[0 if sx < 0 else 1]), 0.03)
         for i in range(6):
             x = sx * (16 + i * (w / 6.2))
             q.add(ink([(x, y0 - 66 + i * 3), (x + sx * 10, y0 - 42 + i * 3), (x + sx * 22, y0 - 16 + i * 2)], 6, (0.1, 0.05)).intersection(g),

@@ -24,6 +24,7 @@ $PY -m pip install --only-binary :all: --target "$HOME/Library/Application Suppo
 ```
 
 3. FFmpeg, para montar o vídeo.
+4. A letra da legenda: baixe a [Bangers](https://github.com/google/fonts/tree/main/ofl/bangers) (licença aberta) em `~/Library/Application Support/noir2d/fontes/Bangers-Regular.ttf`.
 
 ## 2. Quem faz o quê
 
@@ -32,6 +33,10 @@ $PY -m pip install --only-binary :all: --target "$HOME/Library/Application Suppo
 | `motor.py` | desenha: curva → polígono (shapely) → malha → Blender. Tem os traços, os degradês, as molas em PyTorch e a legenda |
 | `elenco.py` | os personagens (`FICHA`), as peças do rosto e os cenários |
 | `render.py` | expressões de teste, quadros parados e animação de 4 s |
+| `gente.py` | o resto do elenco, roupas, braços e mãos |
+| `objetos.py` | objetos, bandeiras, títulos e os cenários (`f_...`) |
+| `filme.py` | vídeo inteiro: tempo pela voz, câmera, troca de cena, legenda |
+| `som.py` | trilha original e efeitos, embaixo da voz |
 | `prova.sh PASTA` | todos os quadros de teste, em 2 processos |
 | `anima.sh PASTA` | 4 s de cada personagem, em 3 processos, já em mp4 |
 
@@ -45,7 +50,7 @@ O PyTorch calcula o movimento (giro da cabeça, mandíbula, molas). O Blender s�
 4. **Luz de tela** subindo pelo queixo, em degradê (`ramp`). Desligue com `tela=0.2` quando não houver celular ou monitor em cena.
 5. **Rosado** na bochecha (`glow`), fraco em rosto magro.
 6. **Fundo escuro.** A cor forte fica no personagem e em uma luz quente (lustre, janela).
-7. **Legenda:** caixa creme parada na tela, em y=280, com as palavras acendendo uma a uma.
+7. **Legenda:** letra de gibi (Bangers) com contorno grosso, **sem caixa de fundo**, parada na tela em y=290. A palavra da vez salta em dourado. A fonte da notícia vai pequena, logo acima.
 
 ## 4. Criar um personagem
 
@@ -67,22 +72,58 @@ Expressão é um dicionário com valores de −1 a 1: `yaw` e `pitch` (giro), `r
 - Pisca a cada 1,5 a 3 s. O olho vira antes da cabeça.
 - **A câmera anda a 30 por segundo**, o tempo todo, com o fundo em `z = -7` para dar profundidade.
 
-## 6. Erros que já cometemos
+## 6. Fazer um vídeo inteiro
+
+Cada vídeo é uma pasta em `videos/`. Copie `videos/cuba-ataque/` e troque o conteúdo.
+
+```bash
+V=videos/meu-video; S=~/Movies/meu-video                     # S: pasta dos quadros, fora do repositório
+(cd .. && python3 ferramentas/tts.py noticias animacao-cartoon-noir/$V)   # 1. voz
+./preparar-voz.sh $V 1.12                                    # 2. acelera e acerta os tempos
+./prova-filme.sh $V $S-prova 0 50 300 900                    # 3. quadros soltos: olhe SAIDA/folha1.jpg
+./render-filme.sh $V $S                                      # 4. tudo em 1080x1920; se parar, rode de novo
+~/Applications/Blender.app/Contents/MacOS/Blender -b -P som.py -- $V   # 5. trilha e efeitos
+./junta.sh $V $S meu-video.mp4                               # 6. vídeo final em -14 LUFS
+```
+
+**Gancho.** Os três primeiros segundos decidem o vídeo:
+- frase concreta, que cria uma dúvida: "Dar play em Harry Potter virou briga política. E a série nem é o motivo.";
+- o quadro 0 já nasce enquadrado, com o objeto do assunto em primeiro plano;
+- um título enorme bate na tela na palavra-chave (`impacto`), com tremida e som;
+- no meio, reabra a curiosidade: "E as provas?", "Só que isso vem de longe".
+- Trocar só a primeira frase custa uns 70 créditos: `gancho.txt`, `gancho-voz.txt` e `gta6/trocar_gancho.py PASTA 1 noticias`.
+
+**Câmera** (a mesma regra da `FORMULA-VIDEO-ANIMADO.md`):
+- nunca para; cada cena tem de 3 a 5 chaves: `(segundo, dict(x, y, perto, ox, oy, rol))`;
+- `x, y` é para onde ela olha, `perto` aproxima, `ox, oy` tira a câmera do centro e dá a profundidade;
+- a chave cai na palavra importante: use `T("frase falada")`;
+- três camadas: fundo em `z=-7`, personagem em 0, algo escuro perto da lente em 13;
+- a troca de cena é um objeto que cruza a lente: `coluna`, `cortina`, `faixa`, `fumaca` ou `asa`;
+- tremida só em impacto.
+
+**Voz:** o preset `noticias` em `vozes/config.json`. Em `voz.txt`, escreva como se fala, com o mesmo número de palavras do `roteiro.txt`. Diga "Twitter", nunca "X".
+
+## 7. Erros que já cometemos
 
 | Sintoma | Causa e conserto |
 |---|---|
 | Terno marrom | luz quente forte demais: até 0,13 |
 | Sombra do rosto cinza | sombra com transparência: use opaca |
 | Cabelo parece serra | baixe `dente` ou use 0 |
-| Legenda anda com a câmera | passe `cam=` para `legenda` |
+| Legenda anda com a câmera | passe `tela=True` (filme) ou `cam=` (quadro solto) |
+| Câmera gira de lado sozinha | monte a orientação com o Y do mundo como "para cima" (`Palco.mira`) |
+| Cartão cortado na borda | ele fica no cenário: ponha perto do `x` da chave da câmera, ou use `impacto`, que fica na tela |
+| Render quebra no meio | um objeto que nasce com um ponto só. `render-filme.sh` agora testa o desenho de todos os quadros antes de pintar |
+| Primeiro quadro torto | a corrida de entrada não vale para a cena 1 |
 | Contorno sobrando em objeto cortado | faça `difference` antes do `buffer` |
 
-## 7. Pessoas reais
+## 8. Pessoas reais e personagens
 
 - Caricatura, nunca retrato realista.
 - Não ponha na boca de ninguém uma frase que a pessoa não disse. Aspas, só com fonte.
+- Personagem de livro, filme ou jogo tem dono. Crie um original, com nome, forma e cores próprios, como Nilo, Bia e Tito em `gente.py`.
 - Em assunto que divide opinião, mostre o argumento de cada lado com a mesma força e diga o que ainda não se sabe.
 
-## 8. Tempo, num Mac M1 com 8 GB
+## 9. Tempo, num Mac M1 com 8 GB
 
-Cada quadro leva perto de 1 s. Com 3 processos juntos, saem uns 2 quadros por segundo. Mais que 3 processos não cabe na memória com folga.
+Cada quadro leva perto de 1 s. Com 3 processos juntos, saem uns 2 quadros por segundo. Mais que 3 processos não cabe na memória com folga. Um vídeo de 98 s tem uns 2.950 quadros: perto de 25 minutos.
