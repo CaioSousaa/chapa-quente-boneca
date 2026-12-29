@@ -22,5 +22,53 @@
     },
     "chave_env": "ELEVENLABS_API_KEY",
     "_nota": "28/12/2026: o usuario pediu outra voz para os videos de noticia, porque a do GTA ficou manjada."
+  },
+  "luta-jo": {
+    "voz": "Bia - Direct and Assertive (biblioteca)",
+    "voice_id": "Eyspt3SYhZzXd1Jd3J8O",
+    "model_id": "eleven_v4",
+    "language_code": "pt",
+    "voice_settings": {
+      "stability": 0.4,
+      "similarity_boost": 0.8
+    },
+    "chave_env": "ELEVENLABS_API_KEY",
+    "_nota": "29/12/2026: historias de luta (luta-2d). Uma voz por narrador."
+  },
+  "luta-sombra": {
+    "voz": "Mayla - Engaging, Versatile, Smooth (biblioteca)",
+    "voice_id": "NS7yU4WmAouJsg84X3Mg",
+    "model_id": "eleven_v4",
+    "language_code": "pt",
+    "voice_settings": {
+      "stability": 0.4,
+      "similarity_boost": 0.8
+    },
+    "chave_env": "ELEVENLABS_API_KEY",
+    "_nota": "29/12/2026: historias de luta (luta-2d). Uma voz por narrador."
+  },
+  "luta-zuleide": {
+    "voz": "Luciane (biblioteca)",
+    "voice_id": "Dnb1dAP02RpRD6FOZQ4B",
+    "model_id": "eleven_v4",
+    "language_code": "pt",
+    "voice_settings": {
+      "stability": 0.4,
+      "similarity_boost": 0.8
+    },
+    "chave_env": "ELEVENLABS_API_KEY",
+    "_nota": "29/12/2026: historias de luta (luta-2d). Uma voz por narrador."
+  },
+  "luta-tufo": {
+    "voz": "Will - Deep, Smooth and Affectionate (biblioteca)",
+    "voice_id": "CstacWqMhJQlnfLPxRG4",
+    "model_id": "eleven_v4",
+    "language_code": "pt",
+    "voice_settings": {
+      "stability": 0.45,
+      "similarity_boost": 0.8
+    },
+    "chave_env": "ELEVENLABS_API_KEY",
+    "_nota": "29/12/2026: historias de luta (luta-2d). Uma voz por narrador."
   }
 }

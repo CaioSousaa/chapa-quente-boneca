@@ -7,6 +7,7 @@ Este repositório guarda só o necessário para criar os vídeos da conta **@med
 | **Dicas com gameplay** (carros, armas, segredos, com o mapa) | siga este README |
 | **Animado** (boneco 2D em mundo 3D, qualquer tema) | siga [`FORMULA-VIDEO-ANIMADO.md`](FORMULA-VIDEO-ANIMADO.md) |
 | **Cartoon noir** (caricatura com contorno preto, notícia e pessoas reais) | siga [`animacao-cartoon-noir/COMO-FAZER.md`](animacao-cartoon-noir/COMO-FAZER.md) |
+| **Luta 3D** (história original com briga, boneco 2D em cenário 3D) | siga [`luta-3d/COMO-FAZER.md`](luta-3d/COMO-FAZER.md) |
 
 Vídeos, áudios, imagens e gravações de origem não ficam aqui: são pesados e saem de novo dos scripts.
 
